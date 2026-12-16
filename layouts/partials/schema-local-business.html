@@ -1,0 +1,24 @@
+{{- /* LocalBusiness structured data — homepage only (injected from baseof.html).
+       Opening hours below are hardcoded in machine-readable form; they mirror
+       the display string in hugo.toml params.hours. Keep the two in sync. */ -}}
+{{- $schema := dict
+      "@context" "https://schema.org"
+      "@type" "LocalBusiness"
+      "name" site.Title
+      "description" site.Params.description
+      "url" .Permalink
+      "telephone" site.Params.phoneHref
+      "logo" ("images/logo.png" | absURL)
+      "areaServed" site.Params.serviceArea
+      "openingHoursSpecification" (slice (dict
+        "@type" "OpeningHoursSpecification"
+        "dayOfWeek" (slice "Monday" "Tuesday" "Wednesday" "Thursday" "Friday")
+        "opens" "09:00"
+        "closes" "17:00"))
+-}}
+{{- with site.Params.email }}{{ $schema = merge $schema (dict "email" .) }}{{ end }}
+{{- with site.Params.instagram }}{{ $schema = merge $schema (dict "sameAs" (slice .)) }}{{ end }}
+{{- /* safeJS, not safeHTML: Hugo renders HTML with html/template contextual
+       escaping; inside <script> the context is JS, where safeHTML is ignored
+       and the JSON would be re-encoded as a JS string literal. */ -}}
+<script type="application/ld+json">{{ $schema | jsonify | safeJS }}</script>

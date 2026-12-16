@@ -236,11 +236,14 @@ else:
 
 # ---------------------------------------------------------------- 9. seo: social meta tags
 import glob
+_before = len(failures)
+pages_checked = 0
 for page in sorted(glob.glob(os.path.join(tmp, "**", "*.html"), recursive=True)):
     rel = os.path.relpath(page, tmp)
     html = open(page, encoding="utf-8").read()
     if 'http-equiv="refresh"' in html:
         continue  # Hugo pagination redirect stub, not a rendered page
+    pages_checked += 1
     m = re.search(r'<meta property="og:image" content="([^"]*)"', html)
     if not m:
         fail("seo-meta", f"{rel}: missing og:image")
@@ -259,6 +262,42 @@ if "cybersecurity.webp" not in post:
 home_html = open(os.path.join(tmp, "index.html"), encoding="utf-8").read()
 if "og-default.png" not in home_html:
     fail("seo-meta", "homepage og:image is not the default image")
+if len(failures) == _before:
+    ok("seo-meta", f"og:image + twitter cards on {pages_checked} pages")
+
+# ---------------------------------------------------------------- 10. seo: LocalBusiness schema
+import json
+_before = len(failures)
+home_html = open(os.path.join(tmp, "index.html"), encoding="utf-8").read()
+blocks = re.findall(r'<script type="application/ld\+json">(.*?)</script>', home_html, re.S)
+lb = None
+for b in blocks:
+    try:
+        d = json.loads(b)
+    except json.JSONDecodeError as e:
+        fail("seo-schema", f"homepage ld+json is not valid JSON: {e}")
+        continue
+    if d.get("@type") == "LocalBusiness":
+        lb = d
+if lb is None:
+    fail("seo-schema", "homepage has no LocalBusiness JSON-LD")
+else:
+    for prop, expect in [("name", "Reboot Repurpose"), ("telephone", "+14694308495"),
+                         ("email", "contact@rebootrepurpose.com")]:
+        if lb.get(prop) != expect:
+            fail("seo-schema", f"LocalBusiness.{prop} = {lb.get(prop)!r}, expected {expect!r}")
+    hours = (lb.get("openingHoursSpecification") or [{}])[0]
+    if hours.get("opens") != "09:00" or hours.get("closes") != "17:00" \
+       or "Monday" not in hours.get("dayOfWeek", []) or "Saturday" in hours.get("dayOfWeek", []):
+        fail("seo-schema", f"openingHoursSpecification wrong: {hours}")
+    if not any("instagram.com/rebootrepurpose" in s for s in lb.get("sameAs", [])):
+        fail("seo-schema", "LocalBusiness.sameAs missing Instagram")
+# absence: a non-home page must not carry LocalBusiness
+about_html = open(os.path.join(tmp, "about", "index.html"), encoding="utf-8").read()
+if "LocalBusiness" in about_html:
+    fail("seo-schema", "LocalBusiness schema leaked onto /about/")
+if len(failures) == _before:
+    ok("seo-schema", "LocalBusiness JSON-LD on homepage, absent elsewhere")
 
 # ------------------------------------------------------------------- summary
 print()
