@@ -216,6 +216,24 @@ if os.path.isfile(contact_html):
 if not warnings:
     print("  PASS  placeholders     none")
 
+# ---------------------------------------------------------------- 8. seo: default share image
+og_default = os.path.join(ROOT, "static", "images", "og-default.png")
+if not os.path.exists(og_default):
+    fail("seo-image", "static/images/og-default.png is missing")
+else:
+    import struct
+    with open(og_default, "rb") as fh:
+        header = fh.read(24)
+    # PNG layout: 8-byte signature, 4-byte chunk length, "IHDR", width, height
+    if header[12:16] != b"IHDR":
+        fail("seo-image", "og-default.png is not a valid PNG")
+    else:
+        w, h = struct.unpack(">II", header[16:24])
+        if (w, h) != (1200, 630):
+            fail("seo-image", f"og-default.png is {w}x{h}, expected 1200x630")
+        else:
+            ok("seo-image", "default share image present, 1200x630")
+
 # ------------------------------------------------------------------- summary
 print()
 if warnings:
