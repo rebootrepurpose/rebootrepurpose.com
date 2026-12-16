@@ -23,7 +23,7 @@ timeZone = "America/Chicago"
 
   # Social links — leave empty ("") to hide an icon
   facebook = ""
-  instagram = ""
+  instagram = "https://www.instagram.com/rebootrepurpose"
 
   # Homepage statistics
   [params.stats]
