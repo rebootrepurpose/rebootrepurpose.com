@@ -1,0 +1,18 @@
+{{- /* Article structured data — blog posts only (injected from baseof.html).
+       safeJS, not safeHTML: Hugo renders HTML with html/template contextual
+       escaping; inside <script> the context is JS, where safeHTML is ignored
+       and the JSON would be re-encoded as a JS string literal. */ -}}
+{{- $schema := dict
+      "@context" "https://schema.org"
+      "@type" "Article"
+      "headline" .Title
+      "description" (or .Description (.Summary | plainify))
+      "datePublished" (.Date.Format "2006-01-02")
+      "mainEntityOfPage" .Permalink
+      "author" (dict "@type" "Organization" "name" site.Params.author)
+      "publisher" (dict "@type" "Organization" "name" site.Title
+                   "logo" (dict "url" ("images/logo.png" | absURL)))
+-}}
+{{- with .Params.image }}{{ $schema = merge $schema (dict "image" (slice (. | absURL))) }}{{ end }}
+{{- if not .Lastmod.IsZero }}{{ $schema = merge $schema (dict "dateModified" (.Lastmod.Format "2006-01-02")) }}{{ end }}
+<script type="application/ld+json">{{ $schema | jsonify | safeJS }}</script>

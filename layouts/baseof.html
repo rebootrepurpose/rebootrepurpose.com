@@ -29,6 +29,7 @@
   <meta name="twitter:description" content="{{ with .Description }}{{ . }}{{ else }}{{ site.Params.description }}{{ end }}">
   <meta name="twitter:image" content="{{ $ogImage }}">
   {{ if .IsHome }}{{ partial "schema-local-business" . }}{{ end }}
+  {{ if and .IsPage (eq .Section "blog") }}{{ partial "schema-article" . }}{{ end }}
 
   {{ with .OutputFormats.Get "rss" }}<link rel="alternate" type="application/rss+xml" title="{{ site.Title }}" href="{{ .Permalink }}">{{ end }}
 
