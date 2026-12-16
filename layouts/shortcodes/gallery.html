@@ -1,0 +1,15 @@
+{{- $items := hugo.Data.gallery -}}
+{{- if $items -}}
+<div class="grid grid-3">
+  {{- range $items -}}
+  <figure class="card gallery-card">
+    <img src="{{ .src | relURL }}" alt="{{ if .alt }}{{ .alt }}{{ else }}{{ .caption }}{{ end }}" loading="lazy" width="768" height="576">
+    {{- with .caption }}<figcaption>{{ . }}</figcaption>{{ end -}}
+  </figure>
+  {{- end -}}
+</div>
+{{- else -}}
+<div class="log-empty">
+  <p><strong>Photos coming soon.</strong> We're gathering pictures from our collection drives, workshops, and repair bench — check back after our next session.</p>
+</div>
+{{- end -}}

@@ -1,0 +1,23 @@
+{{ define "main" }}
+<section class="page-hero">
+  <div class="container">
+    <p class="hero-eyebrow">{{ .Data.Singular | humanize }}</p>
+    <h1>{{ .Title }}</h1>
+    <p class="page-intro">{{ len .Pages }} {{ if eq (len .Pages) 1 }}post{{ else }}posts{{ end }} in “{{ .Title }}”.</p>
+  </div>
+</section>
+<section class="section">
+  <div class="container">
+    {{ if .Pages }}
+    <div class="grid grid-3">
+      {{ range .Pages }}
+      {{ partial "post-card.html" . }}
+      {{ end }}
+    </div>
+    {{ else }}
+    <p class="empty-note">Nothing here yet — check back soon!</p>
+    {{ end }}
+  </div>
+</section>
+{{ partial "cta.html" . }}
+{{ end }}

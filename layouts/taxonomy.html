@@ -1,0 +1,27 @@
+{{ define "main" }}
+<section class="page-hero">
+  <div class="container">
+    <p class="hero-eyebrow">Browse by {{ .Data.Singular | humanize }}</p>
+    <h1>{{ .Title }}</h1>
+    <p class="page-intro">Every post, organized by topic.</p>
+  </div>
+</section>
+<section class="section">
+  <div class="container">
+    {{ if .Pages }}
+    <div class="grid grid-3">
+      {{ range .Pages }}
+      <article class="card">
+        <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+        <p>{{ len .Pages }} {{ if eq (len .Pages) 1 }}post{{ else }}posts{{ end }}</p>
+        <a class="card-link" href="{{ .RelPermalink }}">Browse →</a>
+      </article>
+      {{ end }}
+    </div>
+    {{ else }}
+    <p class="empty-note">Nothing here yet — check back soon!</p>
+    {{ end }}
+  </div>
+</section>
+{{ partial "cta.html" . }}
+{{ end }}

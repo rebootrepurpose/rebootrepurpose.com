@@ -1,0 +1,129 @@
+{{ define "main" }}
+
+{{/* ---------------------------------------------------------------- HERO */}}
+<section class="hero">
+  <div class="container hero-inner">
+    <div class="hero-copy">
+      <p class="hero-eyebrow">Youth tech education · E-waste recycling · {{ site.Params.serviceArea }}</p>
+      <h1 class="hero-title">{{ site.Params.tagline }}</h1>
+      <p class="hero-sub">We collect, recycle, and repurpose computer hardware while empowering the next generation with essential tech skills — from PC building to cybersecurity.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="{{ "hardware/" | relURL }}">Donate Hardware</a>
+        <a class="btn btn-ghost" href="{{ "workshops/" | relURL }}">View Workshops</a>
+      </div>
+    </div>
+    <div class="hero-visual" aria-hidden="true">
+      <div class="hero-panel">
+        <img class="hero-art" src="{{ "images/hero-illustration.svg" | relURL }}?v=4" alt="" width="480" height="400">
+      </div>
+    </div>
+  </div>
+</section>
+
+{{/* --------------------------------------------------------------- STATS */}}
+<section class="stats-section">
+  <div class="container stats-grid">
+    <div class="stat"><span class="stat-number">{{ site.Params.stats.devices }}</span><span class="stat-label">{{ site.Params.stats.devicesLabel }}</span></div>
+    <div class="stat"><span class="stat-number">{{ site.Params.stats.students }}</span><span class="stat-label">{{ site.Params.stats.studentsLabel }}</span></div>
+    <div class="stat"><span class="stat-number">{{ site.Params.stats.pcs }}</span><span class="stat-label">{{ site.Params.stats.pcsLabel }}</span></div>
+    <div class="stat"><span class="stat-number">{{ site.Params.stats.satisfaction }}</span><span class="stat-label">{{ site.Params.stats.satisfactionLabel }}</span></div>
+  </div>
+</section>
+
+{{/* ------------------------------------------------------------- PILLARS */}}
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <h2>What We Do</h2>
+      <p>Three ways we give technology a second life — and young people a first chance.</p>
+    </div>
+    <div class="grid grid-3">
+      <article class="card pillar-card">
+        <div class="card-icon" aria-hidden="true">♻️</div>
+        <h3>Hardware Recycling</h3>
+        <p>We responsibly collect, refurbish, and repurpose old computers and electronics, keeping valuable materials out of landfills.</p>
+        <a class="card-link" href="{{ "hardware/" | relURL }}">Learn more →</a>
+      </article>
+      <article class="card pillar-card">
+        <div class="card-icon" aria-hidden="true">🛠️</div>
+        <h3>Tech Services</h3>
+        <p>Custom PC builds, repairs and upgrades, data recovery, and 3D printing — expert work that extends the life of your devices.</p>
+        <a class="card-link" href="{{ "services/" | relURL }}">Learn more →</a>
+      </article>
+      <article class="card pillar-card">
+        <div class="card-icon" aria-hidden="true">🎓</div>
+        <h3>Education</h3>
+        <p>Hands-on workshops that teach kids and teens PC building, cybersecurity, and the confidence to understand their machines.</p>
+        <a class="card-link" href="{{ "workshops/" | relURL }}">Learn more →</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+{{/* ----------------------------------------------------------- SERVICES */}}
+<section class="section section-soft">
+  <div class="container">
+    <div class="section-head">
+      <h2>Services That Keep Tech Alive</h2>
+      <p>From first build to final recovery, we handle it with care.</p>
+    </div>
+    <div class="grid grid-4">
+      <article class="card service-card"><h3>Custom PC Building</h3><p>Built exactly for your needs — gaming, creation, or everyday work.</p></article>
+      <article class="card service-card"><h3>Repairs &amp; Upgrades</h3><p>Diagnostics, part replacement, and performance boosts.</p></article>
+      <article class="card service-card"><h3>Data Recovery</h3><p>Retrieve your files from damaged or failing drives.</p></article>
+      <article class="card service-card"><h3>3D Design &amp; Printing</h3><p>Prototypes, replacement parts, and creative projects.</p></article>
+    </div>
+    <p class="section-more"><a class="btn btn-outline" href="{{ "services/" | relURL }}">View all services</a></p>
+  </div>
+</section>
+
+{{/* --------------------------------------------------------- WORKSHOPS */}}
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <h2>Workshops for Young Builders</h2>
+      <p>Small classes, real hardware, and instructors who love teaching.</p>
+    </div>
+    <div class="grid grid-3">
+      <article class="card workshop-card">
+        <span class="badge">Ages 10–16</span>
+        <h3>PC Building Basics</h3>
+        <p>Identify components, assemble a working PC, and learn basic troubleshooting. 3 hours.</p>
+      </article>
+      <article class="card workshop-card">
+        <span class="badge">Ages 14+</span>
+        <h3>Advanced PC Building</h3>
+        <p>Overclocking, custom cooling, BIOS setup, and benchmarking. 4 hours.</p>
+      </article>
+      <article class="card workshop-card">
+        <span class="badge">Ages 12–18</span>
+        <h3>Cybersecurity Fundamentals</h3>
+        <p>Passwords, phishing, privacy, and safe habits for the digital age. 2.5 hours.</p>
+      </article>
+    </div>
+    <p class="section-more"><a class="btn btn-outline" href="{{ "workshops/" | relURL }}">See workshop details</a></p>
+  </div>
+</section>
+
+{{/* ------------------------------------------------------ LATEST POSTS */}}
+{{ $posts := where site.RegularPages "Section" "blog" }}
+{{ if $posts }}
+<section class="section section-soft">
+  <div class="container">
+    <div class="section-head">
+      <h2>From the Blog</h2>
+      <p>Guides, tutorials, and stories from our workshops.</p>
+    </div>
+    <div class="grid grid-3">
+      {{ range first 3 $posts.ByDate.Reverse }}
+      {{ partial "post-card.html" . }}
+      {{ end }}
+    </div>
+    <p class="section-more"><a class="btn btn-outline" href="{{ "blog/" | relURL }}">Read all posts</a></p>
+  </div>
+</section>
+{{ end }}
+
+{{ partial "cta.html" . }}
+
+{{ end }}

@@ -1,0 +1,63 @@
+<svg viewBox="0 0 480 400" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Computer monitor with a recycling symbol, surrounded by a gear, a graduation cap, and a sprouting leaf">
+  <defs>
+    <radialGradient id="rr-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2b6cb0" stop-opacity="0.28"/>
+      <stop offset="55%" stop-color="#358d68" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#0f1f3a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- soft brand glow -->
+  <circle cx="240" cy="178" r="185" fill="url(#rr-glow)"/>
+
+  <!-- ===== monitor ===== -->
+  <rect x="115" y="75" width="250" height="175" rx="14" fill="#12233f" stroke="#7ab3e0" stroke-width="5"/>
+  <rect x="131" y="91" width="218" height="143" rx="8" fill="#0d1b33" stroke="#2b6cb0" stroke-width="2" opacity="0.85"/>
+  <circle cx="240" cy="242" r="3" fill="#7ab3e0" opacity="0.8"/>
+  <!-- stand -->
+  <path d="M228 250 L224 282 H256 L252 250" fill="#12233f" stroke="#7ab3e0" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="188" y="282" width="104" height="12" rx="6" fill="#7ab3e0"/>
+
+  <!-- ===== recycling symbol (three bent chasing arrows, like ♻) on screen ===== -->
+  <g transform="translate(240 158)" stroke="#6ec8a0" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" fill="#6ec8a0">
+    <!-- arrow bending at bottom-left corner -->
+    <path d="M-27 -5.2 L-60 52 L-30 52" fill="none"/>
+    <polygon points="-16,52 -30,43 -30,61" stroke="none"/>
+    <!-- arrow bending at bottom-right corner -->
+    <path d="M-6 52 L60 52 L45 26" fill="none"/>
+    <polygon points="38,13.9 37.2,30.5 52.8,21.5" stroke="none"/>
+    <!-- arrow bending at top corner -->
+    <path d="M33 5.2 L0 -52 L-15 -26" fill="none"/>
+    <polygon points="-22,-13.9 -7.2,-21.5 -22.8,-30.5" stroke="none"/>
+  </g>
+
+  <!-- ===== gear (top-left) ===== -->
+  <g transform="translate(80 90)" stroke="#7ab3e0" fill="none">
+    <circle r="20" stroke-width="5"/>
+    <circle r="7" stroke-width="4"/>
+    <g stroke-width="5" stroke-linecap="round">
+      <line x1="0" y1="-20" x2="0" y2="-27"/>
+      <line x1="0" y1="-20" x2="0" y2="-27" transform="rotate(45)"/>
+      <line x1="0" y1="-20" x2="0" y2="-27" transform="rotate(90)"/>
+      <line x1="0" y1="-20" x2="0" y2="-27" transform="rotate(135)"/>
+      <line x1="0" y1="-20" x2="0" y2="-27" transform="rotate(180)"/>
+      <line x1="0" y1="-20" x2="0" y2="-27" transform="rotate(225)"/>
+      <line x1="0" y1="-20" x2="0" y2="-27" transform="rotate(270)"/>
+      <line x1="0" y1="-20" x2="0" y2="-27" transform="rotate(315)"/>
+    </g>
+  </g>
+
+  <!-- ===== graduation cap (bottom-right) ===== -->
+  <g transform="translate(395 295)">
+    <polygon points="0,-15 36,0 0,15 -36,0" fill="#6ec8a0"/>
+    <path d="M-15 6 V16 Q-15 24 0 24 Q15 24 15 16 V6" fill="#358d68"/>
+    <path d="M36 0 V16" stroke="#6ec8a0" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="36" cy="19" r="3.5" fill="#6ec8a0"/>
+  </g>
+
+  <!-- ===== sprouting leaf (top-right of monitor) ===== -->
+  <path d="M332 75 Q338 48 358 38" stroke="#6ec8a0" stroke-width="4" stroke-linecap="round" fill="none"/>
+  <path d="M358 38 Q382 8 412 26 Q386 56 358 38 Z" fill="#6ec8a0"/>
+  <path d="M358 38 Q384 26 412 26" stroke="#2d7a5a" stroke-width="2" fill="none" opacity="0.8"/>
+
+</svg>

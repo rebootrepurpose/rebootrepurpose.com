@@ -1,0 +1,65 @@
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand brand-light" href="{{ "/" | relURL }}">
+          <img class="brand-logo" src="{{ "images/logo.png" | relURL }}" alt="" width="36" height="36">
+          <span class="brand-name">Reboot<span class="brand-accent">Repurpose</span></span>
+        </a>
+        <p class="footer-mission">Rebooting technology, repurposing the future. We're dedicated to responsible e-waste recycling and empowering the next generation with tech skills.</p>
+        <p class="footer-check">✓ Committed to sustainable technology and reducing e-waste in our community</p>
+        {{ if or site.Params.facebook site.Params.instagram }}
+        <div class="footer-social">
+          {{ with site.Params.facebook }}<a href="{{ . }}" aria-label="Facebook" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>{{ end }}
+          {{ with site.Params.instagram }}<a href="{{ . }}" aria-label="Instagram" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.5" fill="none" stroke="currentColor" stroke-width="2"/></svg></a>{{ end }}
+        </div>
+        {{ end }}
+      </div>
+
+      <nav class="footer-col" aria-label="Company">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="{{ "about/" | relURL }}">About Us</a></li>
+          <li><a href="{{ "about/" | relURL }}#mission">Our Mission</a></li>
+          <li><a href="{{ "blog/" | relURL }}">Blog</a></li>
+          <li><a href="{{ "contact/" | relURL }}">Contact</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="Services">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="{{ "services/" | relURL }}">PC Building</a></li>
+          <li><a href="{{ "services/" | relURL }}">Repairs &amp; Upgrades</a></li>
+          <li><a href="{{ "services/" | relURL }}">Data Recovery</a></li>
+          <li><a href="{{ "services/" | relURL }}">3D Printing</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="Programs">
+        <h4>Programs</h4>
+        <ul>
+          <li><a href="{{ "hardware/" | relURL }}">Hardware Donation</a></li>
+          <li><a href="{{ "workshops/" | relURL }}">PC Building Workshops</a></li>
+          <li><a href="{{ "workshops/" | relURL }}">Cybersecurity Training</a></li>
+          <li><a href="{{ "workshops/" | relURL }}">Youth Education</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer-col footer-contact">
+        <h4>Contact</h4>
+        <ul class="contact-list">
+          <li><a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a></li>
+          <li><a href="tel:{{ site.Params.phoneHref }}">{{ site.Params.phone }}</a></li>
+          <li>{{ site.Params.serviceArea }}</li>
+          <li>{{ site.Params.hours }}</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© {{ now.Format "2006" }} Reboot Repurpose LLC. All rights reserved.</p>
+      <p class="footer-tagline">{{ site.Params.tagline }}</p>
+    </div>
+  </div>
+</footer>

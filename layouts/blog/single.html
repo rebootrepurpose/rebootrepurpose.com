@@ -1,0 +1,38 @@
+{{ define "main" }}
+<article class="article">
+  <div class="container article-container">
+    <header class="article-header">
+      {{ if .Params.categories }}
+      <div class="article-badges">
+        {{ range .Params.categories }}<a class="badge badge-link" href="{{ "categories/" | relURL }}{{ . | urlize }}/">{{ . }}</a>{{ end }}
+      </div>
+      {{ end }}
+      <h1>{{ .Title }}</h1>
+      <div class="article-meta">
+        <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time>
+        <span aria-hidden="true">·</span>
+        <span>{{ math.Ceil (div (float .WordCount) 200.0) }} min read</span>
+        <span aria-hidden="true">·</span>
+        <span>By {{ site.Params.author }}</span>
+      </div>
+    </header>
+
+    {{ with .Params.image }}
+    <figure class="article-hero">
+      <img src="{{ . | relURL }}" alt="{{ $.Title }}" width="1280" height="720">
+    </figure>
+    {{ end }}
+
+    <div class="article-body">
+      {{ .Content }}
+    </div>
+
+    <nav class="article-nav" aria-label="More posts">
+      {{ with .NextInSection }}<a class="btn btn-outline" href="{{ .RelPermalink }}">← {{ .Title }}</a>{{ end }}
+      <a class="btn btn-ghost" href="{{ "blog/" | relURL }}">All posts</a>
+      {{ with .PrevInSection }}<a class="btn btn-outline" href="{{ .RelPermalink }}">{{ .Title }} →</a>{{ end }}
+    </nav>
+  </div>
+</article>
+{{ partial "cta.html" . }}
+{{ end }}

@@ -1,0 +1,24 @@
+{{- $entries := hugo.Data.collections -}}
+{{- if $entries -}}
+<div class="table-wrap">
+  <table class="collection-table">
+    <thead>
+      <tr><th>Date</th><th>What was collected</th><th>Qty</th><th>What happened to it</th></tr>
+    </thead>
+    <tbody>
+      {{- range $entries -}}
+      <tr>
+        <td>{{ .date }}</td>
+        <td>{{ .item }}</td>
+        <td>{{ .quantity }}</td>
+        <td>{{ .outcome }}</td>
+      </tr>
+      {{- end -}}
+    </tbody>
+  </table>
+</div>
+{{- else -}}
+<div class="log-empty">
+  <p><strong>No collections logged yet.</strong> The first entries will appear here after our next drop-off or pickup — every device that comes through our door gets recorded here.</p>
+</div>
+{{- end -}}

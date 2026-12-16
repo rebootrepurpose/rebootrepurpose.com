@@ -1,0 +1,16 @@
+# ---------------------------------------------------------------------------
+# GALLERY — the photo grid on the "Our Work" page (/our-work/)
+#
+# HOW TO ADD A PHOTO:
+#   1. Copy the photo file into  static/images/gallery/
+#   2. Add an entry below, exactly like the example (dash, then two spaces):
+#
+# - src: /images/gallery/workshop-december.webp
+#   caption: "PC Building Basics workshop, December 2026"
+#   alt: "Students gathered around an open computer case"
+#
+# src      = path to the photo (starts with /images/gallery/)
+# caption  = the line of text shown under the photo
+# alt      = short description for screen readers (optional)
+# ---------------------------------------------------------------------------
+[]

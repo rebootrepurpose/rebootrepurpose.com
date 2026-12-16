@@ -1,0 +1,92 @@
+baseURL = "https://rebootrepurpose.com/"
+locale = "en-us"
+title = "Reboot Repurpose"
+timeZone = "America/Chicago"
+
+# ---------------------------------------------------------------------------
+# SITE-WIDE SETTINGS — edit these to update contact info everywhere at once
+# ---------------------------------------------------------------------------
+[params]
+  tagline = "Rebooting Technology. Repurposing the Future."
+  description = "Reboot Repurpose collects and recycles computer hardware, offers expert tech services, and teaches kids and teens practical computer and cybersecurity skills. Serving the DFW area."
+  author = "Reboot Repurpose Team"
+
+  # Contact details (used in header, footer, and contact page)
+  phone = "(469) 430-8495"
+  phoneHref = "+14694308495"
+  email = "contact@rebootrepurpose.com"
+  serviceArea = "DFW area"
+  hours = "Mon–Fri: 9AM – 5PM"
+
+  # Social links — leave empty ("") to hide an icon
+  facebook = ""
+  instagram = ""
+
+  # Homepage statistics
+  [params.stats]
+    devices = "30+"
+    devicesLabel = "Devices Recycled"
+    students = "12+"
+    studentsLabel = "Students Trained"
+    pcs = "4+"
+    pcsLabel = "PCs Built"
+    satisfaction = "98%"
+    satisfactionLabel = "Satisfaction Rate"
+
+# ---------------------------------------------------------------------------
+# Taxonomies & pagination
+# ---------------------------------------------------------------------------
+[taxonomies]
+  category = "categories"
+
+[pagination]
+  pagerSize = 6
+
+# ---------------------------------------------------------------------------
+# Navigation menu
+# ---------------------------------------------------------------------------
+[menus]
+  [[menus.main]]
+    name = "Home"
+    pageRef = "/"
+    weight = 10
+  [[menus.main]]
+    name = "About"
+    pageRef = "/about/"
+    weight = 20
+  [[menus.main]]
+    name = "Hardware"
+    pageRef = "/hardware/"
+    weight = 30
+  [[menus.main]]
+    name = "Services"
+    pageRef = "/services/"
+    weight = 40
+  [[menus.main]]
+    name = "Workshops"
+    pageRef = "/workshops/"
+    weight = 50
+  [[menus.main]]
+    name = "Our Work"
+    pageRef = "/our-work/"
+    weight = 55
+  [[menus.main]]
+    name = "Blog"
+    pageRef = "/blog/"
+    weight = 60
+  [[menus.main]]
+    name = "Contact"
+    pageRef = "/contact/"
+    weight = 70
+
+enableRobotsTXT = true
+summaryLength = 24
+
+# Content pages use raw HTML blocks (card grids, timelines, forms)
+[markup.goldmark.renderer]
+  unsafe = true
+
+[minify.tdewolff.html]
+  keepWhitespace = false
+[outputs]
+  home = ["HTML", "RSS", "ROBOTS"]

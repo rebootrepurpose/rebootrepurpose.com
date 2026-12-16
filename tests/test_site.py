@@ -1,0 +1,233 @@
+#!/usr/bin/env python3
+"""
+Reboot Repurpose — site test suite.
+
+Runs a fresh Hugo build into a temporary directory, then checks the built
+site (the exact HTML that gets deployed) plus the content files behind it:
+
+  1. build         hugo exits cleanly, no ERROR lines
+  2. links         every internal href/src resolves to a built file
+  3. structure     exactly one <h1> per page; every <img> has an alt attribute
+  4. leaks         no unrendered Hugo template syntax ({{ ... }}) in output
+  5. dead-links    no href="#" placeholder links
+  6. frontmatter   title/description present; descriptions not truncated;
+                   blog posts have image/categories/date and the image exists
+  7. placeholders  known-deferred items (e.g. Formspree ID) reported as warnings
+
+Usage:   python3 tests/test_site.py        (from anywhere; paths are resolved)
+Exit:    0 = all checks passed, 1 = at least one failure.
+"""
+
+import os
+import re
+import subprocess
+import sys
+import tempfile
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+failures = []
+warnings = []
+
+
+def fail(check, detail):
+    failures.append(f"[{check}] {detail}")
+
+
+def warn(check, detail):
+    warnings.append(f"[{check}] {detail}")
+
+
+def ok(check, summary):
+    print(f"  PASS  {check:<16} {summary}")
+
+
+# ---------------------------------------------------------------- 1. build
+print("Reboot Repurpose — site test suite\n")
+print("Building site into a temp directory...")
+tmp = tempfile.mkdtemp(prefix="rr-site-test-")
+proc = subprocess.run(
+    ["hugo", "-d", tmp], cwd=ROOT, capture_output=True, text=True
+)
+build_log = (proc.stdout or "") + (proc.stderr or "")
+if proc.returncode != 0:
+    fail("build", f"hugo exited {proc.returncode}:\n{build_log}")
+    print("\n".join(failures))
+    sys.exit(1)
+if re.search(r"\bERROR\b", build_log):
+    fail("build", "hugo reported ERROR lines:\n" + build_log)
+else:
+    for line in build_log.splitlines():
+        if re.search(r"\bWARN\b", line):
+            warn("build", line.strip())
+    pages = sorted(
+        os.path.join(dp, f)
+        for dp, _, fns in os.walk(tmp)
+        for f in fns
+        if f.endswith(".html")
+    )
+    ok("build", f"hugo clean, {len(pages)} HTML pages")
+
+# ------------------------------------------------- 2-5. per-page HTML checks
+link_count = 0
+broken = []
+h1_bad = []
+img_bad = []
+leaks = []
+dead = []
+
+for page in pages:
+    rel_page = os.path.relpath(page, tmp)
+    with open(page, encoding="utf-8") as fh:
+        html = fh.read()
+
+    # Hugo emits redirect stubs for pagination aliases (e.g. /blog/page/1/);
+    # they carry no content, so skip the content checks for them.
+    if 'http-equiv="refresh"' in html:
+        continue
+
+    # internal links + images
+    for attr in ("href", "src"):
+        for value in re.findall(rf'{attr}="([^"]+)"', html):
+            if value.startswith(("mailto:", "tel:", "javascript:", "#")):
+                continue
+            if value.startswith(("http://", "https://", "//")):
+                continue  # external: not our job to check
+            link_count += 1
+            path = value.split("#")[0].split("?")[0]
+            if not path:
+                continue
+            if path.startswith("/"):
+                target = os.path.join(tmp, path.lstrip("/"))
+            else:
+                target = os.path.normpath(
+                    os.path.join(os.path.dirname(page), path)
+                )
+            if not (
+                os.path.isfile(target)
+                or os.path.isdir(target)
+                or os.path.isfile(os.path.join(target, "index.html"))
+            ):
+                broken.append(f"{rel_page} -> {value}")
+
+    # structure
+    if len(re.findall(r"<h1[\s>]", html)) != 1:
+        h1_bad.append(rel_page)
+    for tag in re.findall(r"<img\b[^>]*>", html):
+        if "alt=" not in tag:
+            img_bad.append(rel_page)
+
+    # leaks + dead links
+    if "{{" in html or "}}" in html:
+        leaks.append(rel_page)
+    if re.search(r'href="#"', html):
+        dead.append(rel_page)
+
+if broken:
+    fail("links", f"{len(broken)} broken internal link(s):\n    " + "\n    ".join(broken[:20]))
+else:
+    ok("links", f"{link_count} internal links, 0 broken")
+if h1_bad:
+    fail("structure", f"pages without exactly one <h1>: {', '.join(h1_bad)}")
+else:
+    ok("structure", "one <h1> per page")
+if img_bad:
+    fail("structure", f"<img> missing alt attribute on: {', '.join(img_bad)}")
+else:
+    ok("structure", "every <img> has an alt attribute")
+if leaks:
+    fail("leaks", f"unrendered template syntax on: {', '.join(leaks)}")
+else:
+    ok("leaks", "no template syntax leaked into output")
+if dead:
+    fail("dead-links", f'href="#" placeholder on: {", ".join(dead)}')
+else:
+    ok("dead-links", "no href=\"#\" placeholders")
+
+# ------------------------------------------------------ 6. content frontmatter
+md_files = sorted(
+    os.path.join(dp, f)
+    for dp, _, fns in os.walk(os.path.join(ROOT, "content"))
+    for f in fns
+    if f.endswith(".md")
+)
+fm_problems = []
+missing_images = []
+blog_count = 0
+
+for md in md_files:
+    rel = os.path.relpath(md, ROOT)
+    with open(md, encoding="utf-8") as fh:
+        text = fh.read()
+    m = re.match(r"^---\n(.*?)\n---(?:\n|$)", text, re.S)
+    if not m:
+        fm_problems.append(f"{rel}: missing frontmatter block")
+        continue
+    fm = m.group(1)
+
+    def field(key):
+        mm = re.search(rf"^{key}:\s*(.+)$", fm, re.M)
+        return mm.group(1).strip().strip('"') if mm else None
+
+    title = field("title")
+    desc = field("description")
+    if not title:
+        fm_problems.append(f"{rel}: no title")
+    if not desc:
+        fm_problems.append(f"{rel}: no description")
+    elif desc.endswith(("…", "...")):
+        fm_problems.append(f"{rel}: description truncated with ellipsis")
+
+    is_blog = rel.startswith(os.path.join("content", "blog")) and rel != os.path.join("content", "blog", "_index.md")
+    if is_blog:
+        blog_count += 1
+        image = field("image")
+        cats = field("categories")
+        date = field("date")
+        if not image:
+            fm_problems.append(f"{rel}: blog post without image")
+        else:
+            img_path = os.path.join(ROOT, "static", image.lstrip("/"))
+            if not os.path.isfile(img_path):
+                missing_images.append(f"{rel}: {image}")
+        if not cats or cats in ("[]", ""):
+            fm_problems.append(f"{rel}: blog post without categories")
+        if not date:
+            fm_problems.append(f"{rel}: blog post without date")
+
+if fm_problems:
+    fail("frontmatter", "\n    ".join(fm_problems))
+else:
+    ok("frontmatter", f"{len(md_files)} content files clean ({blog_count} blog posts)")
+if missing_images:
+    fail("images", f"referenced image files missing:\n    " + "\n    ".join(missing_images))
+else:
+    ok("images", "all referenced image files exist")
+
+# ---------------------------------------------------- 7. known-deferred items
+contact_html = os.path.join(tmp, "contact", "index.html")
+if os.path.isfile(contact_html):
+    with open(contact_html, encoding="utf-8") as fh:
+        if "YOUR_FORM_ID" in fh.read():
+            warn(
+                "placeholders",
+                "contact form still points at Formspree placeholder YOUR_FORM_ID (deferred by owner)",
+            )
+if not warnings:
+    print("  PASS  placeholders     none")
+
+# ------------------------------------------------------------------- summary
+print()
+if warnings:
+    print(f"WARNINGS ({len(warnings)}) — known/deferred, not failures:")
+    for w in warnings:
+        print(f"  WARN  {w}")
+    print()
+if failures:
+    print(f"FAILURES ({len(failures)}):")
+    for f in failures:
+        print(f"  FAIL  {f}")
+    print("\nResult: FAIL")
+    sys.exit(1)
+print("Result: PASS — all checks green.")
+sys.exit(0)

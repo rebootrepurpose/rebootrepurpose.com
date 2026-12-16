@@ -1,0 +1,16 @@
+<article class="card post-card">
+  {{ with .Params.image }}
+  <a class="post-card-media" href="{{ $.RelPermalink }}" tabindex="-1" aria-hidden="true">
+    <img src="{{ . | relURL }}" alt="" loading="lazy" width="768" height="432">
+  </a>
+  {{ end }}
+  <div class="post-card-body">
+    <div class="post-card-meta">
+      {{ if .Params.categories }}{{ $cat := index .Params.categories 0 }}<a class="badge badge-link" href="{{ "categories/" | relURL }}{{ $cat | urlize }}/">{{ $cat }}</a>{{ end }}
+      <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time>
+    </div>
+    <h3 class="post-card-title"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+    <p class="post-card-excerpt">{{ .Summary | plainify | truncate 140 }}</p>
+    <a class="card-link" href="{{ .RelPermalink }}">Read more →</a>
+  </div>
+</article>

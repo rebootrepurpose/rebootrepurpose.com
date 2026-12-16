@@ -1,0 +1,58 @@
+<svg viewBox="0 0 768 432" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="An open box with a laptop, phone, and cable poking out, with a recycling symbol floating above">
+  <defs>
+    <linearGradient id="rce-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f1f3a"/>
+      <stop offset="45%" stop-color="#193357"/>
+      <stop offset="100%" stop-color="#1a3d5e"/>
+    </linearGradient>
+    <radialGradient id="rce-glow-g" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#358d68" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#358d68" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="rce-glow-b" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2b6cb0" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#2b6cb0" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="768" height="432" fill="url(#rce-bg)"/>
+  <circle cx="384" cy="110" r="120" fill="url(#rce-glow-g)"/>
+  <circle cx="384" cy="330" r="200" fill="url(#rce-glow-b)"/>
+
+  <!-- shadow under box -->
+  <ellipse cx="384" cy="382" rx="145" ry="10" fill="#0a1730" opacity="0.45"/>
+
+  <!-- ===== devices poking out of the box ===== -->
+  <!-- cable -->
+  <path d="M302 246 C268 228 262 258 232 248 C206 239 210 212 184 206" stroke="#7ab3e0" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <rect x="164" y="194" width="18" height="11" rx="3" fill="#7ab3e0" transform="rotate(-24 173 199)"/>
+  <!-- open laptop -->
+  <g transform="rotate(-8 330 220)">
+    <rect x="290" y="163" width="86" height="58" rx="5" fill="#12233f" stroke="#7ab3e0" stroke-width="3.5"/>
+    <rect x="282" y="221" width="102" height="8" rx="4" fill="#7ab3e0"/>
+  </g>
+  <!-- phone -->
+  <g transform="rotate(12 452 210)">
+    <rect x="436" y="178" width="32" height="58" rx="6" fill="#12233f" stroke="#6ec8a0" stroke-width="3.5"/>
+    <line x1="446" y1="187" x2="458" y2="187" stroke="#6ec8a0" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- ===== box ===== -->
+  <!-- flaps (folded outward) -->
+  <polygon points="282,252 220,222 250,200 312,232" fill="#27496f" stroke="#7ab3e0" stroke-width="3.5" stroke-linejoin="round"/>
+  <polygon points="486,252 548,222 518,200 456,232" fill="#27496f" stroke="#7ab3e0" stroke-width="3.5" stroke-linejoin="round"/>
+  <!-- front panel -->
+  <rect x="280" y="250" width="208" height="125" rx="4" fill="#1f3a61" stroke="#7ab3e0" stroke-width="4"/>
+  <!-- packing tape -->
+  <rect x="366" y="252" width="36" height="121" fill="#2a4d78" opacity="0.9"/>
+
+  <!-- ===== recycling symbol floating above ===== -->
+  <g transform="translate(384 105) scale(0.55)" stroke="#6ec8a0" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" fill="#6ec8a0">
+    <path d="M-27 -5.2 L-60 52 L-30 52" fill="none"/>
+    <polygon points="-16,52 -30,43 -30,61" stroke="none"/>
+    <path d="M-6 52 L60 52 L45 26" fill="none"/>
+    <polygon points="38,13.9 37.2,30.5 52.8,21.5" stroke="none"/>
+    <path d="M33 5.2 L0 -52 L-15 -26" fill="none"/>
+    <polygon points="-22,-13.9 -7.2,-21.5 -22.8,-30.5" stroke="none"/>
+  </g>
+</svg>

@@ -1,0 +1,17 @@
+# ---------------------------------------------------------------------------
+# COLLECTION LOG — the transparency table on the Hardware page (/hardware/)
+#
+# HOW TO ADD AN ENTRY:
+#   Add a block below, exactly like the example:
+#
+# - date: 2026-12-14
+#   item: "Old desktop towers and monitors"
+#   quantity: 6
+#   outcome: "Parts harvested; monitors sent for certified recycling"
+#
+# date     = YYYY-MM-DD (no quotes) — shown in the table exactly as written
+# item     = what was collected
+# quantity = how many
+# outcome  = where it ended up (refurbished / parts / recycled)
+# ---------------------------------------------------------------------------
+[]

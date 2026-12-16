@@ -1,0 +1,30 @@
+{{ define "main" }}
+<section class="page-hero">
+  <div class="container">
+    <h1>{{ .Title }}</h1>
+    {{ with .Params.intro }}<p class="page-intro">{{ . }}</p>{{ else }}{{ with .Description }}<p class="page-intro">{{ . }}</p>{{ end }}{{ end }}
+  </div>
+</section>
+<section class="section">
+  <div class="container">
+    {{ if .Pages }}
+    <div class="grid grid-3">
+      {{ range .Pages }}
+      {{ partial "post-card.html" . }}
+      {{ end }}
+    </div>
+    {{ else }}
+    <p class="empty-note">Nothing here yet — check back soon!</p>
+    {{ end }}
+
+    {{ if gt .Paginator.TotalPages 1 }}
+    <nav class="pagination" aria-label="Pagination">
+      {{ if .Paginator.HasPrev }}<a class="btn btn-outline" href="{{ .Paginator.Prev.URL | relURL }}">← Newer</a>{{ end }}
+      <span class="pagination-info">Page {{ .Paginator.PageNumber }} of {{ .Paginator.TotalPages }}</span>
+      {{ if .Paginator.HasNext }}<a class="btn btn-outline" href="{{ .Paginator.Next.URL | relURL }}">Older →</a>{{ end }}
+    </nav>
+    {{ end }}
+  </div>
+</section>
+{{ partial "cta.html" . }}
+{{ end }}

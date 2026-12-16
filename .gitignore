@@ -1,0 +1,11 @@
+# Hugo build output
+/public/
+/resources/_gen/
+
+# Hugo internal state
+/.hugo_build.lock
+/hugo_stats.json
+
+# OS / editor cruft
+.DS_Store
+*.swp
