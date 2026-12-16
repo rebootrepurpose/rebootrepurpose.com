@@ -42,4 +42,4 @@ The scale of the problem is not small: the world generates more than 60 million 
 
 ## Still torn?
 
-That's what conversations are for. We build custom PCs to order and help people match a machine to a budget every week — [tell us what you need](/contact/) and we'll give you an honest answer, even if it's "you don't need the most expensive option."
+That's what conversations are for. We build custom PCs to order and help people match a machine to a budget every week — [tell us what you need]({{< relref "/contact/" >}}) and we'll give you an honest answer, even if it's "you don't need the most expensive option."

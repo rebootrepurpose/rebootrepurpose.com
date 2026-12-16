@@ -38,4 +38,4 @@ Kids leave able to ask better questions and, more importantly, believing they ca
 
 Our youth workshops are funded by service revenue — every repair, every custom build helps put a kid in front of real hardware. It's the loop the whole organization runs on: donated machines get refurbished into workshop equipment, workshops train the next generation, and the next generation fixes the machines of this one.
 
-Session dates are announced each term. [Follow the blog](/blog/) or check the [workshops page](/workshops/) to be first to know when enrollment opens — and if your kid already has questions about parts they've never seen, that's exactly what we're here for.
+Session dates are announced each term. [Follow the blog]({{< relref "/blog/" >}}) or check the [workshops page]({{< relref "/workshops/" >}}) to be first to know when enrollment opens — and if your kid already has questions about parts they've never seen, that's exactly what we're here for.

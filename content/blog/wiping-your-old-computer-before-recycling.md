@@ -40,6 +40,6 @@ SD cards. SIM cards. USB drives still plugged in. The wireless mouse dongle tape
 
 ## If you'd rather not do it yourself
 
-That's completely fine — and it's literally part of what we do. Our [data migration service](/services/) includes secure wiping of old devices, and if the drive already failed and you need files recovered first, the initial assessment is free. Bring the machine in or [reach out](/contact/) and we'll take it from there.
+That's completely fine — and it's literally part of what we do. Our [data migration service]({{< relref "/services/" >}}) includes secure wiping of old devices, and if the drive already failed and you need files recovered first, the initial assessment is free. Bring the machine in or [reach out]({{< relref "/contact/" >}}) and we'll take it from there.
 
 Recycling should be the last step, not the first. Fifteen minutes of wiping means the next owner gets a clean machine, the recycler gets a safe one, and you get to sleep at night.

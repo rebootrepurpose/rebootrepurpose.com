@@ -36,4 +36,4 @@ Honest answer: sometimes. If a ten-year-old machine has a dead motherboard, if t
 
 ## Not sure which column your computer belongs in?
 
-Bring it in. Diagnostics and data-recovery assessments start free, and our [services](/services/) cover upgrades, repairs, recovery, and full migrations. Or [reach out](/contact/) with the symptoms — sometimes the answer is a five-minute phone call.
+Bring it in. Diagnostics and data-recovery assessments start free, and our [services]({{< relref "/services/" >}}) cover upgrades, repairs, recovery, and full migrations. Or [reach out]({{< relref "/contact/" >}}) with the symptoms — sometimes the answer is a five-minute phone call.

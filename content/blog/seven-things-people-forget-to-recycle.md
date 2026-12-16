@@ -12,7 +12,7 @@ Here are the seven things we see most often, and what to do with each.
 
 ## 1. Old phones and tablets
 
-The dead-smartphone drawer is the classic. Inside: lithium batteries (a real fire risk if they get crushed in a garbage truck) plus gold, silver, and copper worth recovering. Wipe them first — our [beginner's wiping checklist](/blog/wiping-your-old-computer-before-recycling/) covers it — then bring them to an e-waste recycler or a phone retailer with a take-back program.
+The dead-smartphone drawer is the classic. Inside: lithium batteries (a real fire risk if they get crushed in a garbage truck) plus gold, silver, and copper worth recovering. Wipe them first — our [beginner's wiping checklist]({{< relref "/blog/wiping-your-old-computer-before-recycling/" >}}) covers it — then bring them to an e-waste recycler or a phone retailer with a take-back program.
 
 ## 2. Printers
 
@@ -42,6 +42,6 @@ That voice assistant that stopped updating, the digital photo frame, the Wi-Fi p
 
 North Texas has more e-waste options than most people realize: municipal drop-off sites, retailer take-back programs, neighborhood collection events.
 
-Or skip the research. We take computers, parts, peripherals, cables, and mobile devices in any condition, working or not. See [what we accept](/hardware/), or [reach out](/contact/) if you've got something unusual. Bulk donations? We'll arrange a pickup — and you'll get a receipt for your records.
+Or skip the research. We take computers, parts, peripherals, cables, and mobile devices in any condition, working or not. See [what we accept]({{< relref "/hardware/" >}}), or [reach out]({{< relref "/contact/" >}}) if you've got something unusual. Bulk donations? We'll arrange a pickup — and you'll get a receipt for your records.
 
 So go open that closet. The good news: almost nothing in there is trash. It's just material waiting for its next life.

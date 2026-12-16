@@ -1,4 +1,7 @@
 baseURL = "https://rebootrepurpose.com/"
+# Generate relative URLs so the site works both at rebootrepurpose.com
+# (root) and at the temporary github.io preview address (subfolder).
+relativeURLs = true
 locale = "en-us"
 title = "Reboot Repurpose"
 timeZone = "America/Chicago"

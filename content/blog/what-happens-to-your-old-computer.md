@@ -24,14 +24,14 @@ Nothing gets processed by the boxful. Each machine is sorted individually — te
 
 ## Your data never leaves with the device
 
-Before anything takes any path, the drive gets securely erased. We treat every machine like it still holds someone's tax returns, family photos, and browser history — because it does. If you've already wiped it yourself, great. If not, that's what we're for. (New to wiping? We wrote a [beginner's checklist](/blog/wiping-your-old-computer-before-recycling/) you can follow in fifteen minutes.)
+Before anything takes any path, the drive gets securely erased. We treat every machine like it still holds someone's tax returns, family photos, and browser history — because it does. If you've already wiped it yourself, great. If not, that's what we're for. (New to wiping? We wrote a [beginner's checklist]({{< relref "/blog/wiping-your-old-computer-before-recycling/" >}}) you can follow in fifteen minutes.)
 
 ## Nothing goes to a landfill
 
-That's the promise we make on our [hardware page](/hardware/), and it's the one we refuse to bend on. Every device that comes through the door gets looked at, wiped, and given one of three second chances.
+That's the promise we make on our [hardware page]({{< relref "/hardware/" >}}), and it's the one we refuse to bend on. Every device that comes through the door gets looked at, wiped, and given one of three second chances.
 
 ## What you get in return
 
 A receipt for your records, a pickup option if you have more than fits in your trunk, and — harder to measure but very real — the knowledge that the thing you were about to drag to the curb became a kid's first working PC, a neighbor's affordable repair, or raw material for the next round of devices.
 
-So the next time your old computer disappears into our box, you know the story. Got hardware sitting around? See [what we accept](/hardware/) or [reach out](/contact/) — we're happy to come get it.
+So the next time your old computer disappears into our box, you know the story. Got hardware sitting around? See [what we accept]({{< relref "/hardware/" >}}) or [reach out]({{< relref "/contact/" >}}) — we're happy to come get it.
