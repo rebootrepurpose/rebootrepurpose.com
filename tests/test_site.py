@@ -234,6 +234,32 @@ else:
         else:
             ok("seo-image", "default share image present, 1200x630")
 
+# ---------------------------------------------------------------- 9. seo: social meta tags
+import glob
+for page in sorted(glob.glob(os.path.join(tmp, "**", "*.html"), recursive=True)):
+    rel = os.path.relpath(page, tmp)
+    html = open(page, encoding="utf-8").read()
+    if 'http-equiv="refresh"' in html:
+        continue  # Hugo pagination redirect stub, not a rendered page
+    m = re.search(r'<meta property="og:image" content="([^"]*)"', html)
+    if not m:
+        fail("seo-meta", f"{rel}: missing og:image")
+        continue
+    url = m.group(1)
+    if not url.startswith("https://rebootrepurpose.com/") or "//images" in url:
+        fail("seo-meta", f"{rel}: og:image not absolute/clean: {url}")
+    for tag in ('name="twitter:card"', 'name="twitter:title"',
+                'name="twitter:description"', 'name="twitter:image"'):
+        if tag not in html:
+            fail("seo-meta", f"{rel}: missing {tag}")
+# spot checks: blog post uses its own image; homepage uses the default
+post = open(os.path.join(tmp, "blog", "wiping-your-old-computer-before-recycling", "index.html"), encoding="utf-8").read()
+if "cybersecurity.webp" not in post:
+    fail("seo-meta", "blog post og:image is not its own image")
+home_html = open(os.path.join(tmp, "index.html"), encoding="utf-8").read()
+if "og-default.png" not in home_html:
+    fail("seo-meta", "homepage og:image is not the default image")
+
 # ------------------------------------------------------------------- summary
 print()
 if warnings:
