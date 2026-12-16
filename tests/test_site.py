@@ -117,8 +117,10 @@ for page in pages:
         if "alt=" not in tag:
             img_bad.append(rel_page)
 
-    # leaks + dead links
-    if "{{" in html or "}}" in html:
+    # leaks + dead links. Unrendered Hugo actions always appear as paired
+    # {{ ... }}, so the opening {{ is the reliable signal; a bare }} is not
+    # (nested JSON-LD legitimately ends in }}}).
+    if "{{" in html:
         leaks.append(rel_page)
     if re.search(r'href="#"', html):
         dead.append(rel_page)
@@ -215,6 +217,122 @@ if os.path.isfile(contact_html):
             )
 if not warnings:
     print("  PASS  placeholders     none")
+
+# ---------------------------------------------------------------- 8. seo: default share image
+og_default = os.path.join(ROOT, "static", "images", "og-default.png")
+if not os.path.exists(og_default):
+    fail("seo-image", "static/images/og-default.png is missing")
+else:
+    import struct
+    with open(og_default, "rb") as fh:
+        header = fh.read(24)
+    # PNG layout: 8-byte signature, 4-byte chunk length, "IHDR", width, height
+    if header[12:16] != b"IHDR":
+        fail("seo-image", "og-default.png is not a valid PNG")
+    else:
+        w, h = struct.unpack(">II", header[16:24])
+        if (w, h) != (1200, 630):
+            fail("seo-image", f"og-default.png is {w}x{h}, expected 1200x630")
+        else:
+            ok("seo-image", "default share image present, 1200x630")
+
+# ---------------------------------------------------------------- 9. seo: social meta tags
+import glob
+_before = len(failures)
+pages_checked = 0
+for page in sorted(glob.glob(os.path.join(tmp, "**", "*.html"), recursive=True)):
+    rel = os.path.relpath(page, tmp)
+    html = open(page, encoding="utf-8").read()
+    if 'http-equiv="refresh"' in html:
+        continue  # Hugo pagination redirect stub, not a rendered page
+    pages_checked += 1
+    m = re.search(r'<meta property="og:image" content="([^"]*)"', html)
+    if not m:
+        fail("seo-meta", f"{rel}: missing og:image")
+        continue
+    url = m.group(1)
+    if not url.startswith("https://rebootrepurpose.com/") or "//images" in url:
+        fail("seo-meta", f"{rel}: og:image not absolute/clean: {url}")
+    for tag in ('name="twitter:card"', 'name="twitter:title"',
+                'name="twitter:description"', 'name="twitter:image"'):
+        if tag not in html:
+            fail("seo-meta", f"{rel}: missing {tag}")
+# spot checks: blog post uses its own image; homepage uses the default
+post = open(os.path.join(tmp, "blog", "wiping-your-old-computer-before-recycling", "index.html"), encoding="utf-8").read()
+if "cybersecurity.webp" not in post:
+    fail("seo-meta", "blog post og:image is not its own image")
+home_html = open(os.path.join(tmp, "index.html"), encoding="utf-8").read()
+if "og-default.png" not in home_html:
+    fail("seo-meta", "homepage og:image is not the default image")
+if len(failures) == _before:
+    ok("seo-meta", f"og:image + twitter cards on {pages_checked} pages")
+
+# ---------------------------------------------------------------- 10. seo: LocalBusiness schema
+import json
+_before = len(failures)
+home_html = open(os.path.join(tmp, "index.html"), encoding="utf-8").read()
+blocks = re.findall(r'<script type="application/ld\+json">(.*?)</script>', home_html, re.S)
+lb = None
+for b in blocks:
+    try:
+        d = json.loads(b)
+    except json.JSONDecodeError as e:
+        fail("seo-schema", f"homepage ld+json is not valid JSON: {e}")
+        continue
+    if d.get("@type") == "LocalBusiness":
+        lb = d
+if lb is None:
+    fail("seo-schema", "homepage has no LocalBusiness JSON-LD")
+else:
+    for prop, expect in [("name", "Reboot Repurpose"), ("telephone", "+14694308495"),
+                         ("email", "contact@rebootrepurpose.com")]:
+        if lb.get(prop) != expect:
+            fail("seo-schema", f"LocalBusiness.{prop} = {lb.get(prop)!r}, expected {expect!r}")
+    hours = (lb.get("openingHoursSpecification") or [{}])[0]
+    if hours.get("opens") != "09:00" or hours.get("closes") != "17:00" \
+       or "Monday" not in hours.get("dayOfWeek", []) or "Saturday" in hours.get("dayOfWeek", []):
+        fail("seo-schema", f"openingHoursSpecification wrong: {hours}")
+    if not any("instagram.com/rebootrepurpose" in s for s in lb.get("sameAs", [])):
+        fail("seo-schema", "LocalBusiness.sameAs missing Instagram")
+# absence: a non-home page must not carry LocalBusiness
+about_html = open(os.path.join(tmp, "about", "index.html"), encoding="utf-8").read()
+if "LocalBusiness" in about_html:
+    fail("seo-schema", "LocalBusiness schema leaked onto /about/")
+if len(failures) == _before:
+    ok("seo-schema", "LocalBusiness JSON-LD on homepage, absent elsewhere")
+
+# ---------------------------------------------------------------- 11. seo: Article schema
+_before = len(failures)
+post_html = open(os.path.join(tmp, "blog", "wiping-your-old-computer-before-recycling", "index.html"), encoding="utf-8").read()
+art = None
+for b in re.findall(r'<script type="application/ld\+json">(.*?)</script>', post_html, re.S):
+    try:
+        d = json.loads(b)
+    except json.JSONDecodeError as e:
+        fail("seo-article", f"blog post ld+json is not valid JSON: {e}")
+        continue
+    if d.get("@type") == "Article":
+        art = d
+if art is None:
+    fail("seo-article", "blog post has no Article JSON-LD")
+else:
+    if not art.get("headline"):
+        fail("seo-article", "Article.headline missing")
+    if not re.match(r"^\d{4}-\d{2}-\d{2}$", str(art.get("datePublished", ""))):
+        fail("seo-article", f"datePublished not ISO: {art.get('datePublished')}")
+    img = art.get("image")
+    img0 = img[0] if isinstance(img, list) else img
+    if not str(img0).startswith("https://rebootrepurpose.com/images/"):
+        fail("seo-article", f"Article.image not absolute: {img0}")
+# absence: blog listing and a normal page must not carry Article
+listing = open(os.path.join(tmp, "blog", "index.html"), encoding="utf-8").read()
+if '"@type": "Article"' in listing or '"@type":"Article"' in listing:
+    fail("seo-article", "Article schema leaked onto /blog/ listing")
+about_html_4 = open(os.path.join(tmp, "about", "index.html"), encoding="utf-8").read()
+if '"Article"' in about_html_4:
+    fail("seo-article", "Article schema leaked onto /about/")
+if len(failures) == _before:
+    ok("seo-article", "Article JSON-LD on blog posts, absent on listing and /about/")
 
 # ------------------------------------------------------------------- summary
 print()
