@@ -1,0 +1,35 @@
+<svg viewBox="0 0 320 180" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="One head chef in a tall hat facing a crowd of line cooks arranged in rows, each apron carrying a small blue GPU chip badge.">
+  <style>
+    .sk-ink{fill:none;stroke:#0f1f3a;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+    .sk-thin{fill:none;stroke:#0f1f3a;stroke-width:1.6;stroke-linecap:round;opacity:.65}
+    .sk-green{fill:#358d68;stroke:#0f1f3a;stroke-width:2}
+    .sk-soft{fill:#ffffff;stroke:#0f1f3a;stroke-width:2}
+    .sk-label{fill:#0f1f3a;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;font-weight:700;letter-spacing:.02em;paint-order:stroke fill;stroke:#fdf8f0;stroke-width:3.5px;stroke-linejoin:round}
+  </style>
+  <rect width="320" height="180" fill="#fdf8f0"/>
+  <rect class="sk-thin" x="14" y="14" width="292" height="152" rx="10"/>
+  <rect class="sk-soft" x="34" y="34" width="30" height="18" rx="3"/>
+  <circle class="sk-soft" cx="49" cy="62" r="12"/>
+  <path class="sk-soft" d="M33 96 Q33 76 49 76 Q65 76 65 96 Z"/>
+  <path class="sk-ink" d="M40 96v18M58 96v18"/>
+  <g>
+    <circle class="sk-soft" cx="120" cy="52" r="8"/><rect class="sk-green" x="112" y="62" width="16" height="16" rx="3"/>
+    <circle class="sk-soft" cx="152" cy="52" r="8"/><rect class="sk-green" x="144" y="62" width="16" height="16" rx="3"/>
+    <circle class="sk-soft" cx="184" cy="52" r="8"/><rect class="sk-green" x="176" y="62" width="16" height="16" rx="3"/>
+    <circle class="sk-soft" cx="216" cy="52" r="8"/><rect class="sk-green" x="208" y="62" width="16" height="16" rx="3"/>
+    <circle class="sk-soft" cx="120" cy="88" r="8"/><rect class="sk-green" x="112" y="98" width="16" height="16" rx="3"/>
+    <circle class="sk-soft" cx="152" cy="88" r="8"/><rect class="sk-green" x="144" y="98" width="16" height="16" rx="3"/>
+    <circle class="sk-soft" cx="184" cy="88" r="8"/><rect class="sk-green" x="176" y="98" width="16" height="16" rx="3"/>
+    <circle class="sk-soft" cx="216" cy="88" r="8"/><rect class="sk-green" x="208" y="98" width="16" height="16" rx="3"/>
+    <circle class="sk-soft" cx="136" cy="124" r="8"/><rect class="sk-green" x="128" y="134" width="16" height="16" rx="3"/>
+    <circle class="sk-soft" cx="168" cy="124" r="8"/><rect class="sk-green" x="160" y="134" width="16" height="16" rx="3"/>
+    <circle class="sk-soft" cx="200" cy="124" r="8"/><rect class="sk-green" x="192" y="134" width="16" height="16" rx="3"/>
+    <circle class="sk-soft" cx="232" cy="124" r="8"/><rect class="sk-green" x="224" y="134" width="16" height="16" rx="3"/>
+  </g>
+  <rect x="116" y="66" width="8" height="6" rx="1" fill="#2b6cb0"/>
+  <rect x="148" y="66" width="8" height="6" rx="1" fill="#2b6cb0"/>
+  <rect x="180" y="66" width="8" height="6" rx="1" fill="#2b6cb0"/>
+  <rect x="212" y="66" width="8" height="6" rx="1" fill="#2b6cb0"/>
+  <text class="sk-label" x="20" y="160">CPU: 1 chef</text>
+  <text class="sk-label" x="120" y="164">GPU: the team</text>
+</svg>
