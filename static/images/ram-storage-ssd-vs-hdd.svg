@@ -1,0 +1,32 @@
+<svg viewBox="0 0 1280 720" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hand-drawn side-by-side comparison: an SSD chip with flash rows and connector pins beside an open hard drive showing concentric spinning platters and a thin read arm.">
+  <rect width="1280" height="720" fill="#fdf8f0"/>
+
+  <!-- SSD -->
+  <g font-family="system-ui, sans-serif" font-weight="700" fill="#0f1f3a" stroke="#fdf8f0" stroke-width="10" paint-order="stroke">
+    <text x="176" y="164" font-size="48" transform="rotate(-2 176 164)">SSD</text>
+    <text x="176" y="524" font-size="30" font-weight="600">flash chips · no moving parts</text>
+    <text x="176" y="566" font-size="30" font-weight="600">fast, silent, bump-resistant</text>
+  </g>
+  <rect x="170" y="210" width="340" height="230" rx="18" fill="#2b6cb0" opacity="0.92" stroke="#0f1f3a" stroke-width="6"/>
+  <rect x="210" y="258" width="260" height="26" rx="6" fill="#fdf8f0" opacity="0.85"/>
+  <rect x="210" y="318" width="180" height="26" rx="6" fill="#fdf8f0" opacity="0.85"/>
+  <circle cx="466" cy="248" r="10" fill="#fdf8f0"/>
+  <path d="M204 440 V474 M272 440 V474 M340 440 V474 M408 440 V474 M476 440 V474" stroke="#0f1f3a" stroke-width="6" stroke-linecap="round"/>
+  <path d="M540 262 l30 30 l-30 30 M584 262 l30 30 l-30 30" stroke="#0f1f3a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0.75"/>
+
+  <!-- vs -->
+  <text x="628" y="352" font-family="system-ui, sans-serif" font-size="44" font-weight="700" fill="#0f1f3a" opacity="0.45" transform="rotate(-6 640 340)">vs</text>
+
+  <!-- HDD -->
+  <g font-family="system-ui, sans-serif" font-weight="700" fill="#0f1f3a" stroke="#fdf8f0" stroke-width="10" paint-order="stroke">
+    <text x="856" y="128" font-size="48" transform="rotate(-2 856 128)">HDD</text>
+    <text x="756" y="566" font-size="30" font-weight="600">spinning platters · moving arm</text>
+    <text x="756" y="608" font-size="30" font-weight="600">cheaper per GB, more delicate</text>
+  </g>
+  <circle cx="920" cy="330" r="180" fill="#dfe7f0" stroke="#0f1f3a" stroke-width="6"/>
+  <circle cx="920" cy="330" r="130" stroke="#0f1f3a" stroke-width="4" opacity="0.5"/>
+  <circle cx="920" cy="330" r="80" stroke="#0f1f3a" stroke-width="4" opacity="0.5"/>
+  <circle cx="920" cy="330" r="18" fill="#0f1f3a"/>
+  <path d="M1084 474 L962 352" stroke="#0f1f3a" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="1092" cy="482" r="16" fill="#0f1f3a"/>
+</svg>
