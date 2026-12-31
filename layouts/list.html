@@ -9,7 +9,7 @@
   <div class="container">
     {{ if .Pages }}
     <div class="grid grid-3">
-      {{ range .Pages }}
+      {{ range .Paginator.Pages }}
       {{ partial "post-card.html" . }}
       {{ end }}
     </div>
