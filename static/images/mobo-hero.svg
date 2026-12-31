@@ -1,0 +1,46 @@
+<svg viewBox="0 0 320 180" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Sketch of a motherboard drawn as a city map from above: city hall building, downtown parking lot, express lane, warehouse district, power plant, and rulebook joined by roads.">
+  <style>
+    .sk-thin{fill:none;stroke:#0f1f3a;stroke-width:1.6;stroke-linecap:round;opacity:.65}
+    .sk-blue{fill:#2b6cb0;stroke:#0f1f3a;stroke-width:2}
+    .sk-green{fill:#358d68;stroke:#0f1f3a;stroke-width:2}
+    .sk-amber{fill:#e0a458;stroke:#0f1f3a;stroke-width:2}
+    .sk-soft{fill:#ffffff;stroke:#0f1f3a;stroke-width:2}
+    .sk-tint{fill:#edf2f7;stroke:#0f1f3a;stroke-width:2}
+    .sk-label{fill:#0f1f3a;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;font-weight:700;letter-spacing:.02em;paint-order:stroke fill;stroke:#fdf8f0;stroke-width:3.5px;stroke-linejoin:round}
+  </style>
+  <rect width="320" height="180" fill="#fdf8f0"/>
+  <rect class="sk-thin" x="14" y="14" width="292" height="152" rx="10"/>
+  <!-- board as city -->
+  <rect class="sk-tint" x="24" y="24" width="272" height="132" rx="6"/>
+  <path class="sk-thin" d="M32 96 H288"/>
+  <path class="sk-thin" d="M120 32 V150"/>
+  <!-- city hall -->
+  <rect class="sk-blue" x="44" y="44" width="44" height="34" rx="2"/>
+  <path class="sk-thin" d="M52 78 v10 M76 78 v10"/>
+  <text class="sk-label" x="66" y="90" text-anchor="middle">city hall</text>
+  <!-- downtown parking (RAM) -->
+  <rect class="sk-green" x="130" y="40" width="34" height="16" rx="2"/>
+  <rect class="sk-green" x="130" y="60" width="34" height="16" rx="2"/>
+  <circle class="sk-thin" cx="140" cy="48" r="1.4"/>
+  <circle class="sk-thin" cx="152" cy="48" r="1.4"/>
+  <circle class="sk-thin" cx="140" cy="68" r="1.4"/>
+  <circle class="sk-thin" cx="152" cy="68" r="1.4"/>
+  <text class="sk-label" x="147" y="90" text-anchor="middle">RAM downtown</text>
+  <!-- express lane -->
+  <path d="M120 112 H280" fill="none" stroke="#e0a458" stroke-width="5" stroke-linecap="round"/>
+  <text class="sk-label" x="180" y="128" text-anchor="middle">express lane</text>
+  <!-- warehouse -->
+  <rect class="sk-amber" x="40" y="110" width="50" height="30" rx="2"/>
+  <path class="sk-thin" d="M48 118 h34 M48 126 h34 M48 134 h34"/>
+  <text class="sk-label" x="65" y="152" text-anchor="middle">warehouse</text>
+  <!-- power plant -->
+  <rect class="sk-soft" x="240" y="132" width="30" height="18" rx="2"/>
+  <rect class="sk-amber" x="248" y="124" width="6" height="8" rx="1"/>
+  <text class="sk-label" x="255" y="128" text-anchor="middle">power</text>
+  <!-- rulebook -->
+  <path class="sk-soft" d="M250 40 Q256 36 262 40 V54 Q256 58 250 54 Z"/>
+  <path class="sk-soft" d="M262 40 Q268 36 274 40 V54 Q268 58 262 54 Z"/>
+  <text class="sk-label" x="262" y="68" text-anchor="middle">rulebook</text>
+  <!-- chipset junction -->
+  <circle class="sk-soft" cx="108" cy="120" r="8"/>
+</svg>

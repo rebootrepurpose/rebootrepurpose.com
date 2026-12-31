@@ -1,0 +1,33 @@
+<svg viewBox="0 0 320 180" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Rear I/O panel as city gates: four arched gates with icons for USB, audio, display, and network.">
+  <style>
+    .sk-ink{fill:none;stroke:#0f1f3a;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+    .sk-thin{fill:none;stroke:#0f1f3a;stroke-width:1.6;stroke-linecap:round;opacity:.65}
+    .sk-green{fill:#358d68;stroke:#0f1f3a;stroke-width:2}
+    .sk-blue{fill:#2b6cb0;stroke:#0f1f3a;stroke-width:2}
+    .sk-soft{fill:#ffffff;stroke:#0f1f3a;stroke-width:2}
+    .sk-tint{fill:#edf2f7;stroke:#0f1f3a;stroke-width:2}
+    .sk-label{fill:#0f1f3a;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;font-weight:700;letter-spacing:.02em;paint-order:stroke fill;stroke:#fdf8f0;stroke-width:3.5px;stroke-linejoin:round}
+  </style>
+  <rect width="320" height="180" fill="#fdf8f0"/>
+  <rect class="sk-thin" x="14" y="14" width="292" height="152" rx="10"/>
+  <text class="sk-label" x="160" y="30" text-anchor="middle">the rear I/O gates</text>
+  <path class="sk-thin" d="M20 110 H300"/>
+  <!-- gates -->
+  <path class="sk-ink" d="M40 110 V84 Q40 70 62 70 Q84 70 84 84 V110"/>
+  <path class="sk-ink" d="M100 110 V84 Q100 70 122 70 Q144 70 144 84 V110"/>
+  <path class="sk-ink" d="M160 110 V84 Q160 70 182 70 Q204 70 204 84 V110"/>
+  <path class="sk-ink" d="M220 110 V84 Q220 70 242 70 Q264 70 264 84 V110"/>
+  <!-- icons -->
+  <rect class="sk-soft" x="54" y="86" width="16" height="10" rx="1"/>
+  <path class="sk-thin" d="M58 86 v-4 M62 86 v-4 M66 86 v-4"/>
+  <circle class="sk-green" cx="116" cy="92" r="4"/>
+  <circle class="sk-blue" cx="128" cy="92" r="4"/>
+  <rect class="sk-soft" x="170" y="82" width="24" height="14" rx="1"/>
+  <path class="sk-thin" d="M182 96 v6 M176 102 h12"/>
+  <rect class="sk-tint" x="230" y="84" width="24" height="12" rx="1"/>
+  <path class="sk-thin" d="M236 90 h12 M244 87 L250 90 L244 93"/>
+  <text class="sk-label" x="62" y="124" text-anchor="middle">USB</text>
+  <text class="sk-label" x="122" y="124" text-anchor="middle">audio</text>
+  <text class="sk-label" x="182" y="124" text-anchor="middle">display</text>
+  <text class="sk-label" x="242" y="124" text-anchor="middle">network</text>
+</svg>
