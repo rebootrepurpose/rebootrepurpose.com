@@ -1,0 +1,31 @@
+<svg viewBox="0 0 320 180" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Sketch comparing two lockers: the left one overstuffed with books poking out and a bag spilling, the right one tidy with two neat shelves.">
+  <style>
+    .sk-thin{fill:none;stroke:#0f1f3a;stroke-width:1.6;stroke-linecap:round;opacity:.65}
+    .sk-blue{fill:#2b6cb0;stroke:#0f1f3a;stroke-width:2}
+    .sk-green{fill:#358d68;stroke:#0f1f3a;stroke-width:2}
+    .sk-amber{fill:#e0a458;stroke:#0f1f3a;stroke-width:2}
+    .sk-soft{fill:#ffffff;stroke:#0f1f3a;stroke-width:2}
+    .sk-tint{fill:#edf2f7;stroke:#0f1f3a;stroke-width:2}
+    .sk-label{fill:#0f1f3a;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;font-weight:700;letter-spacing:.02em;paint-order:stroke fill;stroke:#fdf8f0;stroke-width:3.5px;stroke-linejoin:round}
+  </style>
+  <rect width="320" height="180" fill="#fdf8f0"/>
+  <rect class="sk-thin" x="14" y="14" width="292" height="152" rx="10"/>
+  <!-- overstuffed locker -->
+  <rect class="sk-tint" x="30" y="30" width="80" height="110" rx="4"/>
+  <rect class="sk-green" x="40" y="22" width="8" height="14" rx="1"/>
+  <rect class="sk-blue" x="52" y="20" width="8" height="16" rx="1"/>
+  <rect class="sk-amber" x="64" y="22" width="8" height="14" rx="1"/>
+  <circle class="sk-amber" cx="92" cy="118" r="10"/>
+  <path class="sk-thin" d="M86 110 q6 -6 12 0"/>
+  <path class="sk-soft" d="M36 96 l10 -3 l3 8 l-10 3 Z"/>
+  <!-- arrow to the tidy side -->
+  <path class="sk-thin" d="M116 85 H160 M156 81 l6 4 l-6 4"/>
+  <!-- tidy locker -->
+  <rect class="sk-tint" x="170" y="30" width="80" height="110" rx="4"/>
+  <path class="sk-thin" d="M178 70 H242 M178 100 H242"/>
+  <rect class="sk-green" x="182" y="52" width="8" height="16" rx="1"/>
+  <rect class="sk-blue" x="194" y="54" width="8" height="14" rx="1"/>
+  <rect class="sk-amber" x="182" y="84" width="8" height="14" rx="1"/>
+  <text class="sk-label" x="70" y="152" text-anchor="middle">nearly full</text>
+  <text class="sk-label" x="210" y="152" text-anchor="middle">tidy locker</text>
+</svg>

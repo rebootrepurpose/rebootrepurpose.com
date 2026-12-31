@@ -1,0 +1,38 @@
+<svg viewBox="0 0 320 180" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Sketch of a laptop fan ringed with dust specks, amber heat waves curling toward clogged vent slits, and a CPU block below.">
+  <style>
+    .sk-thin{fill:none;stroke:#0f1f3a;stroke-width:1.6;stroke-linecap:round;opacity:.65}
+    .sk-blue{fill:#2b6cb0;stroke:#0f1f3a;stroke-width:2}
+    .sk-soft{fill:#ffffff;stroke:#0f1f3a;stroke-width:2}
+    .sk-tint{fill:#edf2f7;stroke:#0f1f3a;stroke-width:2}
+    .sk-label{fill:#0f1f3a;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;font-weight:700;letter-spacing:.02em;paint-order:stroke fill;stroke:#fdf8f0;stroke-width:3.5px;stroke-linejoin:round}
+  </style>
+  <rect width="320" height="180" fill="#fdf8f0"/>
+  <rect class="sk-thin" x="14" y="14" width="292" height="152" rx="10"/>
+  <!-- the fan -->
+  <circle class="sk-soft" cx="100" cy="80" r="20"/>
+  <path class="sk-thin" d="M100 64 Q106 74 100 80 M100 96 Q94 86 100 80 M84 80 Q94 74 100 80 M116 80 Q106 86 100 80"/>
+  <circle class="sk-tint" cx="100" cy="80" r="4"/>
+  <!-- dust -->
+  <circle cx="76" cy="60" r="1.5" fill="#0f1f3a"/>
+  <circle cx="124" cy="64" r="1.5" fill="#0f1f3a"/>
+  <circle cx="80" cy="102" r="1.5" fill="#0f1f3a"/>
+  <circle cx="120" cy="100" r="1.5" fill="#0f1f3a"/>
+  <circle cx="100" cy="54" r="1.5" fill="#0f1f3a"/>
+  <circle cx="100" cy="108" r="1.5" fill="#0f1f3a"/>
+  <circle cx="70" cy="84" r="1.5" fill="#0f1f3a"/>
+  <circle cx="130" cy="80" r="1.5" fill="#0f1f3a"/>
+  <!-- heat waves -->
+  <path stroke="#e0a458" stroke-width="2.2" fill="none" stroke-linecap="round" d="M124 76 q10 -4 20 0 q10 4 20 0"/>
+  <path stroke="#e0a458" stroke-width="2.2" fill="none" stroke-linecap="round" d="M124 88 q10 -4 20 0 q10 4 20 0"/>
+  <!-- clogged vents -->
+  <rect class="sk-thin" x="176" y="60" width="30" height="26" rx="4"/>
+  <rect class="sk-tint" x="180" y="66" width="4" height="14"/>
+  <rect class="sk-tint" x="188" y="66" width="4" height="14"/>
+  <rect class="sk-tint" x="196" y="66" width="4" height="14"/>
+  <!-- the CPU slowing itself -->
+  <rect class="sk-blue" x="60" y="120" width="26" height="12" rx="2"/>
+  <text class="sk-label" x="76" y="42" text-anchor="middle">dust</text>
+  <text class="sk-label" x="146" y="58" text-anchor="middle">heat waves</text>
+  <text class="sk-label" x="192" y="100" text-anchor="middle">clogged vents</text>
+  <text class="sk-label" x="73" y="146" text-anchor="middle">CPU</text>
+</svg>

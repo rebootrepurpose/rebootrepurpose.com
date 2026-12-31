@@ -1,0 +1,39 @@
+<svg viewBox="0 0 320 180" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Sketch of a sleepy laptop with closed eyes and a yawn, a snail crawling beside a cluttered desk of papers and a mug.">
+  <style>
+    .sk-thin{fill:none;stroke:#0f1f3a;stroke-width:1.6;stroke-linecap:round;opacity:.65}
+    .sk-blue{fill:#2b6cb0;stroke:#0f1f3a;stroke-width:2}
+    .sk-green{fill:#358d68;stroke:#0f1f3a;stroke-width:2}
+    .sk-amber{fill:#e0a458;stroke:#0f1f3a;stroke-width:2}
+    .sk-soft{fill:#ffffff;stroke:#0f1f3a;stroke-width:2}
+    .sk-tint{fill:#edf2f7;stroke:#0f1f3a;stroke-width:2}
+    .sk-ink{fill:none;stroke:#0f1f3a;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+    .sk-label{fill:#0f1f3a;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;font-weight:700;letter-spacing:.02em;paint-order:stroke fill;stroke:#fdf8f0;stroke-width:3.5px;stroke-linejoin:round}
+  </style>
+  <rect width="320" height="180" fill="#fdf8f0"/>
+  <rect class="sk-thin" x="14" y="14" width="292" height="152" rx="10"/>
+  <!-- sleepy laptop -->
+  <path class="sk-tint" d="M60 40 L150 40 L158 84 L52 84 Z"/>
+  <path class="sk-ink" d="M80 60 q6 5 12 0"/>
+  <path class="sk-ink" d="M110 60 q6 5 12 0"/>
+  <path class="sk-ink" d="M92 72 q8 5 16 0"/>
+  <path class="sk-thin" d="M160 24 h10 l-10 10 h10"/>
+  <path class="sk-thin" d="M174 30 h7 l-7 7 h7"/>
+  <path class="sk-tint" d="M52 90 L158 90 L170 118 L40 118 Z"/>
+  <!-- cluttered desk -->
+  <path class="sk-thin" d="M24 132 H296"/>
+  <path class="sk-soft" d="M182 126 l14 -4 l4 10 l-14 4 Z"/>
+  <path class="sk-soft" d="M204 128 l12 -3 l3 9 l-12 3 Z"/>
+  <rect class="sk-soft" x="268" y="120" width="10" height="12" rx="1"/>
+  <path class="sk-thin" d="M278 123 q6 3 0 7"/>
+  <!-- snail -->
+  <circle class="sk-amber" cx="246" cy="104" r="11"/>
+  <circle class="sk-thin" cx="246" cy="104" r="5"/>
+  <circle cx="246" cy="104" r="1.4" fill="#0f1f3a"/>
+  <path class="sk-thin" d="M234 115 q12 7 26 0"/>
+  <path class="sk-thin" d="M256 99 v-7 M260 101 v-5"/>
+  <circle cx="256" cy="91" r="1.2" fill="#0f1f3a"/>
+  <circle cx="260" cy="95" r="1.2" fill="#0f1f3a"/>
+  <text class="sk-label" x="105" y="26" text-anchor="middle">sleepy</text>
+  <text class="sk-label" x="200" y="116" text-anchor="middle">clutter</text>
+  <text class="sk-label" x="250" y="146" text-anchor="middle">snail pace</text>
+</svg>

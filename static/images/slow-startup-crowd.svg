@@ -1,0 +1,38 @@
+<svg viewBox="0 0 320 180" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Sketch of a doorway with a small laptop inside while a crowd of six classmates pushes toward it, arrows marking the rush.">
+  <style>
+    .sk-thin{fill:none;stroke:#0f1f3a;stroke-width:1.6;stroke-linecap:round;opacity:.65}
+    .sk-blue{fill:#2b6cb0;stroke:#0f1f3a;stroke-width:2}
+    .sk-green{fill:#358d68;stroke:#0f1f3a;stroke-width:2}
+    .sk-amber{fill:#e0a458;stroke:#0f1f3a;stroke-width:2}
+    .sk-soft{fill:#ffffff;stroke:#0f1f3a;stroke-width:2}
+    .sk-tint{fill:#edf2f7;stroke:#0f1f3a;stroke-width:2}
+    .sk-label{fill:#0f1f3a;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;font-weight:700;letter-spacing:.02em;paint-order:stroke fill;stroke:#fdf8f0;stroke-width:3.5px;stroke-linejoin:round}
+  </style>
+  <rect width="320" height="180" fill="#fdf8f0"/>
+  <rect class="sk-thin" x="14" y="14" width="292" height="152" rx="10"/>
+  <!-- doorway with the computer inside -->
+  <rect class="sk-tint" x="140" y="34" width="50" height="8"/>
+  <rect class="sk-soft" x="140" y="40" width="10" height="80"/>
+  <rect class="sk-soft" x="180" y="40" width="10" height="80"/>
+  <rect class="sk-tint" x="152" y="58" width="26" height="17" rx="2"/>
+  <path class="sk-thin" d="M150 78 H180"/>
+  <!-- the tagging-along crowd -->
+  <circle class="sk-soft" cx="56" cy="62" r="7"/>
+  <rect class="sk-green" x="48" y="70" width="16" height="10" rx="2"/>
+  <circle class="sk-soft" cx="80" cy="54" r="7"/>
+  <rect class="sk-soft" x="72" y="62" width="16" height="10" rx="2"/>
+  <circle class="sk-soft" cx="104" cy="62" r="7"/>
+  <rect class="sk-green" x="96" y="70" width="16" height="10" rx="2"/>
+  <circle class="sk-soft" cx="68" cy="88" r="7"/>
+  <rect class="sk-soft" x="60" y="96" width="16" height="10" rx="2"/>
+  <circle class="sk-soft" cx="92" cy="84" r="7"/>
+  <rect class="sk-green" x="84" y="92" width="16" height="10" rx="2"/>
+  <circle class="sk-soft" cx="116" cy="90" r="7"/>
+  <rect class="sk-soft" x="108" y="98" width="16" height="10" rx="2"/>
+  <!-- rush arrows -->
+  <path class="sk-thin" d="M128 68 H138 M134 64 l6 4 l-6 4"/>
+  <path class="sk-thin" d="M128 92 H138 M134 88 l6 4 l-6 4"/>
+  <path class="sk-thin" d="M24 126 H296"/>
+  <text class="sk-label" x="64" y="142" text-anchor="middle">tagging along</text>
+  <text class="sk-label" x="165" y="142" text-anchor="middle">startup apps</text>
+</svg>

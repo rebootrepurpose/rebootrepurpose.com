@@ -1,0 +1,43 @@
+<svg viewBox="0 0 320 180" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Doodle poster titled 5-minute speed-up with eight checked boxes in two columns and a pin at each top corner.">
+  <style>
+    .sk-thin{fill:none;stroke:#0f1f3a;stroke-width:1.6;stroke-linecap:round;opacity:.65}
+    .sk-amber{fill:#e0a458;stroke:#0f1f3a;stroke-width:2}
+    .sk-soft{fill:#ffffff;stroke:#0f1f3a;stroke-width:2}
+    .sk-check{fill:none;stroke:#358d68;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+    .sk-label{fill:#0f1f3a;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;font-weight:700;letter-spacing:.02em;paint-order:stroke fill;stroke:#fdf8f0;stroke-width:3.5px;stroke-linejoin:round}
+  </style>
+  <rect width="320" height="180" fill="#fdf8f0"/>
+  <rect class="sk-thin" x="14" y="14" width="292" height="152" rx="10"/>
+  <!-- the poster -->
+  <rect class="sk-soft" x="40" y="24" width="240" height="132" rx="6"/>
+  <circle class="sk-amber" cx="48" cy="32" r="2.5"/>
+  <circle class="sk-amber" cx="272" cy="32" r="2.5"/>
+  <text class="sk-label" x="160" y="42" text-anchor="middle">5-minute speed-up</text>
+  <!-- column one -->
+  <rect class="sk-thin" x="58" y="50" width="9" height="9" rx="1"/>
+  <path class="sk-check" d="M60 54 l4 4 l7 -8"/>
+  <path class="sk-thin" d="M72 54 h56"/>
+  <rect class="sk-thin" x="58" y="68" width="9" height="9" rx="1"/>
+  <path class="sk-check" d="M60 72 l4 4 l7 -8"/>
+  <path class="sk-thin" d="M72 72 h56"/>
+  <rect class="sk-thin" x="58" y="86" width="9" height="9" rx="1"/>
+  <path class="sk-check" d="M60 90 l4 4 l7 -8"/>
+  <path class="sk-thin" d="M72 90 h56"/>
+  <rect class="sk-thin" x="58" y="104" width="9" height="9" rx="1"/>
+  <path class="sk-check" d="M60 108 l4 4 l7 -8"/>
+  <path class="sk-thin" d="M72 108 h56"/>
+  <!-- column two -->
+  <rect class="sk-thin" x="168" y="50" width="9" height="9" rx="1"/>
+  <path class="sk-check" d="M170 54 l4 4 l7 -8"/>
+  <path class="sk-thin" d="M182 54 h56"/>
+  <rect class="sk-thin" x="168" y="68" width="9" height="9" rx="1"/>
+  <path class="sk-check" d="M170 72 l4 4 l7 -8"/>
+  <path class="sk-thin" d="M182 72 h56"/>
+  <rect class="sk-thin" x="168" y="86" width="9" height="9" rx="1"/>
+  <path class="sk-check" d="M170 90 l4 4 l7 -8"/>
+  <path class="sk-thin" d="M182 90 h56"/>
+  <rect class="sk-thin" x="168" y="104" width="9" height="9" rx="1"/>
+  <path class="sk-check" d="M170 108 l4 4 l7 -8"/>
+  <path class="sk-thin" d="M182 108 h56"/>
+  <text class="sk-label" x="160" y="136" text-anchor="middle">restart first!</text>
+</svg>
