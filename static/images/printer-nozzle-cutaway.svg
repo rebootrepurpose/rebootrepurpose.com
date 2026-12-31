@@ -1,0 +1,25 @@
+<svg viewBox="0 0 320 180" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hand-drawn cutaway of a hot end: a filament strand entering, an amber heater coil inside the block, and a molten bead squeezing from the nozzle tip onto fresh layers.">
+  <style>
+    .sk-thin{fill:none;stroke:#0f1f3a;stroke-width:1.6;stroke-linecap:round;opacity:.65}
+    .sk-amber{fill:#e0a458;stroke:#0f1f3a;stroke-width:2}
+    .sk-tint{fill:#edf2f7;stroke:#0f1f3a;stroke-width:2}
+    .sk-label{fill:#0f1f3a;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;font-weight:700;letter-spacing:.02em;paint-order:stroke fill;stroke:#fdf8f0;stroke-width:3.5px;stroke-linejoin:round}
+  </style>
+  <rect width="320" height="180" fill="#fdf8f0"/>
+  <rect class="sk-thin" x="14" y="14" width="292" height="152" rx="10"/>
+  <!-- filament entering -->
+  <path class="sk-thin" d="M150 28 V58"/>
+  <path class="sk-thin" d="M126 52 v-6 M138 50 v-6 M162 50 v-6 M170 52 v-6"/>
+  <!-- heater block with coil -->
+  <rect class="sk-tint" x="120" y="58" width="60" height="30" rx="3"/>
+  <path stroke="#e0a458" stroke-width="2" fill="none" stroke-linecap="round" d="M128 68 l8 -4 l8 4 l8 -4 l8 4 M128 78 l8 -4 l8 4 l8 -4 l8 4"/>
+  <!-- nozzle and melt bead -->
+  <path class="sk-amber" d="M144 88 L168 88 L156 102 Z"/>
+  <circle class="sk-amber" cx="156" cy="107" r="5.5"/>
+  <!-- fresh layers -->
+  <path stroke="#358d68" stroke-width="3" fill="none" stroke-linecap="round" d="M136 116 H176 M140 124 H172"/>
+  <text class="sk-label" x="150" y="24" text-anchor="middle">filament</text>
+  <text class="sk-label" x="214" y="64" text-anchor="middle">hot end</text>
+  <text class="sk-label" x="204" y="98" text-anchor="middle">nozzle</text>
+  <text class="sk-label" x="100" y="110" text-anchor="middle">melt</text>
+</svg>

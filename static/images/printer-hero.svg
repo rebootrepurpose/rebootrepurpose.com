@@ -1,0 +1,27 @@
+<svg viewBox="0 0 320 180" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Sketch of a 3D printer mid-print: frame, gantry, and nozzle laying a stack of green layers on the build plate while a toy takes shape.">
+  <style>
+    .sk-thin{fill:none;stroke:#0f1f3a;stroke-width:1.6;stroke-linecap:round;opacity:.65}
+    .sk-blue{fill:#2b6cb0;stroke:#0f1f3a;stroke-width:2}
+    .sk-amber{fill:#e0a458;stroke:#0f1f3a;stroke-width:2}
+    .sk-green{fill:#358d68;stroke:#0f1f3a;stroke-width:2}
+    .sk-label{fill:#0f1f3a;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;font-weight:700;letter-spacing:.02em;paint-order:stroke fill;stroke:#fdf8f0;stroke-width:3.5px;stroke-linejoin:round}
+  </style>
+  <rect width="320" height="180" fill="#fdf8f0"/>
+  <rect class="sk-thin" x="14" y="14" width="292" height="152" rx="10"/>
+  <!-- frame and gantry -->
+  <path class="sk-thin" d="M60 40 V140 M260 40 V140 M60 40 H260 M60 70 H260"/>
+  <!-- filament and carriage -->
+  <path class="sk-thin" d="M160 44 V66"/>
+  <rect class="sk-blue" x="150" y="66" width="20" height="10" rx="2"/>
+  <path class="sk-amber" d="M154 76 L166 76 L160 86 Z"/>
+  <!-- the toy appearing layer by layer -->
+  <rect class="sk-green" x="140" y="128" width="40" height="8" rx="1"/>
+  <rect class="sk-green" x="144" y="120" width="32" height="8" rx="1"/>
+  <rect class="sk-green" x="148" y="112" width="24" height="8" rx="1"/>
+  <rect class="sk-green" x="152" y="104" width="16" height="8" rx="1"/>
+  <!-- build plate -->
+  <path class="sk-thin" d="M70 140 H250"/>
+  <text class="sk-label" x="210" y="58" text-anchor="middle">nozzle</text>
+  <text class="sk-label" x="232" y="100" text-anchor="middle">layer by layer</text>
+  <text class="sk-label" x="160" y="152" text-anchor="middle">build plate</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg viewBox="0 0 320 180" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hand-drawn cross-sections: a panel of fine thin layer lines beside one of coarse thick layers, and two squares showing light versus dense infill hatching.">
+  <style>
+    .sk-thin{fill:none;stroke:#0f1f3a;stroke-width:1.6;stroke-linecap:round;opacity:.65}
+    .sk-label{fill:#0f1f3a;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;font-weight:700;letter-spacing:.02em;paint-order:stroke fill;stroke:#fdf8f0;stroke-width:3.5px;stroke-linejoin:round}
+  </style>
+  <rect width="320" height="180" fill="#fdf8f0"/>
+  <rect class="sk-thin" x="14" y="14" width="292" height="152" rx="10"/>
+  <!-- layer height comparison -->
+  <text class="sk-label" x="95" y="32" text-anchor="middle">fine layers</text>
+  <text class="sk-label" x="225" y="32" text-anchor="middle">coarse layers</text>
+  <rect class="sk-thin" x="40" y="36" width="110" height="60" rx="4"/>
+  <path class="sk-thin" d="M48 44 H142 M48 50 H142 M48 56 H142 M48 62 H142 M48 68 H142 M48 74 H142 M48 80 H142 M48 86 H142 M48 92 H142"/>
+  <rect class="sk-thin" x="170" y="36" width="110" height="60" rx="4"/>
+  <path stroke="#0f1f3a" stroke-width="3" opacity=".65" fill="none" stroke-linecap="round" d="M178 52 H272 M178 66 H272 M178 80 H272 M178 92 H272"/>
+  <!-- infill comparison -->
+  <rect class="sk-thin" x="60" y="118" width="36" height="36" rx="2"/>
+  <path class="sk-thin" d="M60 134 L76 118 M60 150 L90 120 M74 154 L96 132"/>
+  <rect class="sk-thin" x="200" y="118" width="36" height="36" rx="2"/>
+  <path class="sk-thin" d="M200 126 L208 118 M200 140 L222 118 M200 154 L236 118 M212 154 L236 130 M226 154 L236 144 M236 126 L228 118 M236 140 L214 118 M236 154 L200 118"/>
+  <text class="sk-label" x="78" y="162" text-anchor="middle">low infill</text>
+  <text class="sk-label" x="218" y="162" text-anchor="middle">dense infill</text>
+</svg>

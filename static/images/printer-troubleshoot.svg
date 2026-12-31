@@ -1,0 +1,20 @@
+<svg viewBox="0 0 320 180" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hand-drawn troubleshooting doodles: a crumpled amber first layer on one plate and wispy strands stretched between two posts on another.">
+  <style>
+    .sk-thin{fill:none;stroke:#0f1f3a;stroke-width:1.6;stroke-linecap:round;opacity:.65}
+    .sk-label{fill:#0f1f3a;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;font-weight:700;letter-spacing:.02em;paint-order:stroke fill;stroke:#fdf8f0;stroke-width:3.5px;stroke-linejoin:round}
+  </style>
+  <rect width="320" height="180" fill="#fdf8f0"/>
+  <rect class="sk-thin" x="14" y="14" width="292" height="152" rx="10"/>
+  <text class="sk-label" x="160" y="40" text-anchor="middle">oops!</text>
+  <rect class="sk-thin" stroke-dasharray="4 4" x="36" y="48" width="104" height="92" rx="4"/>
+  <rect class="sk-thin" stroke-dasharray="4 4" x="180" y="48" width="104" height="92" rx="4"/>
+  <!-- bad first layer -->
+  <path class="sk-thin" d="M44 128 H132"/>
+  <path stroke="#e0a458" stroke-width="2.5" fill="none" stroke-linecap="round" d="M56 124 q8 -16 20 -8 q8 6 16 -10"/>
+  <!-- stringing -->
+  <path class="sk-thin" d="M196 124 V92 M236 124 V92"/>
+  <path class="sk-thin" d="M198 96 q12 6 36 2 M200 104 q14 4 34 0"/>
+  <path class="sk-thin" d="M188 128 H248"/>
+  <text class="sk-label" x="88" y="148" text-anchor="middle">curling edges</text>
+  <text class="sk-label" x="218" y="148" text-anchor="middle">wispy hairs</text>
+</svg>
