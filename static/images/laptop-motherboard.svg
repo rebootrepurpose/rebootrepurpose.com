@@ -1,0 +1,41 @@
+<svg viewBox="0 0 320 180" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Top-down sketch of a laptop motherboard: a CPU square, two RAM sticks, an M.2 SSD stick, a fan, and ports, each marked with a label.">
+  <style>
+    .sk-thin{fill:none;stroke:#0f1f3a;stroke-width:1.6;stroke-linecap:round;opacity:.65}
+    .sk-blue{fill:#2b6cb0;stroke:#0f1f3a;stroke-width:2}
+    .sk-green{fill:#358d68;stroke:#0f1f3a;stroke-width:2}
+    .sk-amber{fill:#e0a458;stroke:#0f1f3a;stroke-width:2}
+    .sk-soft{fill:#ffffff;stroke:#0f1f3a;stroke-width:2}
+    .sk-tint{fill:#edf2f7;stroke:#0f1f3a;stroke-width:2}
+    .sk-label{fill:#0f1f3a;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;font-weight:700;letter-spacing:.02em;paint-order:stroke fill;stroke:#fdf8f0;stroke-width:3.5px;stroke-linejoin:round}
+  </style>
+  <rect width="320" height="180" fill="#fdf8f0"/>
+  <rect class="sk-thin" x="14" y="14" width="292" height="152" rx="10"/>
+  <text class="sk-label" x="160" y="30" text-anchor="middle">motherboard — top view</text>
+  <!-- board -->
+  <rect class="sk-tint" x="28" y="38" width="264" height="122" rx="8"/>
+  <!-- CPU -->
+  <rect class="sk-blue" x="48" y="54" width="46" height="46" rx="3"/>
+  <text class="sk-label" x="71" y="116" text-anchor="middle">CPU</text>
+  <!-- RAM sticks -->
+  <rect class="sk-green" x="116" y="50" width="14" height="56" rx="2"/>
+  <rect class="sk-green" x="138" y="50" width="14" height="56" rx="2"/>
+  <text class="sk-label" x="134" y="122" text-anchor="middle">RAM</text>
+  <!-- M.2 SSD -->
+  <rect class="sk-amber" x="172" y="56" width="72" height="14" rx="2"/>
+  <text class="sk-label" x="208" y="88" text-anchor="middle">M.2 SSD</text>
+  <!-- fan -->
+  <circle class="sk-soft" cx="256" cy="66" r="19"/>
+  <path class="sk-thin" d="M256 51 Q262 60 256 66 M256 81 Q250 72 256 66 M241 66 Q250 60 256 66 M271 66 Q262 72 256 66"/>
+  <circle class="sk-thin" cx="256" cy="66" r="4"/>
+  <text class="sk-label" x="256" y="102" text-anchor="middle">fan</text>
+  <!-- trace + vias -->
+  <path class="sk-thin" d="M44 132 H276"/>
+  <circle class="sk-thin" cx="100" cy="132" r="2.4"/>
+  <circle class="sk-thin" cx="190" cy="132" r="2.4"/>
+  <!-- ports + wi-fi -->
+  <rect class="sk-soft" x="44" y="142" width="16" height="10" rx="1"/>
+  <rect class="sk-soft" x="68" y="142" width="16" height="10" rx="1"/>
+  <rect class="sk-soft" x="92" y="142" width="16" height="10" rx="1"/>
+  <rect class="sk-blue" x="232" y="140" width="40" height="14" rx="2"/>
+  <text class="sk-label" x="252" y="130" text-anchor="middle">wi-fi</text>
+</svg>

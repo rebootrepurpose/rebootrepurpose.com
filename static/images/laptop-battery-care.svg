@@ -1,0 +1,43 @@
+<svg viewBox="0 0 320 180" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Four battery-care doodle panels: keep it cool and charge gently with check marks, avoid direct sun and punctures with crosses.">
+  <style>
+    .sk-ink{fill:none;stroke:#0f1f3a;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+    .sk-thin{fill:none;stroke:#0f1f3a;stroke-width:1.6;stroke-linecap:round;opacity:.65}
+    .sk-green{fill:#358d68;stroke:#0f1f3a;stroke-width:2}
+    .sk-amber{fill:#e0a458;stroke:#0f1f3a;stroke-width:2}
+    .sk-soft{fill:#ffffff;stroke:#0f1f3a;stroke-width:2}
+    .sk-tint{fill:#edf2f7;stroke:#0f1f3a;stroke-width:2}
+    .sk-label{fill:#0f1f3a;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;font-weight:700;letter-spacing:.02em;paint-order:stroke fill;stroke:#fdf8f0;stroke-width:3.5px;stroke-linejoin:round}
+  </style>
+  <rect width="320" height="180" fill="#fdf8f0"/>
+  <rect class="sk-thin" x="14" y="14" width="292" height="152" rx="10"/>
+  <!-- cell borders -->
+  <rect class="sk-thin" x="18" y="18" width="136" height="56" rx="6" stroke-dasharray="4 5"/>
+  <rect class="sk-thin" x="166" y="18" width="136" height="56" rx="6" stroke-dasharray="4 5"/>
+  <rect class="sk-thin" x="18" y="90" width="136" height="56" rx="6" stroke-dasharray="4 5"/>
+  <rect class="sk-thin" x="166" y="90" width="136" height="56" rx="6" stroke-dasharray="4 5"/>
+  <!-- do: keep cool (shade + laptop) -->
+  <path class="sk-green" d="M40 44 Q70 24 100 44" stroke-width="2.4"/>
+  <path class="sk-thin" d="M70 44 V56"/>
+  <rect class="sk-tint" x="56" y="52" width="34" height="9" rx="2"/>
+  <path class="sk-green" d="M118 30 l7 7 l14 -16" stroke-width="3" fill="none"/>
+  <text class="sk-label" x="86" y="86" text-anchor="middle">keep it cool</text>
+  <!-- dont: direct sun -->
+  <circle class="sk-amber" cx="196" cy="38" r="8"/>
+  <path class="sk-thin" d="M196 24v-4M196 52v4M182 38h-4M210 38h4M186 28l-3-3M206 48l3 3M206 28l3-3M186 48l-3 3"/>
+  <rect class="sk-tint" x="212" y="48" width="30" height="8" rx="2"/>
+  <path class="sk-ink" d="M262 26 L278 42 M278 26 L262 42" stroke-width="2.6"/>
+  <text class="sk-label" x="234" y="86" text-anchor="middle">no direct sun</text>
+  <!-- do: charge gently -->
+  <rect class="sk-soft" x="34" y="112" width="14" height="12" rx="2"/>
+  <path class="sk-thin" d="M48 118 Q62 118 62 126"/>
+  <rect class="sk-soft" x="66" y="108" width="46" height="20" rx="3"/>
+  <rect class="sk-green" x="69" y="111" width="20" height="14" rx="1"/>
+  <rect class="sk-soft" x="112" y="114" width="5" height="8" rx="1"/>
+  <path class="sk-green" d="M124 104 l7 7 l13 -15" stroke-width="3" fill="none"/>
+  <text class="sk-label" x="86" y="158" text-anchor="middle">charge gently</text>
+  <!-- dont: puncture -->
+  <rect class="sk-amber" x="190" y="110" width="42" height="18" rx="3"/>
+  <path class="sk-ink" d="M232 102 L240 120" stroke-width="2.6"/>
+  <path class="sk-ink" d="M262 100 L278 116 M278 100 L262 116" stroke-width="2.6"/>
+  <text class="sk-label" x="234" y="158" text-anchor="middle">never puncture</text>
+</svg>
