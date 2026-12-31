@@ -1,0 +1,17 @@
+<svg viewBox="0 0 320 180" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hand-drawn temperature dial: a half-circle arc from safe to wild with a needle resting in the middle and tick marks.">
+  <style>
+    .sk-thin{fill:none;stroke:#0f1f3a;stroke-width:1.6;stroke-linecap:round;opacity:.65}
+    .sk-soft{fill:#ffffff;stroke:#0f1f3a;stroke-width:2}
+    .sk-ink{fill:none;stroke:#0f1f3a;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+    .sk-label{fill:#0f1f3a;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;font-weight:700;letter-spacing:.02em;paint-order:stroke fill;stroke:#fdf8f0;stroke-width:3.5px;stroke-linejoin:round}
+  </style>
+  <rect width="320" height="180" fill="#fdf8f0"/>
+  <rect class="sk-thin" x="14" y="14" width="292" height="152" rx="10"/>
+  <path class="sk-thin" d="M100 110 A60 60 0 0 1 220 110"/>
+  <path class="sk-thin" d="M112 88 l-6 -4 M140 68 l-4 -6 M180 68 l4 -6 M208 88 l6 -4"/>
+  <path class="sk-ink" d="M160 110 L184 84"/>
+  <circle class="sk-soft" cx="160" cy="110" r="4"/>
+  <text class="sk-label" x="100" y="132" text-anchor="middle">safe</text>
+  <text class="sk-label" x="220" y="132" text-anchor="middle">wild</text>
+  <text class="sk-label" x="160" y="150" text-anchor="middle">temperature</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg viewBox="0 0 320 180" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hand-drawn sketch of a confident chat bubble with a green checkmark, beside a big amber cross, labeled confident but wrong.">
+  <style>
+    .sk-thin{fill:none;stroke:#0f1f3a;stroke-width:1.6;stroke-linecap:round;opacity:.65}
+    .sk-soft{fill:#ffffff;stroke:#0f1f3a;stroke-width:2}
+    .sk-check{fill:none;stroke:#358d68;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+    .sk-cross{fill:none;stroke:#e0a458;stroke-width:3;stroke-linecap:round}
+    .sk-label{fill:#0f1f3a;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;font-weight:700;letter-spacing:.02em;paint-order:stroke fill;stroke:#fdf8f0;stroke-width:3.5px;stroke-linejoin:round}
+  </style>
+  <rect width="320" height="180" fill="#fdf8f0"/>
+  <rect class="sk-thin" x="14" y="14" width="292" height="152" rx="10"/>
+  <rect class="sk-soft" x="100" y="44" width="90" height="44" rx="10"/>
+  <path class="sk-check" d="M118 66 l6 6 l12 -12"/>
+  <path class="sk-cross" d="M210 50 l16 16 M226 50 l-16 16"/>
+  <path class="sk-thin" d="M40 128 H280"/>
+  <text class="sk-label" x="160" y="110" text-anchor="middle">confident, wrong</text>
+  <text class="sk-label" x="160" y="142" text-anchor="middle">check the facts</text>
+</svg>

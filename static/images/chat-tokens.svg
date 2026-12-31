@@ -1,0 +1,24 @@
+<svg viewBox="0 0 320 180" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hand-drawn sentence split into numbered puzzle tiles reading The, cat, sat, on, the, with a dashed empty slot waiting at the end.">
+  <style>
+    .sk-thin{fill:none;stroke:#0f1f3a;stroke-width:1.6;stroke-linecap:round;opacity:.65}
+    .sk-tint{fill:#edf2f7;stroke:#0f1f3a;stroke-width:2}
+    .sk-label{fill:#0f1f3a;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;font-weight:700;letter-spacing:.02em;paint-order:stroke fill;stroke:#fdf8f0;stroke-width:3.5px;stroke-linejoin:round}
+  </style>
+  <rect width="320" height="180" fill="#fdf8f0"/>
+  <rect class="sk-thin" x="14" y="14" width="292" height="152" rx="10"/>
+  <rect class="sk-tint" x="40" y="60" width="44" height="26" rx="3"/>
+  <text class="sk-label" x="62" y="77" text-anchor="middle">The</text>
+  <rect class="sk-tint" x="88" y="60" width="36" height="26" rx="3"/>
+  <text class="sk-label" x="106" y="77" text-anchor="middle">cat</text>
+  <rect class="sk-tint" x="128" y="60" width="32" height="26" rx="3"/>
+  <text class="sk-label" x="144" y="77" text-anchor="middle">sat</text>
+  <rect class="sk-tint" x="164" y="60" width="28" height="26" rx="3"/>
+  <text class="sk-label" x="178" y="77" text-anchor="middle">on</text>
+  <rect class="sk-tint" x="196" y="60" width="44" height="26" rx="3"/>
+  <text class="sk-label" x="218" y="77" text-anchor="middle">the</text>
+  <rect class="sk-thin" stroke-dasharray="4 4" x="244" y="60" width="40" height="26" rx="3"/>
+  <text class="sk-label" x="264" y="77" text-anchor="middle">?</text>
+  <text class="sk-label" x="100" y="104" text-anchor="middle">tokens</text>
+  <text class="sk-label" x="264" y="104" text-anchor="middle">empty slot</text>
+  <text class="sk-label" x="160" y="132" text-anchor="middle">a sentence, tile by tile</text>
+</svg>
