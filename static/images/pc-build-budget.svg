@@ -1,0 +1,31 @@
+<svg viewBox="0 0 320 180" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hand-drawn pie chart of the example budget split: a 45 percent slice for CPU and GPU, 15 percent for the motherboard, smaller slices for RAM, SSD, PSU, case, and peripherals, with a calculator doodle labeled check prices.">
+  <style>
+    .sk-ink{fill:none;stroke:#0f1f3a;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+    .sk-thin{fill:none;stroke:#0f1f3a;stroke-width:1.6;stroke-linecap:round;opacity:.65}
+    .sk-blue{fill:#2b6cb0;stroke:#0f1f3a;stroke-width:2}
+    .sk-green{fill:#358d68;stroke:#0f1f3a;stroke-width:2}
+    .sk-soft{fill:#ffffff;stroke:#0f1f3a;stroke-width:2}
+    .sk-tint{fill:#edf2f7;stroke:#0f1f3a;stroke-width:2}
+    .sk-label{fill:#0f1f3a;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;font-weight:700;letter-spacing:.02em;paint-order:stroke fill;stroke:#fdf8f0;stroke-width:3.5px;stroke-linejoin:round}
+  </style>
+  <rect width="320" height="180" fill="#fdf8f0"/>
+  <rect class="sk-thin" x="14" y="14" width="292" height="152" rx="10"/>
+  <circle class="sk-ink" cx="120" cy="90" r="58"/>
+  <path class="sk-blue" d="M120 90 L120 32 A58 58 0 0 1 137.9 145.2 Z" opacity="0.9"/>
+  <path class="sk-green" d="M120 90 L137.9 145.2 A58 58 0 0 1 85.9 136.9 Z" opacity="0.9"/>
+  <path class="sk-ink" d="M120 90 L137.9 145.2 M120 90 L85.9 136.9 M120 90 L64.8 107.9 M120 90 L64.9 72.1 M120 90 L80.3 47.7 M120 90 L102.1 34.8"/>
+  <text class="sk-label" x="190" y="48">45% CPU + GPU</text>
+  <text class="sk-label" x="190" y="64">15% motherboard</text>
+  <text class="sk-label" x="190" y="80">10% RAM</text>
+  <text class="sk-label" x="190" y="96">10% SSD</text>
+  <text class="sk-label" x="190" y="112">8% PSU</text>
+  <text class="sk-label" x="190" y="128">7% case + fans</text>
+  <text class="sk-label" x="190" y="144">5% peripherals</text>
+  <rect class="sk-soft" x="22" y="94" width="36" height="50" rx="5"/>
+  <rect class="sk-tint" x="27" y="100" width="26" height="12" rx="2"/>
+  <rect x="29" y="120" width="9" height="7" rx="1.5" fill="#0f1f3a"/>
+  <rect x="41" y="120" width="9" height="7" rx="1.5" fill="#0f1f3a"/>
+  <rect x="29" y="131" width="9" height="7" rx="1.5" fill="#0f1f3a"/>
+  <rect x="41" y="131" width="9" height="7" rx="1.5" fill="#0f1f3a"/>
+  <text class="sk-label" x="24" y="158">check prices</text>
+</svg>

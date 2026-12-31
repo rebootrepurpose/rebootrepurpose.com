@@ -1,0 +1,38 @@
+<svg viewBox="0 0 320 180" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Five-panel comic strip of the build: prep the table, seat the CPU and RAM, mount the motherboard, add the power supply and GPU, then press the power button.">
+  <style>
+    .sk-ink{fill:none;stroke:#0f1f3a;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+    .sk-thin{fill:none;stroke:#0f1f3a;stroke-width:1.6;stroke-linecap:round;opacity:.65}
+    .sk-blue{fill:#2b6cb0;stroke:#0f1f3a;stroke-width:2}
+    .sk-green{fill:#358d68;stroke:#0f1f3a;stroke-width:2}
+    .sk-soft{fill:#ffffff;stroke:#0f1f3a;stroke-width:2}
+    .sk-label{fill:#0f1f3a;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;font-weight:700;letter-spacing:.02em;paint-order:stroke fill;stroke:#fdf8f0;stroke-width:3.5px;stroke-linejoin:round}
+  </style>
+  <rect width="320" height="180" fill="#fdf8f0"/>
+  <rect class="sk-thin" x="14" y="14" width="292" height="152" rx="10"/>
+  <rect class="sk-soft" x="24" y="40" width="50" height="60" rx="4"/>
+  <rect class="sk-soft" x="80" y="40" width="50" height="60" rx="4"/>
+  <rect class="sk-soft" x="136" y="40" width="50" height="60" rx="4"/>
+  <rect class="sk-soft" x="192" y="40" width="50" height="60" rx="4"/>
+  <rect class="sk-soft" x="248" y="40" width="50" height="60" rx="4"/>
+  <text class="sk-label" x="49" y="32" text-anchor="middle">1</text>
+  <text class="sk-label" x="105" y="32" text-anchor="middle">2</text>
+  <text class="sk-label" x="161" y="32" text-anchor="middle">3</text>
+  <text class="sk-label" x="217" y="32" text-anchor="middle">4</text>
+  <text class="sk-label" x="273" y="32" text-anchor="middle">5</text>
+  <path class="sk-ink" d="M34 84h30M52 70l14-6"/>
+  <rect class="sk-green" x="88" y="56" width="34" height="30" rx="2" opacity="0.9"/>
+  <rect class="sk-ink" x="94" y="62" width="10" height="10" rx="1"/>
+  <path class="sk-ink" d="M110 60v18"/>
+  <rect class="sk-ink" x="144" y="54" width="34" height="34" rx="3"/>
+  <rect class="sk-green" x="150" y="60" width="22" height="22" rx="2" opacity="0.9"/>
+  <rect class="sk-soft" x="200" y="54" width="16" height="14" rx="2"/>
+  <rect class="sk-blue" x="220" y="60" width="16" height="8" rx="2"/>
+  <circle class="sk-ink" cx="273" cy="66" r="8"/>
+  <path class="sk-ink" d="M273 58v-6"/>
+  <text class="sk-label" x="49" y="126" text-anchor="middle">prep</text>
+  <text class="sk-label" x="105" y="126" text-anchor="middle">seat</text>
+  <text class="sk-label" x="161" y="126" text-anchor="middle">mount</text>
+  <text class="sk-label" x="217" y="126" text-anchor="middle">power</text>
+  <text class="sk-label" x="273" y="126" text-anchor="middle">boot</text>
+  <text class="sk-label" x="160" y="156" text-anchor="middle">empty table to first power press</text>
+</svg>
