@@ -227,3 +227,11 @@ Collect feedback; route any requested changes to the owning file (copy → Task 
 - Spec coverage: outline (Task 1), both illustrations (Tasks 2–3), word cap (Task 1 Step 3 + Task 4 Step 2), category "Learning" (Task 1 front matter, suite validates the term page builds), internal link (Task 1 Step 1 §5), preview handoff (Task 4 Step 3).
 - Type/path consistency: `/images/cpu-kitchen-hero.svg` and `/images/cpu-kitchen-diagram.svg` match across Tasks 1–3; viewBoxes fixed in Global Constraints and each task.
 - Red/green flow: Task 1 intentionally leaves the suite red on the missing hero image (1 `[images]` failure) and 5 broken links; Task 2 narrows to the single broken diagram link; Task 3 goes green. Each run step names the expected state, so a wrong expectation is caught immediately.
+---
+
+## Execution postscript (added at final review, 2026-12-31)
+
+Two corrections surfaced during execution and verified by the final reviewer; future content posts should follow these instead of re-deriving them:
+
+1. **Body-embedded images:** `{{ "<path>" | relURL }}` template actions do NOT evaluate inside Markdown content — they leak into output verbatim (the suite's `[leaks]` check catches this). Use a root-absolute path in `src` instead (e.g. `src="/images/x.svg"`); Hugo rewrites it to a page-relative URL at render time under `relativeURLs = true`, so the github.io subfolder preview still works. Verified via scratch builds and the built page (`../../images/...`).
+2. **Red-state link count:** a new post's hero renders on 5 pages, not 4 — the article itself, the homepage card, `/blog/`, `/blog/page/2/` (pagination also renders the new card), and the category term page. With both new images missing, the expected broken-link count is 6, not 5.
