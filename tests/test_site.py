@@ -334,6 +334,26 @@ if '"Article"' in about_html_4:
 if len(failures) == _before:
     ok("seo-article", "Article JSON-LD on blog posts, absent on listing and /about/")
 
+# ------------------------------------------------- 12. internal link syntax
+import glob
+_before = len(failures)
+# Hugo 0.172.2 renders the relref shortcode as plain text instead of an
+# anchor, and relativeURLs only rewrites path-only links, so internal links
+# must be written as [text](/path/).
+for path in sorted(glob.glob(os.path.join(ROOT, "content", "**", "*.md"), recursive=True)):
+    rel = os.path.relpath(path, ROOT)
+    src = open(path, encoding="utf-8").read()
+    for m in re.finditer(r'\{\{<\s*relref\b[^>]*>\}\}', src):
+        fail("internal-links",
+             f"{rel}: relref shortcode renders as plain text on Hugo 0.172.2 "
+             "- use a path-only markdown link")
+    for m in re.finditer(r'\]\(https?://rebootrepurpose\.com/[^)]*\)', src):
+        fail("internal-links",
+             f"{rel}: internal link is domain-prefixed "
+             "- use a path-only link so relativeURLs rewrites it")
+if len(failures) == _before:
+    ok("internal-links", "no relref shortcodes; all internal links path-only")
+
 # ------------------------------------------------------------------- summary
 print()
 if warnings:

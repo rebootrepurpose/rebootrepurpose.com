@@ -34,9 +34,9 @@ Here is the whole neighborhood, labeled:
 
 The CPU — short for central processing unit — is the principal's office: a chip that follows instructions like "open this app" or "calculate that." Everything you click passes through it.
 
-The GPU is the art room next door: a chip that specializes in drawing images and video. Most everyday laptops build it into the CPU itself — called integrated graphics — while gaming and creator laptops add a dedicated GPU; see {{< relref "/blog/what-a-gpu-does-and-why-gamers-and-ai-researchers-need-one/" >}}.
+The GPU is the art room next door: a chip that specializes in drawing images and video. Most everyday laptops build it into the CPU itself — called integrated graphics — while gaming and creator laptops add a dedicated GPU; see [what a GPU does](/blog/what-a-gpu-does-and-why-gamers-and-ai-researchers-need-one/).
 
-RAM — short for memory — is the classroom desks: temporary working memory where active work happens; open documents and browser tabs live there until power-off. Some laptops seat RAM in removable slots; others solder it to the board, so check specs before buying. {{< relref "/blog/ram-storage-whats-the-difference/" >}} covers how much you need.
+RAM — short for memory — is the classroom desks: temporary working memory where active work happens; open documents and browser tabs live there until power-off. Some laptops seat RAM in removable slots; others solder it to the board, so check specs before buying. [RAM vs. Storage](/blog/ram-storage-whats-the-difference/) covers how much you need.
 
 Storage is the library: files, apps, and photos stay there even when the laptop is off. Modern machines use an SSD — flash-based storage with no moving parts; older ones used HDDs, spinning disks that are slower and more delicate. A common SSD format is M.2: a slim stick-shaped drive smaller than a paperback.
 
@@ -96,7 +96,7 @@ A small Wi-Fi and Bluetooth card — a tiny circuit board — keeps you connecte
 
 Curious for a peek? Do not open a laptop while it is plugged in or still under warranty — live current and coverage are real concerns. Never puncture or pry at the battery; damage there can fight back.
 
-My recommendation: ask a parent or guardian, or practice on an old, unplugged machine with an adult nearby. Fun fact: laptops are harder to upgrade than desktops — parts are miniaturized, shaped to fit the case, and often soldered, so today's memory and storage may be the last you ever add. {{< relref "/blog/how-to-build-your-first-pc-on-a-budget/" >}} shows the desktop side.
+My recommendation: ask a parent or guardian, or practice on an old, unplugged machine with an adult nearby. Fun fact: laptops are harder to upgrade than desktops — parts are miniaturized, shaped to fit the case, and often soldered, so today's memory and storage may be the last you ever add. [The PC build guide](/blog/how-to-build-your-first-pc-on-a-budget/) shows the desktop side.
 
 ## Where the analogy breaks down
 

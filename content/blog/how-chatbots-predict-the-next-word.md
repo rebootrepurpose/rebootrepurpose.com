@@ -10,9 +10,9 @@ Your phone suggests the next word as you text. A chatbot does the same thing, on
 
 ## The autocomplete on steroids
 
-A large language model (LLM) is software trained on huge amounts of text to predict the next token — the small piece of a word or sentence — given everything written so far. It is not a single trick but a family of tools, and the cousin post {{< relref "/blog/what-ai-actually-is-and-what-it-isnt/" >}} explains the bigger picture.
+A large language model (LLM) is software trained on huge amounts of text to predict the next token — the small piece of a word or sentence — given everything written so far. It is not a single trick but a family of tools, and the cousin post [what AI actually is](/blog/what-ai-actually-is-and-what-it-isnt/) explains the bigger picture.
 
-Keyboard autocomplete predicts one word; this loop predicts hundreds in a row. Training the library-sized pattern file runs on piles of chips at once — the parallel muscle behind {{< relref "/blog/what-a-gpu-does-and-why-gamers-and-ai-researchers-need-one/" >}}. My mental image is a player of a "finish the sentence" game: the training text is the giant library the player has read, and every answer comes from ranked guesses shaped by that reading.
+Keyboard autocomplete predicts one word; this loop predicts hundreds in a row. Training the library-sized pattern file runs on piles of chips at once — the parallel muscle behind [what a GPU does](/blog/what-a-gpu-does-and-why-gamers-and-ai-researchers-need-one/). My mental image is a player of a "finish the sentence" game: the training text is the giant library the player has read, and every answer comes from ranked guesses shaped by that reading.
 
 ## Words become tiles: tokens
 

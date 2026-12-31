@@ -12,7 +12,7 @@ Your CPU, RAM, graphics card, and storage never speak to each other directly. Th
 
 Think of the motherboard as a city: the board is the map and infrastructure, and every component is a neighborhood with its own job.
 
-The CPU socket — the seat where the processor clicks in — is city hall, where decisions get made. RAM slots are the busy downtown parking lot, parked close to city hall so messages travel short distances. PCIe slots — the long expansion slots — are express lanes reserved for big visitors like the graphics card; {{< relref "/blog/what-a-gpu-does-and-why-gamers-and-ai-researchers-need-one/" >}} covers what rides there.
+The CPU socket — the seat where the processor clicks in — is city hall, where decisions get made. RAM slots are the busy downtown parking lot, parked close to city hall so messages travel short distances. PCIe slots — the long expansion slots — are express lanes reserved for big visitors like the graphics card; [what a GPU does](/blog/what-a-gpu-does-and-why-gamers-and-ai-researchers-need-one/) covers what rides there.
 
 Storage takes the roads to the warehouse district: M.2 slots hold slim, stick-shaped SSDs, while SATA ports — smaller connectors — serve drives and some SSDs.
 
@@ -90,7 +90,7 @@ The rear I/O panel is the city gates: the ports reachable from outside — USB, 
 
 ## Sizes, and one myth to bust
 
-Boards come in three common sizes: ATX, the large family pizza; micro-ATX, the medium; and mini-ITX, the personal pan. Smaller boards fit smaller cases but offer fewer slots and sometimes fewer storage roads. Fitting one into a case is a job in itself: {{< relref "/blog/how-to-build-your-first-pc-on-a-budget/" >}} walks through the seating and screws.
+Boards come in three common sizes: ATX, the large family pizza; micro-ATX, the medium; and mini-ITX, the personal pan. Smaller boards fit smaller cases but offer fewer slots and sometimes fewer storage roads. Fitting one into a case is a job in itself: [the PC build guide](/blog/how-to-build-your-first-pc-on-a-budget/) walks through the seating and screws.
 
 The myth: "a fancier motherboard makes the computer faster." Not directly — speed comes from the CPU, RAM, and storage. A nicer board mainly buys compatibility, features, and upgrade room: more lanes, steadier power, newer ports.
 

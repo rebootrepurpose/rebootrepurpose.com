@@ -92,7 +92,7 @@ That's why unsaved work vanishes in a crash — a sudden stop where a program qu
 
 ## Where the analogy breaks down
 
-A real desk isn't wiped when you walk away, but RAM is cleared the moment power drops. And a shelf holds whole books, while the computer copies pieces of files onto the desk as needed — the CPU can only juggle so much at once. The chip doing the juggling has its own explainer: [how a computer's CPU works]({{< relref "/blog/how-a-cpu-works-kitchen-analogy/" >}}), told through a busy kitchen.
+A real desk isn't wiped when you walk away, but RAM is cleared the moment power drops. And a shelf holds whole books, while the computer copies pieces of files onto the desk as needed — the CPU can only juggle so much at once. The chip doing the juggling has its own explainer: [how a computer's CPU works](/blog/how-a-cpu-works-kitchen-analogy/), told through a busy kitchen.
 
 ## The 30-second recap
 
