@@ -1,0 +1,41 @@
+<svg viewBox="0 0 1280 720" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hand-drawn split comparison: on the left a tidy desk with one open book, labeled free RAM with room to work; on the right the same desk buried under a leaning stack of books and a toppled mug, labeled full RAM with no room to work.">
+  <rect width="1280" height="720" fill="#fdf8f0"/>
+  <path d="M640 60 V660" stroke="#0f1f3a" stroke-width="3" stroke-dasharray="10 12" opacity="0.4" stroke-linecap="round"/>
+  <rect x="664" y="64" width="572" height="592" rx="24" fill="#e0a458" opacity="0.1"/>
+
+  <!-- tidy side -->
+  <g font-family="system-ui, sans-serif" font-weight="700" fill="#0f1f3a" stroke="#fdf8f0" stroke-width="10" paint-order="stroke">
+    <text x="112" y="126" font-size="44" transform="rotate(-2 112 126)">FREE RAM</text>
+    <text x="112" y="172" font-size="30" font-weight="600" transform="rotate(-2 112 172)">room to work</text>
+  </g>
+  <path d="M120 433 Q340 427 560 434 L560 449 Q340 455 120 448 Z" fill="#2b6cb0" opacity="0.92" stroke="#0f1f3a" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M150 449 V600 M530 449 V600" stroke="#0f1f3a" stroke-width="6" stroke-linecap="round"/>
+  <rect x="250" y="396" width="120" height="26" rx="4" fill="#358d68" opacity="0.92" stroke="#0f1f3a" stroke-width="4" transform="rotate(-2 310 409)"/>
+  <path d="M420 420 L472 394" stroke="#e0a458" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="486" cy="388" r="16" fill="#eac9a6" stroke="#0f1f3a" stroke-width="4"/>
+  <path d="M500 396 Q530 410 548 428" stroke="#0f1f3a" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- cluttered side -->
+  <g font-family="system-ui, sans-serif" font-weight="700" fill="#0f1f3a" stroke="#fdf8f0" stroke-width="10" paint-order="stroke">
+    <text x="712" y="126" font-size="44" transform="rotate(-2 712 126)">FULL RAM</text>
+    <text x="712" y="172" font-size="30" font-weight="600" transform="rotate(-2 712 172)">no room to work</text>
+  </g>
+  <path d="M720 433 Q940 427 1160 434 L1160 449 Q940 455 720 448 Z" fill="#2b6cb0" opacity="0.92" stroke="#0f1f3a" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M750 449 V600 M1130 449 V600" stroke="#0f1f3a" stroke-width="6" stroke-linecap="round"/>
+  <g stroke="#0f1f3a" stroke-width="4" stroke-linejoin="round">
+    <rect x="760" y="396" width="150" height="26" rx="4" fill="#e0a458" opacity="0.92" transform="rotate(-3 835 409)"/>
+    <rect x="770" y="366" width="140" height="26" rx="4" fill="#358d68" opacity="0.92" transform="rotate(4 840 379)"/>
+    <rect x="755" y="336" width="155" height="26" rx="4" fill="#e0a458" opacity="0.92" transform="rotate(-5 832 349)"/>
+    <rect x="775" y="306" width="135" height="26" rx="4" fill="#2b6cb0" opacity="0.92" transform="rotate(6 842 319)"/>
+    <rect x="760" y="276" width="150" height="26" rx="4" fill="#e0a458" opacity="0.92" transform="rotate(-4 835 289)"/>
+  </g>
+  <g stroke="#0f1f3a" stroke-width="4">
+    <circle cx="1052" cy="408" r="26" fill="#ffffff" transform="rotate(18 1052 408)"/>
+    <path d="M1074 396 q18 4 16 20" fill="none" stroke-linecap="round"/>
+  </g>
+  <path d="M1082 424 q30 12 42 28" stroke="#0f1f3a" stroke-width="4" opacity="0.4" stroke-linecap="round"/>
+  <path d="M1120 236 q42 30 30 84 M1150 306 l-8 22 M1150 306 l14 18" stroke="#0f1f3a" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <g font-family="system-ui, sans-serif" font-weight="700" fill="#0f1f3a" stroke="#fdf8f0" stroke-width="9" paint-order="stroke">
+    <text x="1024" y="222" font-size="28" transform="rotate(-3 1024 222)">slows down</text>
+  </g>
+</svg>

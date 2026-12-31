@@ -1,0 +1,38 @@
+<svg viewBox="0 0 1280 720" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hand-drawn scene: a book lifts off the bookshelf and travels along a dotted arc toward the desk, with faint ghost outlines trailing it to show motion, while a hand waits on the desk.">
+  <rect width="1280" height="720" fill="#fdf8f0"/>
+
+  <!-- shelf -->
+  <path d="M110 120 Q112 360 108 600 L420 604 Q424 360 418 118 Z" stroke="#0f1f3a" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M112 290 H418 M112 450 H420" stroke="#0f1f3a" stroke-width="4" opacity="0.8" stroke-linecap="round"/>
+  <g stroke="#0f1f3a" stroke-width="4" stroke-linejoin="round">
+    <rect x="140" y="180" width="30" height="100" rx="4" fill="#2b6cb0" opacity="0.92"/>
+    <rect x="182" y="190" width="26" height="90" rx="4" fill="#358d68" opacity="0.92" transform="rotate(2 195 235)"/>
+    <rect x="220" y="170" width="36" height="110" rx="4" fill="#358d68" opacity="0.92"/>
+    <rect x="140" y="340" width="28" height="100" rx="4" fill="#358d68" opacity="0.92"/>
+    <rect x="180" y="330" width="36" height="110" rx="4" fill="#2b6cb0" opacity="0.92" transform="rotate(-2 198 385)"/>
+    <rect x="232" y="336" width="40" height="104" rx="4" fill="#e0a458" opacity="0.92" transform="rotate(9 252 388)"/>
+  </g>
+
+  <!-- arc + book -->
+  <path d="M420 260 Q700 150 980 400" stroke="#0f1f3a" stroke-width="5" stroke-dasharray="4 16" stroke-linecap="round" opacity="0.7"/>
+  <rect x="560" y="182" width="86" height="54" rx="6" fill="none" stroke="#0f1f3a" stroke-width="4" opacity="0.22" transform="rotate(12 603 209)"/>
+  <rect x="640" y="212" width="86" height="54" rx="6" fill="none" stroke="#0f1f3a" stroke-width="4" opacity="0.14" transform="rotate(15 683 239)"/>
+  <g transform="rotate(14 743 237)">
+    <rect x="700" y="210" width="86" height="54" rx="6" fill="#e0a458" opacity="0.92" stroke="#0f1f3a" stroke-width="6"/>
+    <path d="M712 226 h62 M712 244 h48" stroke="#0f1f3a" stroke-width="4" opacity="0.6" stroke-linecap="round"/>
+  </g>
+
+  <!-- desk -->
+  <path d="M900 443 Q1060 437 1220 444 L1220 459 Q1060 465 900 458 Z" fill="#2b6cb0" opacity="0.92" stroke="#0f1f3a" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M930 459 V610 M1190 459 V610" stroke="#0f1f3a" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="1060" cy="404" r="22" fill="#eac9a6" stroke="#0f1f3a" stroke-width="5"/>
+  <path d="M1058 426 Q1036 450 1006 456" stroke="#0f1f3a" stroke-width="6" stroke-linecap="round"/>
+
+  <!-- callouts -->
+  <g font-family="system-ui, sans-serif" font-weight="700" fill="#0f1f3a" stroke="#fdf8f0" stroke-width="9" paint-order="stroke">
+    <text x="112" y="84" font-size="30" transform="rotate(-2 112 84)">pull the book</text>
+    <text x="500" y="112" font-size="28" transform="rotate(-2 500 112)">RAM holds it while you work</text>
+    <text x="880" y="664" font-size="30" transform="rotate(-2 880 664)">lay it on the desk</text>
+  </g>
+  <path d="M170 96 V132 M620 124 L660 176 M940 648 L980 476" stroke="#0f1f3a" stroke-width="3" stroke-dasharray="6 8" stroke-linecap="round" opacity="0.7"/>
+</svg>

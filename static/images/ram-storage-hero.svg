@@ -1,0 +1,51 @@
+<svg viewBox="0 0 1280 720" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hand-drawn scene: a student works at a modest desk with a laptop and notebook while a tall, overstuffed bookshelf rises behind them. Callouts label the desk as RAM, the bookshelf as storage, and the student as the CPU.">
+  <rect width="1280" height="720" fill="#fdf8f0"/>
+  <path d="M60 646 H1220" stroke="#0f1f3a" stroke-width="3" opacity="0.14" stroke-linecap="round"/>
+
+  <!-- bookshelf: storage -->
+  <path d="M770 90 Q772 360 768 630 L1198 634 Q1202 360 1196 88 Z" stroke="#0f1f3a" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M772 280 H1196 M772 460 H1198" stroke="#0f1f3a" stroke-width="4" opacity="0.8" stroke-linecap="round"/>
+  <g stroke="#0f1f3a" stroke-width="4" stroke-linejoin="round">
+    <rect x="800" y="170" width="34" height="100" rx="4" fill="#2b6cb0" opacity="0.92" transform="rotate(-2 817 220)"/>
+    <rect x="846" y="180" width="28" height="90" rx="4" fill="#358d68" opacity="0.92"/>
+    <rect x="886" y="160" width="40" height="110" rx="4" fill="#e0a458" opacity="0.92" transform="rotate(2 906 215)"/>
+    <rect x="938" y="175" width="30" height="95" rx="4" fill="#2b6cb0" opacity="0.92"/>
+    <rect x="980" y="168" width="34" height="102" rx="4" fill="#358d68" opacity="0.92" transform="rotate(-2 997 219)"/>
+    <rect x="800" y="350" width="30" height="100" rx="4" fill="#358d68" opacity="0.92"/>
+    <rect x="842" y="340" width="40" height="110" rx="4" fill="#2b6cb0" opacity="0.92" transform="rotate(2 862 395)"/>
+    <rect x="894" y="352" width="28" height="98" rx="4" fill="#e0a458" opacity="0.92"/>
+    <rect x="934" y="344" width="34" height="106" rx="4" fill="#358d68" opacity="0.92" transform="rotate(-2 951 397)"/>
+    <rect x="980" y="350" width="30" height="100" rx="4" fill="#2b6cb0" opacity="0.92"/>
+    <rect x="800" y="520" width="34" height="100" rx="4" fill="#2b6cb0" opacity="0.92" transform="rotate(2 817 570)"/>
+    <rect x="846" y="510" width="28" height="110" rx="4" fill="#358d68" opacity="0.92"/>
+    <rect x="886" y="522" width="40" height="98" rx="4" fill="#e0a458" opacity="0.92" transform="rotate(-2 906 571)"/>
+    <rect x="938" y="514" width="30" height="106" rx="4" fill="#2b6cb0" opacity="0.92"/>
+  </g>
+
+  <!-- desk: RAM -->
+  <path d="M120 433 Q380 427 640 434 L640 449 Q380 455 120 448 Z" fill="#2b6cb0" opacity="0.92" stroke="#0f1f3a" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M124 438 Q380 432 644 439" stroke="#0f1f3a" stroke-width="3" opacity="0.3" stroke-linecap="round"/>
+  <path d="M150 449 V620 M610 449 V620" stroke="#0f1f3a" stroke-width="6" stroke-linecap="round"/>
+
+  <!-- laptop, notebook, pencil cup -->
+  <rect x="225" y="300" width="150" height="112" rx="8" fill="#dfe7f0" stroke="#0f1f3a" stroke-width="5"/>
+  <rect x="241" y="316" width="118" height="80" rx="4" fill="#7ab3e0" opacity="0.4"/>
+  <rect x="205" y="412" width="190" height="18" rx="6" fill="#dfe7f0" stroke="#0f1f3a" stroke-width="5"/>
+  <rect x="430" y="402" width="120" height="26" rx="4" fill="#ffffff" stroke="#0f1f3a" stroke-width="4" transform="rotate(-3 490 415)"/>
+  <rect x="575" y="378" width="44" height="52" rx="6" fill="#358d68" opacity="0.9" stroke="#0f1f3a" stroke-width="4"/>
+  <path d="M592 378 V336" stroke="#e0a458" stroke-width="7" stroke-linecap="round"/>
+
+  <!-- Sam: the CPU -->
+  <circle cx="520" cy="330" r="40" fill="#eac9a6" stroke="#0f1f3a" stroke-width="5"/>
+  <path d="M488 316 q10 -22 32 -22 q22 0 32 22" stroke="#0f1f3a" stroke-width="7" stroke-linecap="round" fill="none"/>
+  <path d="M470 432 Q470 372 520 372 Q570 372 570 432 Z" fill="#358d68" opacity="0.92" stroke="#0f1f3a" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M562 402 Q600 412 620 428" stroke="#0f1f3a" stroke-width="6" stroke-linecap="round"/>
+
+  <!-- callouts -->
+  <g font-family="system-ui, sans-serif" font-weight="700" fill="#0f1f3a" stroke="#fdf8f0" stroke-width="10" paint-order="stroke">
+    <text x="430" y="252" font-size="34" transform="rotate(-3 430 252)">CPU = me</text>
+    <text x="140" y="688" font-size="36" transform="rotate(-2 140 688)">RAM = my desk</text>
+    <text x="782" y="688" font-size="36" transform="rotate(-2 782 688)">Storage = my bookshelf</text>
+  </g>
+  <path d="M470 264 L500 296 M212 672 L228 470 M900 672 L908 640" stroke="#0f1f3a" stroke-width="3" stroke-dasharray="6 8" stroke-linecap="round" opacity="0.7"/>
+</svg>
