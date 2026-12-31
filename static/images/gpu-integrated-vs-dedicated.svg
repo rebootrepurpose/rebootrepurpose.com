@@ -1,0 +1,29 @@
+<svg viewBox="0 0 320 180" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Two labeled sketches: a CPU chip with a small GPU block inside it, and a separate graphics card with its own memory chips and fan, with a student and laptop beside them.">
+  <style>
+    .sk-ink{fill:none;stroke:#0f1f3a;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+    .sk-thin{fill:none;stroke:#0f1f3a;stroke-width:1.6;stroke-linecap:round;opacity:.65}
+    .sk-blue{fill:#2b6cb0;stroke:#0f1f3a;stroke-width:2}
+    .sk-green{fill:#358d68;stroke:#0f1f3a;stroke-width:2}
+    .sk-soft{fill:#ffffff;stroke:#0f1f3a;stroke-width:2}
+    .sk-label{fill:#0f1f3a;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;font-weight:700;letter-spacing:.02em;paint-order:stroke fill;stroke:#fdf8f0;stroke-width:3.5px;stroke-linejoin:round}
+  </style>
+  <rect width="320" height="180" fill="#fdf8f0"/>
+  <rect class="sk-thin" x="14" y="14" width="292" height="152" rx="10"/>
+  <path class="sk-thin" d="M160 26v128" stroke-dasharray="6 6"/>
+  <rect class="sk-ink" x="34" y="46" width="84" height="72" rx="6"/>
+  <rect class="sk-blue" x="52" y="64" width="30" height="30" rx="3"/>
+  <text class="sk-label" x="56" y="82">GPU</text>
+  <text class="sk-label" x="34" y="136">integrated</text>
+  <rect class="sk-soft" x="186" y="46" width="96" height="44" rx="5"/>
+  <g>
+    <rect class="sk-green" x="194" y="56" width="14" height="10" rx="2"/>
+    <rect class="sk-green" x="214" y="56" width="14" height="10" rx="2"/>
+    <rect class="sk-green" x="234" y="56" width="14" height="10" rx="2"/>
+    <rect class="sk-green" x="254" y="56" width="14" height="10" rx="2"/>
+  </g>
+  <circle class="sk-ink" cx="234" cy="78" r="8"/>
+  <text class="sk-label" x="186" y="108">dedicated + VRAM</text>
+  <circle class="sk-soft" cx="234" cy="128" r="10"/>
+  <rect class="sk-soft" x="212" y="140" width="44" height="10" rx="3"/>
+  <text class="sk-label" x="234" y="164" text-anchor="middle">Sam checks both</text>
+</svg>

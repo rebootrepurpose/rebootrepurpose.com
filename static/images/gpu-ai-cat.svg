@@ -1,0 +1,33 @@
+<svg viewBox="0 0 320 180" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A grid of numbers feeding an arrow into a simple neural network doodle of connected dots, with a cat face emerging at the output.">
+  <style>
+    .sk-thin{fill:none;stroke:#0f1f3a;stroke-width:1.6;stroke-linecap:round;opacity:.65}
+    .sk-blue{fill:#2b6cb0;stroke:#0f1f3a;stroke-width:2}
+    .sk-green{fill:#358d68;stroke:#0f1f3a;stroke-width:2}
+    .sk-ink{fill:none;stroke:#0f1f3a;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+    .sk-soft{fill:#ffffff;stroke:#0f1f3a;stroke-width:2}
+    .sk-label{fill:#0f1f3a;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;font-weight:700;letter-spacing:.02em;paint-order:stroke fill;stroke:#fdf8f0;stroke-width:3.5px;stroke-linejoin:round}
+  </style>
+  <rect width="320" height="180" fill="#fdf8f0"/>
+  <rect class="sk-thin" x="14" y="14" width="292" height="152" rx="10"/>
+  <g fill="#0f1f3a" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" font-weight="700">
+    <text x="34" y="60">7 3 9</text>
+    <text x="34" y="80">1 8 2</text>
+    <text x="34" y="100">4 6 5</text>
+  </g>
+  <text class="sk-label" x="30" y="124">numbers</text>
+  <path class="sk-thin" d="M76 80h34M104 74l6 6-6 6"/>
+  <g>
+    <circle class="sk-blue" cx="136" cy="64" r="8"/>
+    <circle class="sk-blue" cx="136" cy="96" r="8"/>
+    <circle class="sk-blue" cx="176" cy="52" r="8"/>
+    <circle class="sk-blue" cx="176" cy="80" r="8"/>
+    <circle class="sk-blue" cx="176" cy="108" r="8"/>
+    <circle class="sk-green" cx="216" cy="80" r="9"/>
+  </g>
+  <path class="sk-thin" d="M144 64l24-12M144 64l24 16M144 96l24-16M144 96l24 12M184 52l24 24M184 80l24 2M184 108l24-24"/>
+  <text class="sk-label" x="132" y="132">model</text>
+  <circle class="sk-soft" cx="262" cy="76" r="16"/>
+  <path class="sk-ink" d="M252 64l-4-8 8 4M272 64l4-8-8 4"/>
+  <path class="sk-ink" d="M256 76h2M268 76h2M258 84q4 4 8 0"/>
+  <text class="sk-label" x="248" y="112">cat!</text>
+</svg>
