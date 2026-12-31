@@ -1,0 +1,24 @@
+<svg viewBox="0 0 320 180" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hand-drawn hand turning a knob beside a meter whose bars drop from tall to short.">
+  <style>
+    .sk-thin{fill:none;stroke:#0f1f3a;stroke-width:1.6;stroke-linecap:round;opacity:.65}
+    .sk-blue{fill:#2b6cb0;stroke:#0f1f3a;stroke-width:2}
+    .sk-green{fill:#358d68;stroke:#0f1f3a;stroke-width:2}
+    .sk-amber{fill:#e0a458;stroke:#0f1f3a;stroke-width:2}
+    .sk-soft{fill:#ffffff;stroke:#0f1f3a;stroke-width:2}
+    .sk-tint{fill:#edf2f7;stroke:#0f1f3a;stroke-width:2}
+    .sk-ink{fill:none;stroke:#0f1f3a;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+    .sk-label{fill:#0f1f3a;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;font-weight:700;letter-spacing:.02em;paint-order:stroke fill;stroke:#fdf8f0;stroke-width:3.5px;stroke-linejoin:round}
+  </style>
+  <rect width="320" height="180" fill="#fdf8f0"/>
+  <rect class="sk-thin" x="14" y="14" width="292" height="152" rx="10"/>
+  <text class="sk-label" x="160" y="30" text-anchor="middle">learning = correction</text>
+  <circle class="sk-tint" cx="100" cy="76" r="14"/>
+  <path class="sk-ink" d="M100 76 v-10"/>
+  <path class="sk-thin" d="M118 70 q24 -10 44 6 M158 72 l6 5 l-7 3"/>
+  <rect class="sk-amber" x="176" y="80" width="14" height="30"/>
+  <rect class="sk-amber" x="196" y="90" width="14" height="20"/>
+  <rect class="sk-amber" x="216" y="100" width="14" height="10"/>
+  <path class="sk-thin" d="M170 112 H236"/>
+  <text class="sk-label" x="100" y="128" text-anchor="middle">turn the knobs</text>
+  <text class="sk-label" x="203" y="132" text-anchor="middle">mistake meter</text>
+</svg>

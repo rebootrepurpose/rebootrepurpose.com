@@ -1,0 +1,30 @@
+<svg viewBox="0 0 320 180" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Sketch of a friendly cartoon neuron holding hands with a small network of dots.">
+  <style>
+    .sk-thin{fill:none;stroke:#0f1f3a;stroke-width:1.6;stroke-linecap:round;opacity:.65}
+    .sk-blue{fill:#2b6cb0;stroke:#0f1f3a;stroke-width:2}
+    .sk-green{fill:#358d68;stroke:#0f1f3a;stroke-width:2}
+    .sk-amber{fill:#e0a458;stroke:#0f1f3a;stroke-width:2}
+    .sk-soft{fill:#ffffff;stroke:#0f1f3a;stroke-width:2}
+    .sk-tint{fill:#edf2f7;stroke:#0f1f3a;stroke-width:2}
+    .sk-label{fill:#0f1f3a;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;font-weight:700;letter-spacing:.02em;paint-order:stroke fill;stroke:#fdf8f0;stroke-width:3.5px;stroke-linejoin:round}
+  </style>
+  <rect width="320" height="180" fill="#fdf8f0"/>
+  <rect class="sk-thin" x="14" y="14" width="292" height="152" rx="10"/>
+  <circle class="sk-amber" cx="85" cy="84" r="14"/>
+  <circle cx="80" cy="80" r="1.5" fill="#0f1f3a"/>
+  <circle cx="90" cy="80" r="1.5" fill="#0f1f3a"/>
+  <path class="sk-thin" d="M71 74 q-6 -4 -5 -10 M70 84 h-8 M71 94 q-6 4 -5 10"/>
+  <path class="sk-thin" d="M99 84 H166"/>
+  <path class="sk-thin" d="M99 78 l6 -4 M99 90 l6 4"/>
+  <circle class="sk-soft" cx="170" cy="64" r="4"/>
+  <circle class="sk-soft" cx="170" cy="84" r="4"/>
+  <circle class="sk-soft" cx="170" cy="104" r="4"/>
+  <circle class="sk-soft" cx="205" cy="64" r="4"/>
+  <circle class="sk-soft" cx="205" cy="84" r="4"/>
+  <circle class="sk-soft" cx="205" cy="104" r="4"/>
+  <circle class="sk-soft" cx="240" cy="74" r="4"/>
+  <circle class="sk-soft" cx="240" cy="94" r="4"/>
+  <path class="sk-thin" d="M174 64 L201 64 M174 84 H201 M174 104 L201 104 M174 64 L201 84 M174 84 L201 64 M174 84 L201 104 M174 104 L201 84 M209 64 L236 74 M209 84 L236 84 M209 104 L236 94"/>
+  <text class="sk-label" x="85" y="132" text-anchor="middle">a neuron</text>
+  <text class="sk-label" x="205" y="132" text-anchor="middle">a whole network</text>
+</svg>
