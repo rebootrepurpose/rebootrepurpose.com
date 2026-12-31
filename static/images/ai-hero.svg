@@ -1,0 +1,27 @@
+<svg viewBox="0 0 320 180" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Sketch of a student with curly hair and a green hoodie at a desk, studying a giant stack of books and practice papers.">
+  <style>
+    .sk-thin{fill:none;stroke:#0f1f3a;stroke-width:1.6;stroke-linecap:round;opacity:.65}
+    .sk-green{fill:#358d68;stroke:#0f1f3a;stroke-width:2}
+    .sk-soft{fill:#ffffff;stroke:#0f1f3a;stroke-width:2}
+    .sk-tint{fill:#edf2f7;stroke:#0f1f3a;stroke-width:2}
+    .sk-label{fill:#0f1f3a;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;font-weight:700;letter-spacing:.02em;paint-order:stroke fill;stroke:#fdf8f0;stroke-width:3.5px;stroke-linejoin:round}
+  </style>
+  <rect width="320" height="180" fill="#fdf8f0"/>
+  <rect class="sk-thin" x="14" y="14" width="292" height="152" rx="10"/>
+  <!-- student -->
+  <circle class="sk-soft" cx="100" cy="60" r="10"/>
+  <path class="sk-thin" d="M92 50 q4 -6 8 0 M100 48 q4 -6 8 0 M108 50 q4 -6 8 0"/>
+  <rect class="sk-green" x="88" y="70" width="24" height="18" rx="3"/>
+  <path class="sk-soft" d="M92 104 l16 -4 l16 4 l-16 4 Z"/>
+  <!-- desk -->
+  <path class="sk-thin" d="M40 110 H280"/>
+  <!-- the pile -->
+  <rect class="sk-tint" x="180" y="65" width="60" height="9" rx="1"/>
+  <rect class="sk-soft" x="176" y="74" width="68" height="9" rx="1"/>
+  <rect class="sk-tint" x="182" y="83" width="62" height="9" rx="1"/>
+  <rect class="sk-soft" x="178" y="92" width="66" height="9" rx="1"/>
+  <rect class="sk-tint" x="184" y="101" width="56" height="9" rx="1"/>
+  <text class="sk-label" x="100" y="44" text-anchor="middle">studying</text>
+  <text class="sk-label" x="210" y="52" text-anchor="middle">the pile of examples</text>
+  <text class="sk-label" x="60" y="122" text-anchor="middle">desk</text>
+</svg>

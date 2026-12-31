@@ -1,0 +1,20 @@
+<svg viewBox="0 0 320 180" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hand-drawn split poster: an IS column with green checks and an ISN'T column with amber crosses, titled a tool, not a person.">
+  <style>
+    .sk-thin{fill:none;stroke:#0f1f3a;stroke-width:1.6;stroke-linecap:round;opacity:.65}
+    .sk-soft{fill:#ffffff;stroke:#0f1f3a;stroke-width:2}
+    .sk-check{fill:none;stroke:#358d68;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+    .sk-cross{fill:none;stroke:#e0a458;stroke-width:2.4;stroke-linecap:round}
+    .sk-label{fill:#0f1f3a;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;font-weight:700;letter-spacing:.02em;paint-order:stroke fill;stroke:#fdf8f0;stroke-width:3.5px;stroke-linejoin:round}
+  </style>
+  <rect width="320" height="180" fill="#fdf8f0"/>
+  <rect class="sk-thin" x="14" y="14" width="292" height="152" rx="10"/>
+  <rect class="sk-soft" x="40" y="28" width="240" height="124" rx="6"/>
+  <path class="sk-thin" d="M160 28 V124"/>
+  <text class="sk-label" x="100" y="46" text-anchor="middle">IS</text>
+  <text class="sk-label" x="220" y="46" text-anchor="middle">ISN'T</text>
+  <path class="sk-check" d="M60 64 l4 4 l7 -8 M60 88 l4 4 l7 -8 M60 112 l4 4 l7 -8"/>
+  <path class="sk-thin" d="M76 64 h60 M76 88 h60 M76 112 h60"/>
+  <path class="sk-cross" d="M180 60 l8 8 M188 60 l-8 8 M180 84 l8 8 M188 84 l-8 8 M180 108 l8 8 M188 108 l-8 8"/>
+  <path class="sk-thin" d="M196 64 h60 M196 88 h60 M196 112 h60"/>
+  <text class="sk-label" x="160" y="140" text-anchor="middle">a tool, not a person</text>
+</svg>

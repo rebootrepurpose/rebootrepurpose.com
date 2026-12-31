@@ -1,0 +1,20 @@
+<svg viewBox="0 0 320 180" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hand-drawn sketch of a confident student with a speech bubble reading sure, beside a big amber cross.">
+  <style>
+    .sk-thin{fill:none;stroke:#0f1f3a;stroke-width:1.6;stroke-linecap:round;opacity:.65}
+    .sk-green{fill:#358d68;stroke:#0f1f3a;stroke-width:2}
+    .sk-soft{fill:#ffffff;stroke:#0f1f3a;stroke-width:2}
+    .sk-label{fill:#0f1f3a;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;font-weight:700;letter-spacing:.02em;paint-order:stroke fill;stroke:#fdf8f0;stroke-width:3.5px;stroke-linejoin:round}
+  </style>
+  <rect width="320" height="180" fill="#fdf8f0"/>
+  <rect class="sk-thin" x="14" y="14" width="292" height="152" rx="10"/>
+  <circle class="sk-soft" cx="110" cy="70" r="10"/>
+  <path class="sk-thin" d="M102 60 q4 -6 8 0 M110 58 q4 -6 8 0 M118 60 q4 -6 8 0"/>
+  <rect class="sk-green" x="98" y="80" width="24" height="18" rx="3"/>
+  <path class="sk-thin" d="M40 104 H280"/>
+  <rect class="sk-soft" x="130" y="44" width="70" height="30" rx="6"/>
+  <text class="sk-label" x="165" y="62" text-anchor="middle">sure!</text>
+  <path stroke="#e0a458" stroke-width="3" fill="none" stroke-linecap="round" d="M220 60 l14 14 M234 60 l-14 14"/>
+  <text class="sk-label" x="230" y="116" text-anchor="middle">confident guess</text>
+  <text class="sk-label" x="100" y="120" text-anchor="middle">the guesser</text>
+  <text class="sk-label" x="100" y="136" text-anchor="middle">never studied it</text>
+</svg>
