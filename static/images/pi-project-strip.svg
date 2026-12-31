@@ -1,0 +1,45 @@
+<svg viewBox="0 0 320 180" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Comic strip of five project doodles: a blinking LED, a retro game controller with screen, a cloud with a thermometer, a camera with paw dots, and a speaker with a music note.">
+  <style>
+    .sk-thin{fill:none;stroke:#0f1f3a;stroke-width:1.6;stroke-linecap:round;opacity:.65}
+    .sk-ink{fill:none;stroke:#0f1f3a;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+    .sk-amber{fill:#e0a458;stroke:#0f1f3a;stroke-width:2}
+    .sk-blue{fill:#2b6cb0;stroke:#0f1f3a;stroke-width:2}
+    .sk-soft{fill:#ffffff;stroke:#0f1f3a;stroke-width:2}
+    .sk-tint{fill:#edf2f7;stroke:#0f1f3a;stroke-width:2}
+    .sk-label{fill:#0f1f3a;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;font-weight:700;letter-spacing:.02em;paint-order:stroke fill;stroke:#fdf8f0;stroke-width:3.5px;stroke-linejoin:round}
+  </style>
+  <rect width="320" height="180" fill="#fdf8f0"/>
+  <rect class="sk-thin" x="14" y="14" width="292" height="152" rx="10"/>
+  <!-- panels -->
+  <rect class="sk-thin" x="16" y="24" width="48" height="80" rx="4" stroke-dasharray="4 5"/>
+  <rect class="sk-thin" x="72" y="24" width="48" height="80" rx="4" stroke-dasharray="4 5"/>
+  <rect class="sk-thin" x="128" y="24" width="48" height="80" rx="4" stroke-dasharray="4 5"/>
+  <rect class="sk-thin" x="184" y="24" width="48" height="80" rx="4" stroke-dasharray="4 5"/>
+  <rect class="sk-thin" x="240" y="24" width="48" height="80" rx="4" stroke-dasharray="4 5"/>
+  <!-- blink -->
+  <circle class="sk-amber" cx="40" cy="62" r="8"/>
+  <path class="sk-thin" d="M40 48 v-6 M28 62 h-6 M52 62 h6 M32 52 l-4 -4 M48 52 l4 -4"/>
+  <!-- games -->
+  <rect class="sk-tint" x="80" y="34" width="24" height="14" rx="1"/>
+  <rect class="sk-soft" x="78" y="56" width="36" height="16" rx="8"/>
+  <circle class="sk-thin" cx="88" cy="64" r="1.6"/><circle class="sk-thin" cx="104" cy="64" r="1.6"/>
+  <!-- weather -->
+  <path class="sk-thin" d="M136 56 q0 -8 8 -8 q2 -6 8 -6 q6 0 8 6 q8 0 8 8 Z"/>
+  <rect class="sk-soft" x="164" y="58" width="6" height="18" rx="3"/>
+  <circle class="sk-amber" cx="167" cy="80" r="4"/>
+  <!-- pet cam -->
+  <rect class="sk-soft" x="192" y="44" width="28" height="18" rx="3"/>
+  <circle class="sk-blue" cx="206" cy="53" r="5"/>
+  <circle cx="198" cy="74" r="2" fill="#0f1f3a"/><circle cx="206" cy="78" r="2" fill="#0f1f3a"/><circle cx="214" cy="74" r="2" fill="#0f1f3a"/>
+  <!-- music -->
+  <rect class="sk-tint" x="252" y="52" width="16" height="20" rx="2"/>
+  <path class="sk-thin" d="M252 58 l-8 -6 v32 l8 -6"/>
+  <path class="sk-ink" d="M276 62 v-12 q0 -4 4 -4"/>
+  <circle cx="274" cy="63" r="2.6" fill="#0f1f3a"/>
+  <text class="sk-label" x="40" y="118" text-anchor="middle">blink</text>
+  <text class="sk-label" x="96" y="118" text-anchor="middle">games</text>
+  <text class="sk-label" x="152" y="118" text-anchor="middle">weather</text>
+  <text class="sk-label" x="208" y="118" text-anchor="middle">pet cam</text>
+  <text class="sk-label" x="264" y="118" text-anchor="middle">music</text>
+  <text class="sk-label" x="160" y="146" text-anchor="middle">easiest → most involved</text>
+</svg>
