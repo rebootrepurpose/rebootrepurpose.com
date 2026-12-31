@@ -1,0 +1,31 @@
+<svg viewBox="0 0 320 180" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hand-drawn loop sketch: a stack of data entering, a magnifier over pattern dots, and a speech bubble reading predict, joined by cycle arrows.">
+  <style>
+    .sk-thin{fill:none;stroke:#0f1f3a;stroke-width:1.6;stroke-linecap:round;opacity:.65}
+    .sk-ink{fill:none;stroke:#0f1f3a;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+    .sk-soft{fill:#ffffff;stroke:#0f1f3a;stroke-width:2}
+    .sk-tint{fill:#edf2f7;stroke:#0f1f3a;stroke-width:2}
+    .sk-label{fill:#0f1f3a;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;font-weight:700;letter-spacing:.02em;paint-order:stroke fill;stroke:#fdf8f0;stroke-width:3.5px;stroke-linejoin:round}
+  </style>
+  <rect width="320" height="180" fill="#fdf8f0"/>
+  <rect class="sk-thin" x="14" y="14" width="292" height="152" rx="10"/>
+  <!-- data stack -->
+  <rect class="sk-tint" x="44" y="72" width="44" height="8" rx="1"/>
+  <rect class="sk-tint" x="40" y="80" width="52" height="8" rx="1"/>
+  <rect class="sk-tint" x="46" y="88" width="40" height="8" rx="1"/>
+  <!-- magnifier over patterns -->
+  <circle class="sk-thin" cx="160" cy="78" r="14"/>
+  <path class="sk-ink" d="M170 88 L182 100"/>
+  <circle cx="154" cy="74" r="1.5" fill="#0f1f3a"/>
+  <circle cx="166" cy="76" r="1.5" fill="#0f1f3a"/>
+  <circle cx="158" cy="84" r="1.5" fill="#0f1f3a"/>
+  <path class="sk-thin" d="M154 74 L166 76 M166 76 L158 84"/>
+  <!-- prediction bubble -->
+  <rect class="sk-soft" x="228" y="60" width="64" height="32" rx="6"/>
+  <text class="sk-label" x="260" y="80" text-anchor="middle">predict</text>
+  <!-- cycle arrows -->
+  <path class="sk-thin" d="M96 40 H216 M212 36 l6 4 l-6 4"/>
+  <path class="sk-thin" stroke-dasharray="4 4" d="M216 118 H96 M100 114 l-6 4 l6 4"/>
+  <text class="sk-label" x="64" y="132" text-anchor="middle">data in</text>
+  <text class="sk-label" x="160" y="132" text-anchor="middle">pattern hunt</text>
+  <text class="sk-label" x="252" y="132" text-anchor="middle">predictions</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg viewBox="0 0 320 180" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hand-drawn pixel grid with an amber cat face inside: ears, eyes, nose, and whiskers drawn cell by cell.">
+  <style>
+    .sk-thin{fill:none;stroke:#0f1f3a;stroke-width:1.6;stroke-linecap:round;opacity:.65}
+    .sk-amber{fill:#e0a458;stroke:#0f1f3a;stroke-width:2}
+    .sk-label{fill:#0f1f3a;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;font-weight:700;letter-spacing:.02em;paint-order:stroke fill;stroke:#fdf8f0;stroke-width:3.5px;stroke-linejoin:round}
+  </style>
+  <rect width="320" height="180" fill="#fdf8f0"/>
+  <rect class="sk-thin" x="14" y="14" width="292" height="152" rx="10"/>
+  <!-- grid -->
+  <path class="sk-thin" d="M100 44 V104 M112 44 V104 M124 44 V104 M136 44 V104 M148 44 V104 M160 44 V104 M172 44 V104"/>
+  <path class="sk-thin" d="M100 44 H172 M100 56 H172 M100 68 H172 M100 80 H172 M100 92 H172 M100 104 H172"/>
+  <!-- cat in pixels -->
+  <path class="sk-amber" d="M124 52 l6 -8 l6 8 Z"/>
+  <path class="sk-amber" d="M148 52 l6 -8 l6 8 Z"/>
+  <circle class="sk-amber" cx="140" cy="72" r="16"/>
+  <circle cx="134" cy="68" r="1.5" fill="#0f1f3a"/>
+  <circle cx="146" cy="68" r="1.5" fill="#0f1f3a"/>
+  <path d="M137 76 l6 0 l-3 4 Z" fill="#0f1f3a"/>
+  <path class="sk-thin" d="M124 78 h-12 M124 82 h-12 M156 78 h12 M156 82 h12"/>
+  <text class="sk-label" x="216" y="40" text-anchor="middle">a grid of pixels</text>
+  <text class="sk-label" x="72" y="120" text-anchor="middle">the model sees</text>
+  <text class="sk-label" x="208" y="120" text-anchor="middle">numbers, not fur</text>
+</svg>
