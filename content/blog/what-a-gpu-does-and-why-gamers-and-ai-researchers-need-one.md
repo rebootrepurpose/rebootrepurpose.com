@@ -65,7 +65,7 @@ Training happens once, usually in a data center; running the finished model — 
 
 ## Do you actually need one?
 
-Homework, browsing, and video calls are happy with integrated graphics — a GPU built into the CPU chip itself, sharing its budget and power. Games, 3D work, and AI experiments benefit from a dedicated GPU: a separate card with its own memory, called VRAM, which acts like the team's own prep counter so cooks never wait on the main kitchen (see [how to build your first PC on a budget]({{< relref "/blog/how-to-build-your-first-pc-on-a-budget/" >}}) for where a dedicated card physically goes).
+Homework, browsing, and video calls are happy with integrated graphics — a GPU built into the CPU chip itself, sharing its budget and power. Games, 3D work, and AI experiments benefit from a dedicated GPU: a separate card with its own memory, called VRAM, which acts like the team's own prep counter so cooks never wait on the main kitchen (see [how to build your first PC on a budget](/blog/how-to-build-your-first-pc-on-a-budget/) for where a dedicated card physically goes).
 
 Students can also rent GPU time in the cloud: free or low-cost tiers let you run AI experiments without owning hardware. Before buying, check current prices and specs — ranges and use cases matter more than model numbers.
 
@@ -84,7 +84,7 @@ Students can also rent GPU time in the cloud: free or low-cost tiers let you run
 
 ## Where the analogy breaks down
 
-Line cooks improvise and chat; GPU cores follow a fixed recipe in lockstep groups, trading flexibility for sheer numbers. And the CPU itself deserves a closer look: [how a computer's CPU works]({{< relref "/blog/how-a-cpu-works-kitchen-analogy/" >}}) tells the head-chef story through a busy diner kitchen.
+Line cooks improvise and chat; GPU cores follow a fixed recipe in lockstep groups, trading flexibility for sheer numbers. And the CPU itself deserves a closer look: [how a computer's CPU works](/blog/how-a-cpu-works-kitchen-analogy/) tells the head-chef story through a busy diner kitchen.
 
 ## The 30-second recap
 

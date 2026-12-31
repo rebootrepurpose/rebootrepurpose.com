@@ -46,7 +46,7 @@ A nearly-full storage space is the first hardware culprit. A locker stuffed to t
   <figcaption style="margin-top: 0.6rem; font-size: 0.9rem; color: var(--text-muted);">A jammed locker versus a tidy one.</figcaption>
 </figure>
 
-Old hard disk drives (HDDs) are the slowest storage: they read and write with spinning platters and a moving arm, and they wear over time. An old HDD alone can explain a lot of the sluggishness. {{< relref "/blog/ram-storage-whats-the-difference/" >}} goes deeper on the SSD-versus-HDD trade-off.
+Old hard disk drives (HDDs) are the slowest storage: they read and write with spinning platters and a moving arm, and they wear over time. An old HDD alone can explain a lot of the sluggishness. [RAM vs. Storage](/blog/ram-storage-whats-the-difference/) goes deeper on the SSD-versus-HDD trade-off.
 
 <figure class="inline-figure" style="margin: 1.5rem 0;">
   <img src="/images/slow-hdd-ssd-race.svg"
@@ -55,7 +55,7 @@ Old hard disk drives (HDDs) are the slowest storage: they read and write with sp
   <figcaption style="margin-top: 0.6rem; font-size: 0.9rem; color: var(--text-muted);">Moving parts versus flash memory.</figcaption>
 </figure>
 
-Heat and dust: clogged vents and dusty fans trap warmth inside. When the CPU gets too hot, it thermal-throttles — slowing itself on purpose to cool off — like a class working slower in a stuffy room. {{< relref "/blog/whats-inside-a-laptop-piece-by-piece/" >}} shows where the fan and vents live inside a laptop.
+Heat and dust: clogged vents and dusty fans trap warmth inside. When the CPU gets too hot, it thermal-throttles — slowing itself on purpose to cool off — like a class working slower in a stuffy room. [What's Inside a Laptop](/blog/whats-inside-a-laptop-piece-by-piece/) shows where the fan and vents live inside a laptop.
 
 <figure class="inline-figure" style="margin: 1.5rem 0;">
   <img src="/images/slow-dusty-fan.svg"

@@ -57,4 +57,4 @@ And remember the speed ladder? A trip to the basement warehouse is slower than a
 
 The kitchen analogy isn't just a teaching trick — it holds up under scrutiny. Countertop versus warehouse is the real difference between RAM and an SSD. A multi-chef kitchen is a real multi-core chip. The ticket loop is what every programmer's code ultimately reduces to.
 
-The best way to make these ideas concrete is to see them. In our workshops, kids hold real CPUs, RAM sticks, and motherboards — rescued machines opened up and explored part by part. If the kitchen analogy sparked your curiosity, see [why we hand kids a screwdriver]({{< relref "/blog/why-we-hand-kids-a-screwdriver/" >}}), or check the [workshops page]({{< relref "/workshops/" >}}) and step into the kitchen yourself.
+The best way to make these ideas concrete is to see them. In our workshops, kids hold real CPUs, RAM sticks, and motherboards — rescued machines opened up and explored part by part. If the kitchen analogy sparked your curiosity, see [why we hand kids a screwdriver](/blog/why-we-hand-kids-a-screwdriver/), or check the [workshops page](/workshops/) and step into the kitchen yourself.

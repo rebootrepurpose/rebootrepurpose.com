@@ -36,7 +36,7 @@ No lab required. A starter set covers nearly every first project:
 
 Later, a breadboard and jumper wires unlock the circuit projects without soldering.
 
-Exact models and prices change often, so check the official Raspberry Pi site for current options before buying. If choosing parts feels familiar, {{< relref "/blog/how-to-build-your-first-pc-on-a-budget/" >}} covers the same habit: check what is available today, then match the spec to the job.
+Exact models and prices change often, so check the official Raspberry Pi site for current options before buying. If choosing parts feels familiar, [the PC build guide](/blog/how-to-build-your-first-pc-on-a-budget/) covers the same habit: check what is available today, then match the spec to the job.
 
 <figure class="inline-figure" style="margin: 1.5rem 0;">
   <img src="/images/pi-starter-kit.svg"

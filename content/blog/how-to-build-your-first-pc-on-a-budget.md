@@ -14,7 +14,7 @@ Here's the whole plan in order: what goes inside, how to split a student budget,
 
 Think of a PC as a small body with one job per member. The CPU is the brain, the chip that runs instructions. The GPU is the artist, drawing every frame you see; some CPUs include modest built-in graphics, so a separate GPU is optional for lighter work.
 
-RAM is short-term memory and the SSD is long-term memory (a deeper walk-through lives in [RAM vs. Storage]({{< relref "/blog/ram-storage-whats-the-difference/" >}})): one holds whatever is open right now, the other keeps files safe when power is off. The motherboard is the nervous system, the board every part plugs into. The power supply (PSU) is the heart, converting wall power into the voltages parts need. The case is the skeleton and fans are the lungs, moving air so nothing overheats.
+RAM is short-term memory and the SSD is long-term memory (a deeper walk-through lives in [RAM vs. Storage](/blog/ram-storage-whats-the-difference/)): one holds whatever is open right now, the other keeps files safe when power is off. The motherboard is the nervous system, the board every part plugs into. The power supply (PSU) is the heart, converting wall power into the voltages parts need. The case is the skeleton and fans are the lungs, moving air so nothing overheats.
 
 Outside the box sit three more: monitor, keyboard, mouse — the parts you are least likely to need new, since an older setup usually still works.
 
@@ -107,4 +107,4 @@ Handle CPU pins gently and keep the protective cap on until seating. For safety:
 - **Match socket, RAM type, and PSU watts,** and let a compatibility tool double-check.
 - **Build outside-in** on a clean table, reuse peripherals, and save the receipts.
 
-A first build teaches more than it costs, and the second one is faster, cheaper, and calmer — and if the screwdriver feels intimidating, [why we hand kids a screwdriver]({{< relref "/blog/why-we-hand-kids-a-screwdriver/" >}}) shows how small the first steps can be. What part would top your own build list?
+A first build teaches more than it costs, and the second one is faster, cheaper, and calmer — and if the screwdriver feels intimidating, [why we hand kids a screwdriver](/blog/why-we-hand-kids-a-screwdriver/) shows how small the first steps can be. What part would top your own build list?

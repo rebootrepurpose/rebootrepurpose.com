@@ -36,7 +36,7 @@ The common home printer is FDM — fused deposition modeling — which melts pla
 
 The extruder grips the filament and feeds it into the hot end, the heater block that melts it. Molten plastic exits the nozzle — the machine's glue-gun tip — and is drawn onto the build plate, the baking tray where the object grows.
 
-Stepper motors, the precise little motors, and their belts move the nozzle like robot arms. The axes name their reach: X runs left and right, Y runs front and back, and Z steps upward one layer at a time. I picture the nozzle tracing each layer like a careful hand drawing with a thick pen. The build plate often carries a textured or coated surface so the first layer grips instead of sliding. A rigid frame holds everything square while the arms move — the same careful frame logic as in {{< relref "/blog/how-to-build-your-first-pc-on-a-budget/" >}}.
+Stepper motors, the precise little motors, and their belts move the nozzle like robot arms. The axes name their reach: X runs left and right, Y runs front and back, and Z steps upward one layer at a time. I picture the nozzle tracing each layer like a careful hand drawing with a thick pen. The build plate often carries a textured or coated surface so the first layer grips instead of sliding. A rigid frame holds everything square while the arms move — the same careful frame logic as in [the PC build guide](/blog/how-to-build-your-first-pc-on-a-budget/).
 
 <figure class="inline-figure" style="margin: 1.5rem 0;">
   <img src="/images/printer-nozzle-cutaway.svg"
@@ -90,7 +90,7 @@ Every beginner meets the same three gremlins:
 
 ## Where it is used
 
-Printers churn out prototypes — quick test shapes before a final part — plus replacement knobs and brackets nobody sells anymore, comfortable custom-fit prosthetics, school projects, and art. School labs treat them like a modern woodwork bench: sketch, iterate, and hold the result. A printed replacement part can save a whole appliance from the recycling pile, and printed enclosures pair well with the starter-kit builds in {{< relref "/blog/raspberry-pi-projects-for-beginners/" >}}.
+Printers churn out prototypes — quick test shapes before a final part — plus replacement knobs and brackets nobody sells anymore, comfortable custom-fit prosthetics, school projects, and art. School labs treat them like a modern woodwork bench: sketch, iterate, and hold the result. A printed replacement part can save a whole appliance from the recycling pile, and printed enclosures pair well with the starter-kit builds in [the Raspberry Pi projects post](/blog/raspberry-pi-projects-for-beginners/).
 
 ## Myth check
 

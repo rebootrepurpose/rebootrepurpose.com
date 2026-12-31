@@ -22,7 +22,7 @@ My mental image is a student at a huge desk: the training data is the stack of p
 2. Patterns are found — the model notices what travels together: pointy ears, whiskers, and a fuzzy round face keep appearing next to the word "cat".
 3. Predictions come out — shown something new, the model answers from its patterns: a fresh photo gets labeled, a fresh sentence gets a suggested next word. More examples sharpen the patterns: a student who has seen ten thousand cat photos beats one who has seen ten.
 
-I like the next-word example because it is so ordinary: every suggestion your phone offers is this third step replayed. Training at this scale runs on piles of chips at once — the same parallel muscle behind {{< relref "/blog/what-a-gpu-does-and-why-gamers-and-ai-researchers-need-one/" >}}.
+I like the next-word example because it is so ordinary: every suggestion your phone offers is this third step replayed. Training at this scale runs on piles of chips at once — the same parallel muscle behind [what a GPU does](/blog/what-a-gpu-does-and-why-gamers-and-ai-researchers-need-one/).
 
 <figure class="inline-figure" style="margin: 1.5rem 0;">
   <img src="/images/ai-training-loop.svg"
