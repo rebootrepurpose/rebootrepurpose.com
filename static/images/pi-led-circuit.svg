@@ -1,0 +1,24 @@
+<svg viewBox="0 0 320 180" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Simple circuit sketch: two wires run from the Pi's GPIO pins through a resistor zigzag to a blinking LED and back.">
+  <style>
+    .sk-thin{fill:none;stroke:#0f1f3a;stroke-width:1.6;stroke-linecap:round;opacity:.65}
+    .sk-green{fill:#358d68;stroke:#0f1f3a;stroke-width:2}
+    .sk-amber{fill:#e0a458;stroke:#0f1f3a;stroke-width:2}
+    .sk-label{fill:#0f1f3a;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;font-weight:700;letter-spacing:.02em;paint-order:stroke fill;stroke:#fdf8f0;stroke-width:3.5px;stroke-linejoin:round}
+  </style>
+  <rect width="320" height="180" fill="#fdf8f0"/>
+  <rect class="sk-thin" x="14" y="14" width="292" height="152" rx="10"/>
+  <!-- Pi corner -->
+  <rect class="sk-green" x="24" y="60" width="60" height="60" rx="4"/>
+  <circle class="sk-thin" cx="88" cy="70" r="1.5"/><circle class="sk-thin" cx="88" cy="82" r="1.5"/><circle class="sk-thin" cx="88" cy="94" r="1.5"/><circle class="sk-thin" cx="88" cy="106" r="1.5"/>
+  <!-- top wire + resistor -->
+  <path d="M88 70 H150 l5 -5 l5 8 l5 -8 l5 8 l5 -5 H197" fill="none" stroke="#2b6cb0" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- LED -->
+  <circle class="sk-amber" cx="206" cy="70" r="9"/>
+  <path class="sk-thin" d="M206 52 v-6 M192 58 l-5 -5 M220 58 l5 -5"/>
+  <!-- return wire -->
+  <path d="M215 70 Q246 70 246 100 Q246 116 190 116 H92" fill="none" stroke="#e0a458" stroke-width="2.4" stroke-linecap="round"/>
+  <text class="sk-label" x="150" y="52" text-anchor="middle">resistor</text>
+  <text class="sk-label" x="210" y="40" text-anchor="middle">LED</text>
+  <text class="sk-label" x="120" y="100" text-anchor="middle">wires</text>
+  <text class="sk-label" x="88" y="140" text-anchor="middle">Pi pins</text>
+</svg>
