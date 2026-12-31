@@ -1,0 +1,147 @@
+<svg viewBox="0 0 1280 720" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A computer chip with circuit traces on a navy background; inside the chip's square die, a miniature kitchen glows: a chef works at a counter beside a steaming pot, with a shelf of jars, hanging order tickets, a mini-fridge, and a lamp casting light over the workspace">
+  <defs>
+    <linearGradient id="ckh-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f1f3a"/>
+      <stop offset="45%" stop-color="#193357"/>
+      <stop offset="100%" stop-color="#1a3d5e"/>
+    </linearGradient>
+    <radialGradient id="ckh-glow-b" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2b6cb0" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#2b6cb0" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ckh-glow-g" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#358d68" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#358d68" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ckh-cone" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7ab3e0" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#7ab3e0" stop-opacity="0.02"/>
+    </linearGradient>
+  </defs>
+
+  <!-- background + soft glows -->
+  <rect width="1280" height="720" fill="url(#ckh-bg)"/>
+  <circle cx="640" cy="368" r="310" fill="url(#ckh-glow-b)"/>
+  <circle cx="560" cy="440" r="200" fill="url(#ckh-glow-g)"/>
+  <ellipse cx="640" cy="618" rx="200" ry="13" fill="#0a1730" opacity="0.45"/>
+
+  <!-- ===== circuit traces running out from the chip ===== -->
+  <g stroke="#2b6cb0" stroke-width="4" stroke-linecap="round" fill="none">
+    <!-- right -->
+    <path d="M876 242 H950 V170"/>
+    <path d="M876 370 H1000"/>
+    <path d="M876 490 H950 V560"/>
+    <!-- left -->
+    <path d="M404 242 H330 V170"/>
+    <path d="M404 370 H280"/>
+    <path d="M404 490 H330 V560"/>
+    <!-- top and bottom, between the center pins -->
+    <path d="M640 144 V76"/>
+    <path d="M640 596 V660"/>
+  </g>
+  <!-- trace pads -->
+  <g stroke="#2b6cb0" stroke-width="3" fill="#0d1b33">
+    <circle cx="950" cy="170" r="7"/>
+    <circle cx="1000" cy="370" r="7"/>
+    <circle cx="950" cy="560" r="7"/>
+    <circle cx="330" cy="170" r="7"/>
+    <circle cx="280" cy="370" r="7"/>
+    <circle cx="330" cy="560" r="7"/>
+    <circle cx="640" cy="76" r="7"/>
+    <circle cx="640" cy="660" r="7"/>
+  </g>
+  <!-- glowing data packets on the traces -->
+  <circle cx="912" cy="242" r="5" fill="#6ec8a0" opacity="0.9"/>
+  <circle cx="368" cy="370" r="5" fill="#6ec8a0" opacity="0.8"/>
+  <circle cx="640" cy="104" r="5" fill="#7ab3e0" opacity="0.8"/>
+  <circle cx="640" cy="632" r="5" fill="#7ab3e0" opacity="0.8"/>
+
+  <!-- ===== chip package + pins ===== -->
+  <g fill="#7ab3e0">
+    <!-- top pins -->
+    <rect x="473" y="144" width="14" height="26" rx="4"/>
+    <rect x="537" y="144" width="14" height="26" rx="4"/>
+    <rect x="601" y="144" width="14" height="26" rx="4"/>
+    <rect x="665" y="144" width="14" height="26" rx="4"/>
+    <rect x="729" y="144" width="14" height="26" rx="4"/>
+    <rect x="793" y="144" width="14" height="26" rx="4"/>
+    <!-- bottom pins -->
+    <rect x="473" y="570" width="14" height="26" rx="4"/>
+    <rect x="537" y="570" width="14" height="26" rx="4"/>
+    <rect x="601" y="570" width="14" height="26" rx="4"/>
+    <rect x="665" y="570" width="14" height="26" rx="4"/>
+    <rect x="729" y="570" width="14" height="26" rx="4"/>
+    <rect x="793" y="570" width="14" height="26" rx="4"/>
+    <!-- left pins -->
+    <rect x="414" y="203" width="26" height="14" rx="4"/>
+    <rect x="414" y="267" width="26" height="14" rx="4"/>
+    <rect x="414" y="331" width="26" height="14" rx="4"/>
+    <rect x="414" y="395" width="26" height="14" rx="4"/>
+    <rect x="414" y="459" width="26" height="14" rx="4"/>
+    <rect x="414" y="523" width="26" height="14" rx="4"/>
+    <!-- right pins -->
+    <rect x="840" y="203" width="26" height="14" rx="4"/>
+    <rect x="840" y="267" width="26" height="14" rx="4"/>
+    <rect x="840" y="331" width="26" height="14" rx="4"/>
+    <rect x="840" y="395" width="26" height="14" rx="4"/>
+    <rect x="840" y="459" width="26" height="14" rx="4"/>
+    <rect x="840" y="523" width="26" height="14" rx="4"/>
+  </g>
+  <rect x="440" y="170" width="400" height="400" rx="28" fill="#12233f" stroke="#7ab3e0" stroke-width="5"/>
+  <circle cx="461" cy="191" r="6" fill="#7ab3e0" opacity="0.75"/>
+
+  <!-- ===== the die: a miniature kitchen ===== -->
+  <rect x="478" y="208" width="324" height="324" rx="16" fill="#0d1b33" stroke="#2b6cb0" stroke-width="2"/>
+
+  <!-- hanging lamp casting light over the counter -->
+  <path d="M640 208 V252" stroke="#7ab3e0" stroke-width="3" stroke-linecap="round"/>
+  <path d="M618 252 H662 L652 272 H628 Z" fill="#7ab3e0"/>
+  <circle cx="640" cy="280" r="13" fill="#7ab3e0" opacity="0.25"/>
+  <circle cx="640" cy="280" r="7" fill="#dceafa" opacity="0.95"/>
+  <path d="M630 274 L602 418 H678 L650 274 Z" fill="url(#ckh-cone)"/>
+
+  <!-- shelf with jars (left wall) -->
+  <rect x="498" y="292" width="92" height="8" rx="3" fill="#2b6cb0"/>
+  <rect x="508" y="270" width="16" height="22" rx="3" fill="#358d68"/>
+  <rect x="532" y="274" width="14" height="18" rx="3" fill="#2b6cb0"/>
+  <circle cx="564" cy="283" r="9" fill="#358d68"/>
+
+  <!-- order tickets on the rail (right wall) -->
+  <path d="M698 242 H788" stroke="#2b6cb0" stroke-width="3" stroke-linecap="round"/>
+  <rect x="714" y="242" width="18" height="26" rx="2" fill="#dceafa" opacity="0.92"/>
+  <rect x="746" y="242" width="18" height="26" rx="2" fill="#dceafa" opacity="0.75"/>
+
+  <!-- mini-fridge (right) -->
+  <rect x="738" y="300" width="46" height="120" rx="7" fill="#12233f" stroke="#2b6cb0" stroke-width="3"/>
+  <path d="M738 344 H784" stroke="#2b6cb0" stroke-width="2"/>
+  <rect x="773" y="316" width="5" height="18" rx="2.5" fill="#7ab3e0"/>
+  <rect x="773" y="356" width="5" height="18" rx="2.5" fill="#7ab3e0"/>
+
+  <!-- counter -->
+  <rect x="512" y="420" width="278" height="14" rx="5" fill="#7ab3e0"/>
+
+  <!-- cutting board on the counter -->
+  <rect x="524" y="410" width="44" height="10" rx="3" fill="#6ec8a0" opacity="0.9"/>
+
+  <!-- the chef -->
+  <circle cx="586" cy="318" r="8" fill="#7ab3e0"/>
+  <circle cx="598" cy="311" r="8" fill="#7ab3e0"/>
+  <circle cx="610" cy="318" r="8" fill="#7ab3e0"/>
+  <rect x="581" y="322" width="34" height="12" rx="4" fill="#7ab3e0"/>
+  <circle cx="598" cy="347" r="15" fill="#7ab3e0"/>
+  <rect x="576" y="360" width="44" height="60" rx="12" fill="#7ab3e0"/>
+  <path d="M616 378 Q640 364 652 386" stroke="#7ab3e0" stroke-width="9" stroke-linecap="round" fill="none"/>
+
+  <!-- steaming pot -->
+  <rect x="648" y="386" width="60" height="8" rx="4" fill="#358d68"/>
+  <circle cx="678" cy="382" r="4" fill="#358d68"/>
+  <rect x="652" y="394" width="52" height="26" rx="5" fill="#6ec8a0"/>
+  <rect x="644" y="398" width="8" height="6" rx="3" fill="#6ec8a0"/>
+  <rect x="704" y="398" width="8" height="6" rx="3" fill="#6ec8a0"/>
+  <!-- steam -->
+  <g stroke="#7ab3e0" stroke-width="4" stroke-linecap="round" fill="none" opacity="0.75">
+    <path d="M662 376 C656 366 668 358 662 348 C656 338 668 330 662 322"/>
+    <path d="M678 376 C672 364 684 356 678 344 C672 332 684 324 678 314"/>
+    <path d="M694 376 C688 366 700 358 694 348 C688 338 700 330 694 322"/>
+  </g>
+</svg>
