@@ -1,0 +1,23 @@
+<svg viewBox="0 0 320 180" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hand-drawn printer sketch with three labeled arrows: X across the gantry, Y along the bed toward the viewer, and Z stepping upward.">
+  <style>
+    .sk-thin{fill:none;stroke:#0f1f3a;stroke-width:1.6;stroke-linecap:round;opacity:.65}
+    .sk-tint{fill:#edf2f7;stroke:#0f1f3a;stroke-width:2}
+    .sk-label{fill:#0f1f3a;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;font-weight:700;letter-spacing:.02em;paint-order:stroke fill;stroke:#fdf8f0;stroke-width:3.5px;stroke-linejoin:round}
+  </style>
+  <rect width="320" height="180" fill="#fdf8f0"/>
+  <rect class="sk-thin" x="14" y="14" width="292" height="152" rx="10"/>
+  <!-- frame, gantry, bed, plate -->
+  <path class="sk-thin" d="M70 130 V50 M250 130 V50 M70 50 H250 M70 70 H250"/>
+  <rect class="sk-tint" x="110" y="118" width="100" height="10" rx="2"/>
+  <path class="sk-thin" d="M60 130 H260"/>
+  <!-- X across the gantry -->
+  <path class="sk-thin" d="M200 84 H248 M244 80 l6 4 l-6 4"/>
+  <text class="sk-label" x="232" y="100" text-anchor="middle">X</text>
+  <!-- Y along the bed -->
+  <path class="sk-thin" d="M150 134 L176 148 M176 148 l-8 -1 M176 148 l-1 -8"/>
+  <text class="sk-label" x="186" y="154" text-anchor="middle">Y</text>
+  <!-- Z stepping up -->
+  <path class="sk-thin" d="M92 112 V64 M88 68 l4 -5 l4 5"/>
+  <text class="sk-label" x="104" y="60" text-anchor="middle">Z</text>
+  <text class="sk-label" x="120" y="160" text-anchor="middle">build plate</text>
+</svg>
