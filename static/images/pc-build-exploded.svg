@@ -1,0 +1,27 @@
+<svg viewBox="0 0 320 180" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Exploded view of a desktop PC pulled apart along a line: case, power supply, motherboard with CPU and RAM, graphics card, and SSD, each labeled.">
+  <style>
+    .sk-ink{fill:none;stroke:#0f1f3a;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+    .sk-thin{fill:none;stroke:#0f1f3a;stroke-width:1.6;stroke-linecap:round;opacity:.65}
+    .sk-blue{fill:#2b6cb0;stroke:#0f1f3a;stroke-width:2}
+    .sk-green{fill:#358d68;stroke:#0f1f3a;stroke-width:2}
+    .sk-amber{fill:#e0a458;stroke:#0f1f3a;stroke-width:2}
+    .sk-soft{fill:#ffffff;stroke:#0f1f3a;stroke-width:2}
+    .sk-label{fill:#0f1f3a;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;font-weight:700;letter-spacing:.02em;paint-order:stroke fill;stroke:#fdf8f0;stroke-width:3.5px;stroke-linejoin:round}
+  </style>
+  <rect width="320" height="180" fill="#fdf8f0"/>
+  <rect class="sk-thin" x="14" y="14" width="292" height="152" rx="10"/>
+  <path class="sk-thin" d="M40 90h240" stroke-dasharray="5 7"/>
+  <rect class="sk-ink" x="34" y="62" width="34" height="56" rx="4"/>
+  <rect class="sk-soft" x="86" y="70" width="30" height="40" rx="3"/>
+  <rect class="sk-green" x="134" y="58" width="52" height="64" rx="3" opacity="0.9"/>
+  <rect class="sk-ink" x="146" y="70" width="14" height="14" rx="2"/>
+  <path class="sk-ink" d="M168 68v28M174 68v28"/>
+  <rect class="sk-blue" x="204" y="72" width="46" height="12" rx="3"/>
+  <rect class="sk-amber" x="262" y="78" width="26" height="16" rx="3"/>
+  <text class="sk-label" x="51" y="144" text-anchor="middle">case</text>
+  <text class="sk-label" x="101" y="144" text-anchor="middle">PSU</text>
+  <text class="sk-label" x="160" y="144" text-anchor="middle">motherboard</text>
+  <text class="sk-label" x="227" y="144" text-anchor="middle">GPU</text>
+  <text class="sk-label" x="275" y="144" text-anchor="middle">SSD</text>
+  <path class="sk-thin" d="M51 120V132M101 112V132M160 124V132M227 86V132M275 96V132"/>
+</svg>

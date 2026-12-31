@@ -1,0 +1,23 @@
+<svg viewBox="0 0 320 180" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A powered PC case with three glowing fans beside a monitor showing a smiling check mark, with a thumbs-up hand entering the frame.">
+  <style>
+    .sk-ink{fill:none;stroke:#0f1f3a;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+    .sk-thin{fill:none;stroke:#0f1f3a;stroke-width:1.6;stroke-linecap:round;opacity:.65}
+    .sk-green{fill:#358d68;stroke:#0f1f3a;stroke-width:2}
+    .sk-soft{fill:#ffffff;stroke:#0f1f3a;stroke-width:2}
+    .sk-label{fill:#0f1f3a;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;font-weight:700;letter-spacing:.02em;paint-order:stroke fill;stroke:#fdf8f0;stroke-width:3.5px;stroke-linejoin:round}
+  </style>
+  <rect width="320" height="180" fill="#fdf8f0"/>
+  <rect class="sk-thin" x="14" y="14" width="292" height="152" rx="10"/>
+  <rect class="sk-soft" x="40" y="44" width="120" height="76" rx="6"/>
+  <circle class="sk-green" cx="86" cy="76" r="10"/>
+  <path class="sk-ink" d="M70 100q16 10 32 0"/>
+  <path class="sk-ink" d="M96 120v14M70 134h32"/>
+  <rect class="sk-ink" x="196" y="48" width="84" height="64" rx="5"/>
+  <circle class="sk-green" cx="222" cy="72" r="9"/>
+  <circle class="sk-green" cx="254" cy="72" r="9"/>
+  <circle class="sk-green" cx="222" cy="96" r="9"/>
+  <circle class="sk-green" cx="254" cy="96" r="9"/>
+  <path class="sk-ink" d="M238 112v16M220 128h36"/>
+  <path class="sk-soft" d="M160 128c6-8 14-8 18 0l-4 14h-10Z"/>
+  <text class="sk-label" x="26" y="156">lights, fans, and a happy screen</text>
+</svg>
