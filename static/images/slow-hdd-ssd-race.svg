@@ -1,0 +1,27 @@
+<svg viewBox="0 0 320 180" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Sketch of a two-lane race: an HDD drawn as a slow cart with a spinning platter in one lane, an SSD as a swift amber bolt in the other, finish line ahead.">
+  <style>
+    .sk-thin{fill:none;stroke:#0f1f3a;stroke-width:1.6;stroke-linecap:round;opacity:.65}
+    .sk-ink{fill:none;stroke:#0f1f3a;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+    .sk-soft{fill:#ffffff;stroke:#0f1f3a;stroke-width:2}
+    .sk-label{fill:#0f1f3a;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;font-weight:700;letter-spacing:.02em;paint-order:stroke fill;stroke:#fdf8f0;stroke-width:3.5px;stroke-linejoin:round}
+  </style>
+  <rect width="320" height="180" fill="#fdf8f0"/>
+  <rect class="sk-thin" x="14" y="14" width="292" height="152" rx="10"/>
+  <!-- two lanes and the finish line -->
+  <path class="sk-thin" d="M30 78 H290 M30 118 H290"/>
+  <path class="sk-thin" stroke-dasharray="5 4" d="M272 50 V130"/>
+  <!-- HDD lane: spinning platter and read arm -->
+  <circle class="sk-soft" cx="80" cy="64" r="11"/>
+  <circle class="sk-thin" cx="80" cy="64" r="5"/>
+  <circle cx="80" cy="64" r="1.4" fill="#0f1f3a"/>
+  <path class="sk-ink" d="M80 64 L94 56"/>
+  <path class="sk-thin" d="M62 60 h-10 M58 68 h-12"/>
+  <!-- SSD lane: the swift bolt -->
+  <path stroke="#e0a458" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M180 116 l10 -14 l6 8 l10 -12"/>
+  <path class="sk-thin" d="M160 110 h-14 M164 116 h-10"/>
+  <text class="sk-label" x="60" y="44" text-anchor="middle">HDD</text>
+  <text class="sk-label" x="86" y="94" text-anchor="middle">spinning platters</text>
+  <text class="sk-label" x="222" y="92" text-anchor="middle">SSD</text>
+  <text class="sk-label" x="196" y="132" text-anchor="middle">flash memory</text>
+  <text class="sk-label" x="272" y="142" text-anchor="middle">finish</text>
+</svg>
