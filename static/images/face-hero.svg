@@ -1,0 +1,22 @@
+<svg viewBox="0 0 320 180" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Sketch of a phone showing a cartoon face inside a detection box, smiling.">
+  <style>
+    .sk-thin{fill:none;stroke:#0f1f3a;stroke-width:1.6;stroke-linecap:round;opacity:.65}
+    .sk-blue{fill:#2b6cb0;stroke:#0f1f3a;stroke-width:2}
+    .sk-green{fill:#358d68;stroke:#0f1f3a;stroke-width:2}
+    .sk-amber{fill:#e0a458;stroke:#0f1f3a;stroke-width:2}
+    .sk-soft{fill:#ffffff;stroke:#0f1f3a;stroke-width:2}
+    .sk-tint{fill:#edf2f7;stroke:#0f1f3a;stroke-width:2}
+    .sk-label{fill:#0f1f3a;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;font-weight:700;letter-spacing:.02em;paint-order:stroke fill;stroke:#fdf8f0;stroke-width:3.5px;stroke-linejoin:round}
+  </style>
+  <rect width="320" height="180" fill="#fdf8f0"/>
+  <rect class="sk-thin" x="14" y="14" width="292" height="152" rx="10"/>
+  <text class="sk-label" x="160" y="32" text-anchor="middle">your phone</text>
+  <rect class="sk-soft" x="120" y="40" width="60" height="100" rx="8"/>
+  <rect class="sk-thin" x="132" y="62" width="36" height="36"/>
+  <circle class="sk-amber" cx="150" cy="80" r="12"/>
+  <circle cx="145" cy="76" r="1.5" fill="#0f1f3a"/>
+  <circle cx="155" cy="76" r="1.5" fill="#0f1f3a"/>
+  <path class="sk-thin" d="M145 84 q5 4 10 0"/>
+  <circle class="sk-thin" cx="150" cy="128" r="3"/>
+  <text class="sk-label" x="160" y="152" text-anchor="middle">face unlock</text>
+</svg>
