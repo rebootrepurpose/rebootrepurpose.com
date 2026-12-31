@@ -1,0 +1,127 @@
+<svg viewBox="0 0 900 1200" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram mapping kitchen stations to computer parts">
+  <defs>
+    <linearGradient id="ckd-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f1f3a"/>
+      <stop offset="45%" stop-color="#193357"/>
+      <stop offset="100%" stop-color="#1a3d5e"/>
+    </linearGradient>
+    <radialGradient id="ckd-glow-b" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2b6cb0" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#2b6cb0" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- background -->
+  <rect width="900" height="1200" fill="url(#ckd-bg)"/>
+  <circle cx="450" cy="560" r="430" fill="url(#ckd-glow-b)"/>
+
+  <!-- column headers -->
+  <text x="240" y="90" text-anchor="middle" font-family="system-ui, sans-serif" font-size="52" font-weight="700" fill="#7ab3e0">In the kitchen</text>
+  <text x="660" y="90" text-anchor="middle" font-family="system-ui, sans-serif" font-size="52" font-weight="700" fill="#6ec8a0">In the computer</text>
+  <path d="M140 112 H340" stroke="#7ab3e0" stroke-width="3" opacity="0.35" stroke-linecap="round"/>
+  <path d="M560 112 H760" stroke="#6ec8a0" stroke-width="3" opacity="0.35" stroke-linecap="round"/>
+
+  <!-- ===== row 1: Chef -> CPU (yc=233) ===== -->
+  <path d="M300 203 H586" stroke="#2b6cb0" stroke-width="4" stroke-linecap="round"/>
+  <polygon points="586,193 608,203 586,213" fill="#2b6cb0"/>
+  <circle cx="240" cy="203" r="50" fill="#12233f" stroke="#2b6cb0" stroke-width="3"/>
+  <circle cx="226" cy="177" r="7" fill="#7ab3e0"/>
+  <circle cx="240" cy="171" r="7" fill="#7ab3e0"/>
+  <circle cx="254" cy="177" r="7" fill="#7ab3e0"/>
+  <rect x="225" y="178" width="30" height="10" rx="4" fill="#7ab3e0"/>
+  <circle cx="240" cy="197" r="12" fill="#7ab3e0"/>
+  <rect x="222" y="211" width="36" height="26" rx="9" fill="#7ab3e0"/>
+  <circle cx="660" cy="203" r="50" fill="#12233f" stroke="#2b6cb0" stroke-width="3"/>
+  <rect x="634" y="181" width="52" height="52" rx="7" fill="#12233f" stroke="#6ec8a0" stroke-width="3"/>
+  <rect x="648" y="195" width="24" height="24" rx="4" stroke="#6ec8a0" stroke-width="2"/>
+  <g stroke="#6ec8a0" stroke-width="3" stroke-linecap="round">
+    <path d="M644 181 V173"/><path d="M660 181 V173"/><path d="M676 181 V173"/>
+    <path d="M644 233 V241"/><path d="M660 233 V241"/><path d="M676 233 V241"/>
+    <path d="M634 191 H626"/><path d="M634 215 H626"/>
+    <path d="M686 191 H694"/><path d="M686 215 H694"/>
+  </g>
+  <text x="240" y="297" text-anchor="middle" font-family="system-ui, sans-serif" font-size="52" font-weight="700" fill="#eef4fb">Chef</text>
+  <text x="660" y="297" text-anchor="middle" font-family="system-ui, sans-serif" font-size="52" font-weight="700" fill="#eef4fb">CPU</text>
+
+  <!-- ===== row 2: Countertop -> RAM (yc=419) ===== -->
+  <path d="M300 389 H586" stroke="#2b6cb0" stroke-width="4" stroke-linecap="round"/>
+  <polygon points="586,379 608,389 586,399" fill="#2b6cb0"/>
+  <circle cx="240" cy="389" r="50" fill="#12233f" stroke="#2b6cb0" stroke-width="3"/>
+  <rect x="204" y="381" width="72" height="10" rx="3" fill="#7ab3e0"/>
+  <rect x="212" y="391" width="8" height="22" fill="#2b6cb0"/>
+  <rect x="260" y="391" width="8" height="22" fill="#2b6cb0"/>
+  <circle cx="228" cy="373" r="8" fill="#6ec8a0"/>
+  <rect x="248" y="369" width="13" height="12" rx="2" fill="#6ec8a0"/>
+  <circle cx="660" cy="389" r="50" fill="#12233f" stroke="#2b6cb0" stroke-width="3"/>
+  <rect x="616" y="375" width="88" height="36" rx="4" fill="#12233f" stroke="#6ec8a0" stroke-width="3"/>
+  <rect x="624" y="383" width="14" height="16" fill="#6ec8a0"/>
+  <rect x="644" y="383" width="14" height="16" fill="#6ec8a0"/>
+  <rect x="664" y="383" width="14" height="16" fill="#6ec8a0"/>
+  <rect x="684" y="383" width="14" height="16" fill="#6ec8a0"/>
+  <g fill="#7ab3e0" opacity="0.75">
+    <rect x="622" y="405" width="8" height="4"/>
+    <rect x="636" y="405" width="8" height="4"/>
+    <rect x="650" y="405" width="8" height="4"/>
+    <rect x="664" y="405" width="8" height="4"/>
+    <rect x="678" y="405" width="8" height="4"/>
+    <rect x="692" y="405" width="8" height="4"/>
+  </g>
+  <text x="240" y="483" text-anchor="middle" font-family="system-ui, sans-serif" font-size="52" font-weight="700" fill="#eef4fb">Countertop</text>
+  <text x="660" y="483" text-anchor="middle" font-family="system-ui, sans-serif" font-size="52" font-weight="700" fill="#eef4fb">RAM</text>
+
+  <!-- ===== row 3: Cutting board -> Registers (yc=605) ===== -->
+  <path d="M300 575 H586" stroke="#2b6cb0" stroke-width="4" stroke-linecap="round"/>
+  <polygon points="586,565 608,575 586,585" fill="#2b6cb0"/>
+  <circle cx="240" cy="575" r="50" fill="#12233f" stroke="#2b6cb0" stroke-width="3"/>
+  <rect x="206" y="575" width="68" height="12" rx="4" fill="#6ec8a0"/>
+  <circle cx="266" cy="581" r="3" fill="#0d1b33"/>
+  <path d="M212 561 L246 561 L240 571 L212 571 Z" fill="#7ab3e0"/>
+  <rect x="246" y="562" width="15" height="6" rx="2" fill="#2b6cb0"/>
+  <circle cx="660" cy="575" r="50" fill="#12233f" stroke="#2b6cb0" stroke-width="3"/>
+  <rect x="636" y="555" width="48" height="48" rx="6" fill="#12233f" stroke="#7ab3e0" stroke-width="3"/>
+  <path d="M663 562 L649 584 L658 584 L654 600 L671 578 L662 578 Z" fill="#7ab3e0"/>
+  <text x="240" y="669" text-anchor="middle" font-family="system-ui, sans-serif" font-size="52" font-weight="700" fill="#eef4fb">Cutting board</text>
+  <text x="660" y="669" text-anchor="middle" font-family="system-ui, sans-serif" font-size="52" font-weight="700" fill="#eef4fb">Registers</text>
+
+  <!-- ===== row 4: Mini-fridge -> Cache (yc=791) ===== -->
+  <path d="M300 761 H586" stroke="#2b6cb0" stroke-width="4" stroke-linecap="round"/>
+  <polygon points="586,751 608,761 586,771" fill="#2b6cb0"/>
+  <circle cx="240" cy="761" r="50" fill="#12233f" stroke="#2b6cb0" stroke-width="3"/>
+  <rect x="218" y="735" width="44" height="54" rx="6" fill="#12233f" stroke="#7ab3e0" stroke-width="3"/>
+  <path d="M218 753 H262" stroke="#7ab3e0" stroke-width="2"/>
+  <rect x="252" y="741" width="5" height="13" rx="2.5" fill="#6ec8a0"/>
+  <rect x="252" y="759" width="5" height="13" rx="2.5" fill="#6ec8a0"/>
+  <circle cx="660" cy="761" r="50" fill="#12233f" stroke="#2b6cb0" stroke-width="3"/>
+  <rect x="640" y="737" width="40" height="56" rx="6" fill="#12233f" stroke="#6ec8a0" stroke-width="3"/>
+  <path d="M640 755 H680" stroke="#6ec8a0" stroke-width="2"/>
+  <rect x="670" y="743" width="5" height="13" rx="2.5" fill="#7ab3e0"/>
+  <rect x="670" y="761" width="5" height="13" rx="2.5" fill="#7ab3e0"/>
+  <text x="240" y="855" text-anchor="middle" font-family="system-ui, sans-serif" font-size="52" font-weight="700" fill="#eef4fb">Mini-fridge</text>
+  <text x="660" y="855" text-anchor="middle" font-family="system-ui, sans-serif" font-size="52" font-weight="700" fill="#eef4fb">Cache</text>
+
+  <!-- ===== row 5: Basement warehouse -> Storage (yc=977) ===== -->
+  <path d="M300 947 H586" stroke="#2b6cb0" stroke-width="4" stroke-linecap="round"/>
+  <polygon points="586,937 608,947 586,957" fill="#2b6cb0"/>
+  <circle cx="240" cy="947" r="50" fill="#12233f" stroke="#2b6cb0" stroke-width="3"/>
+  <path d="M198 933 V971" stroke="#6ec8a0" stroke-width="3" stroke-linecap="round"/>
+  <path d="M192 965 L198 973 L204 965" stroke="#6ec8a0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <rect x="208" y="947" width="64" height="4" fill="#2b6cb0"/>
+  <rect x="208" y="975" width="64" height="4" fill="#2b6cb0"/>
+  <rect x="214" y="931" width="16" height="16" fill="#7ab3e0" opacity="0.9"/>
+  <rect x="234" y="935" width="14" height="12" fill="#6ec8a0" opacity="0.9"/>
+  <rect x="252" y="929" width="15" height="18" fill="#7ab3e0" opacity="0.75"/>
+  <rect x="216" y="959" width="18" height="16" fill="#6ec8a0" opacity="0.8"/>
+  <rect x="240" y="961" width="14" height="14" fill="#7ab3e0" opacity="0.8"/>
+  <circle cx="660" cy="947" r="50" fill="#12233f" stroke="#2b6cb0" stroke-width="3"/>
+  <rect x="628" y="925" width="64" height="15" rx="3" fill="#12233f" stroke="#7ab3e0" stroke-width="2.5"/>
+  <rect x="628" y="944" width="64" height="15" rx="3" fill="#12233f" stroke="#7ab3e0" stroke-width="2.5"/>
+  <rect x="628" y="963" width="64" height="15" rx="3" fill="#12233f" stroke="#7ab3e0" stroke-width="2.5"/>
+  <circle cx="682" cy="932.5" r="3.5" fill="#6ec8a0"/>
+  <circle cx="682" cy="951.5" r="3.5" fill="#6ec8a0"/>
+  <circle cx="682" cy="970.5" r="3.5" fill="#6ec8a0"/>
+  <text x="240" y="1044" text-anchor="middle" font-family="system-ui, sans-serif" font-size="52" font-weight="700" fill="#eef4fb"><tspan x="240" dy="0">Basement</tspan><tspan x="240" dy="54">warehouse</tspan></text>
+  <text x="660" y="1044" text-anchor="middle" font-family="system-ui, sans-serif" font-size="52" font-weight="700" fill="#eef4fb">Storage</text>
+
+  <!-- footer caption -->
+  <text x="450" y="1152" text-anchor="middle" font-family="system-ui, sans-serif" font-size="42" font-style="italic" fill="#7ab3e0" opacity="0.9">Closer to the chef, faster to reach.</text>
+</svg>
