@@ -1,0 +1,21 @@
+<svg viewBox="0 0 320 180" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hand-drawn side-by-side comparison: a branchy brain neuron beside a simple artificial neuron.">
+  <style>
+    .sk-thin{fill:none;stroke:#0f1f3a;stroke-width:1.6;stroke-linecap:round;opacity:.65}
+    .sk-blue{fill:#2b6cb0;stroke:#0f1f3a;stroke-width:2}
+    .sk-green{fill:#358d68;stroke:#0f1f3a;stroke-width:2}
+    .sk-amber{fill:#e0a458;stroke:#0f1f3a;stroke-width:2}
+    .sk-soft{fill:#ffffff;stroke:#0f1f3a;stroke-width:2}
+    .sk-tint{fill:#edf2f7;stroke:#0f1f3a;stroke-width:2}
+    .sk-label{fill:#0f1f3a;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;font-weight:700;letter-spacing:.02em;paint-order:stroke fill;stroke:#fdf8f0;stroke-width:3.5px;stroke-linejoin:round}
+  </style>
+  <rect width="320" height="180" fill="#fdf8f0"/>
+  <rect class="sk-thin" x="14" y="14" width="292" height="152" rx="10"/>
+  <text class="sk-label" x="160" y="30" text-anchor="middle">same shape, different material</text>
+  <circle class="sk-soft" cx="90" cy="84" r="14"/>
+  <path class="sk-thin" d="M76 76 q-6 -4 -5 -10 M75 84 h-8 M76 92 q-6 4 -5 10"/>
+  <path class="sk-thin" d="M104 84 H130"/>
+  <circle class="sk-tint" cx="200" cy="84" r="12"/>
+  <path class="sk-thin" d="M172 76 H188 M172 92 H188 M212 84 H236 M232 80 l6 4 l-6 4"/>
+  <text class="sk-label" x="95" y="128" text-anchor="middle">brain</text>
+  <text class="sk-label" x="205" y="128" text-anchor="middle">machine</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg viewBox="0 0 320 180" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hand-drawn three-column network of dots: input, hidden, and output layers with a photo in and a label out.">
+  <style>
+    .sk-thin{fill:none;stroke:#0f1f3a;stroke-width:1.6;stroke-linecap:round;opacity:.65}
+    .sk-blue{fill:#2b6cb0;stroke:#0f1f3a;stroke-width:2}
+    .sk-green{fill:#358d68;stroke:#0f1f3a;stroke-width:2}
+    .sk-amber{fill:#e0a458;stroke:#0f1f3a;stroke-width:2}
+    .sk-soft{fill:#ffffff;stroke:#0f1f3a;stroke-width:2}
+    .sk-tint{fill:#edf2f7;stroke:#0f1f3a;stroke-width:2}
+    .sk-label{fill:#0f1f3a;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;font-weight:700;letter-spacing:.02em;paint-order:stroke fill;stroke:#fdf8f0;stroke-width:3.5px;stroke-linejoin:round}
+  </style>
+  <rect width="320" height="180" fill="#fdf8f0"/>
+  <rect class="sk-thin" x="14" y="14" width="292" height="152" rx="10"/>
+  <text class="sk-label" x="160" y="32" text-anchor="middle">chains of committees</text>
+  <rect class="sk-soft" x="44" y="70" width="24" height="28" rx="2"/>
+  <path class="sk-thin" d="M50 80 q6 4 12 0 M50 88 q6 4 12 0"/>
+  <circle class="sk-soft" cx="100" cy="64" r="4"/>
+  <circle class="sk-soft" cx="100" cy="84" r="4"/>
+  <circle class="sk-soft" cx="100" cy="104" r="4"/>
+  <circle class="sk-soft" cx="150" cy="56" r="4"/>
+  <circle class="sk-soft" cx="150" cy="76" r="4"/>
+  <circle class="sk-soft" cx="150" cy="96" r="4"/>
+  <circle class="sk-soft" cx="150" cy="116" r="4"/>
+  <circle class="sk-soft" cx="190" cy="64" r="4"/>
+  <circle class="sk-soft" cx="190" cy="84" r="4"/>
+  <circle class="sk-soft" cx="190" cy="104" r="4"/>
+  <rect class="sk-amber" x="236" y="76" width="40" height="16" rx="2"/>
+  <text class="sk-label" x="256" y="88" text-anchor="middle">7</text>
+  <path class="sk-thin" d="M104 64 L146 56 M104 64 L146 76 M104 64 L146 96 M104 64 L146 116 M104 84 L146 56 M104 84 L146 76 M104 84 L146 96 M104 84 L146 116 M104 104 L146 56 M104 104 L146 76 M104 104 L146 96 M104 104 L146 116 M154 56 L186 64 M154 76 L186 64 M154 56 L186 84 M154 76 L186 84 M154 96 L186 84 M154 116 L186 84 M154 96 L186 104 M154 116 L186 104 M194 64 L234 80 M194 84 H234 M194 104 L234 88"/>
+  <text class="sk-label" x="100" y="140" text-anchor="middle">input</text>
+  <text class="sk-label" x="170" y="140" text-anchor="middle">hidden</text>
+  <text class="sk-label" x="256" y="140" text-anchor="middle">output</text>
+</svg>
