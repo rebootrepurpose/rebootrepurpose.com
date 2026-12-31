@@ -1,0 +1,27 @@
+<svg viewBox="0 0 320 180" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hand-drawn sketch of a kid at a desk with a laptop showing example photos, sparkles above the screen.">
+  <style>
+    .sk-thin{fill:none;stroke:#0f1f3a;stroke-width:1.6;stroke-linecap:round;opacity:.65}
+    .sk-blue{fill:#2b6cb0;stroke:#0f1f3a;stroke-width:2}
+    .sk-green{fill:#358d68;stroke:#0f1f3a;stroke-width:2}
+    .sk-amber{fill:#e0a458;stroke:#0f1f3a;stroke-width:2}
+    .sk-soft{fill:#ffffff;stroke:#0f1f3a;stroke-width:2}
+    .sk-tint{fill:#edf2f7;stroke:#0f1f3a;stroke-width:2}
+    .sk-label{fill:#0f1f3a;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;font-weight:700;letter-spacing:.02em;paint-order:stroke fill;stroke:#fdf8f0;stroke-width:3.5px;stroke-linejoin:round}
+  </style>
+  <rect width="320" height="180" fill="#fdf8f0"/>
+  <rect class="sk-thin" x="14" y="14" width="292" height="152" rx="10"/>
+  <text class="sk-label" x="160" y="32" text-anchor="middle">with an adult</text>
+  <!-- kid seated at the desk line -->
+  <circle class="sk-soft" cx="100" cy="76" r="10"/>
+  <path class="sk-thin" d="M92 66 q4 -6 8 0 M100 64 q4 -6 8 0 M108 66 q4 -6 8 0"/>
+  <rect class="sk-green" x="88" y="86" width="24" height="18" rx="3"/>
+  <!-- laptop on the desk -->
+  <rect class="sk-thin" x="120" y="78" width="40" height="26" rx="2"/>
+  <path class="sk-thin" d="M126 86 h28"/>
+  <rect class="sk-soft" x="130" y="44" width="16" height="12" rx="2"/>
+  <rect class="sk-soft" x="150" y="48" width="16" height="12" rx="2"/>
+  <path class="sk-thin" d="M176 40 v8 M172 44 h8"/>
+  <path class="sk-thin" d="M40 104 H280"/>
+  <text class="sk-label" x="100" y="120" text-anchor="middle">show examples</text>
+  <text class="sk-label" x="210" y="120" text-anchor="middle">watch it learn</text>
+</svg>

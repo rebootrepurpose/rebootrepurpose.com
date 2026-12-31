@@ -1,0 +1,26 @@
+<svg viewBox="0 0 320 180" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hand-drawn sketch of a thick rulebook crossed out with an amber X, beside a jar of treats.">
+  <style>
+    .sk-thin{fill:none;stroke:#0f1f3a;stroke-width:1.6;stroke-linecap:round;opacity:.65}
+    .sk-blue{fill:#2b6cb0;stroke:#0f1f3a;stroke-width:2}
+    .sk-green{fill:#358d68;stroke:#0f1f3a;stroke-width:2}
+    .sk-amber{fill:#e0a458;stroke:#0f1f3a;stroke-width:2}
+    .sk-soft{fill:#ffffff;stroke:#0f1f3a;stroke-width:2}
+    .sk-tint{fill:#edf2f7;stroke:#0f1f3a;stroke-width:2}
+    .sk-label{fill:#0f1f3a;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;font-weight:700;letter-spacing:.02em;paint-order:stroke fill;stroke:#fdf8f0;stroke-width:3.5px;stroke-linejoin:round}
+  </style>
+  <rect width="320" height="180" fill="#fdf8f0"/>
+  <rect class="sk-thin" x="14" y="14" width="292" height="152" rx="10"/>
+  <!-- rulebook crossed out -->
+  <rect class="sk-tint" x="60" y="50" width="50" height="60" rx="3"/>
+  <path class="sk-thin" d="M68 62 h34 M68 72 h34 M68 82 h34 M68 92 h34"/>
+  <path stroke="#e0a458" stroke-width="3" fill="none" stroke-linecap="round" d="M64 54 l58 52 M118 54 l-58 52"/>
+  <!-- treat jar -->
+  <rect class="sk-soft" x="190" y="60" width="44" height="44" rx="6"/>
+  <rect class="sk-amber" x="186" y="54" width="52" height="8" rx="3"/>
+  <circle class="sk-amber" cx="200" cy="74" r="2.5"/>
+  <circle class="sk-amber" cx="210" cy="82" r="2.5"/>
+  <circle class="sk-amber" cx="220" cy="72" r="2.5"/>
+  <text class="sk-label" x="160" y="40" text-anchor="middle">which works?</text>
+  <text class="sk-label" x="85" y="124" text-anchor="middle">exact rules</text>
+  <text class="sk-label" x="212" y="124" text-anchor="middle">feedback</text>
+</svg>

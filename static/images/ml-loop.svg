@@ -1,0 +1,26 @@
+<svg viewBox="0 0 320 180" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hand-drawn circular path with five nodes labeled data, train, model, test, improve, and the loop written at the center.">
+  <style>
+    .sk-thin{fill:none;stroke:#0f1f3a;stroke-width:1.6;stroke-linecap:round;opacity:.65}
+    .sk-blue{fill:#2b6cb0;stroke:#0f1f3a;stroke-width:2}
+    .sk-green{fill:#358d68;stroke:#0f1f3a;stroke-width:2}
+    .sk-amber{fill:#e0a458;stroke:#0f1f3a;stroke-width:2}
+    .sk-soft{fill:#ffffff;stroke:#0f1f3a;stroke-width:2}
+    .sk-tint{fill:#edf2f7;stroke:#0f1f3a;stroke-width:2}
+    .sk-label{fill:#0f1f3a;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;font-weight:700;letter-spacing:.02em;paint-order:stroke fill;stroke:#fdf8f0;stroke-width:3.5px;stroke-linejoin:round}
+  </style>
+  <rect width="320" height="180" fill="#fdf8f0"/>
+  <rect class="sk-thin" x="14" y="14" width="292" height="152" rx="10"/>
+  <circle class="sk-thin" stroke-dasharray="4 4" cx="160" cy="88" r="44"/>
+  <path class="sk-thin" d="M180 50 l7 5 l-7 3 M140 126 l-7 -5 l7 -3"/>
+  <circle class="sk-soft" cx="160" cy="44" r="8"/>
+  <circle class="sk-soft" cx="202" cy="74" r="8"/>
+  <circle class="sk-soft" cx="186" cy="124" r="8"/>
+  <circle class="sk-soft" cx="134" cy="124" r="8"/>
+  <circle class="sk-soft" cx="118" cy="74" r="8"/>
+  <text class="sk-label" x="160" y="92" text-anchor="middle">the loop</text>
+  <text class="sk-label" x="160" y="28" text-anchor="middle">data</text>
+  <text class="sk-label" x="226" y="66" text-anchor="middle">train</text>
+  <text class="sk-label" x="210" y="142" text-anchor="middle">model</text>
+  <text class="sk-label" x="110" y="142" text-anchor="middle">test</text>
+  <text class="sk-label" x="94" y="66" text-anchor="middle">improve</text>
+</svg>
