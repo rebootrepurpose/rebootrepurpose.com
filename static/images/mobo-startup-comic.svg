@@ -1,0 +1,40 @@
+<svg viewBox="0 0 320 180" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Startup journey comic in five panels: pressing the power button, a checklist, the rulebook, the operating system hand-over, and the desktop.">
+  <style>
+    .sk-ink{fill:none;stroke:#0f1f3a;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+    .sk-thin{fill:none;stroke:#0f1f3a;stroke-width:1.6;stroke-linecap:round;opacity:.65}
+    .sk-green{fill:#358d68;stroke:#0f1f3a;stroke-width:2}
+    .sk-soft{fill:#ffffff;stroke:#0f1f3a;stroke-width:2}
+    .sk-tint{fill:#edf2f7;stroke:#0f1f3a;stroke-width:2}
+    .sk-label{fill:#0f1f3a;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;font-weight:700;letter-spacing:.02em;paint-order:stroke fill;stroke:#fdf8f0;stroke-width:3.5px;stroke-linejoin:round}
+  </style>
+  <rect width="320" height="180" fill="#fdf8f0"/>
+  <rect class="sk-thin" x="14" y="14" width="292" height="152" rx="10"/>
+  <rect class="sk-thin" x="16" y="24" width="48" height="80" rx="4" stroke-dasharray="4 5"/>
+  <rect class="sk-thin" x="72" y="24" width="48" height="80" rx="4" stroke-dasharray="4 5"/>
+  <rect class="sk-thin" x="128" y="24" width="48" height="80" rx="4" stroke-dasharray="4 5"/>
+  <rect class="sk-thin" x="184" y="24" width="48" height="80" rx="4" stroke-dasharray="4 5"/>
+  <rect class="sk-thin" x="240" y="24" width="48" height="80" rx="4" stroke-dasharray="4 5"/>
+  <!-- press -->
+  <circle class="sk-soft" cx="40" cy="58" r="8"/>
+  <path class="sk-thin" d="M40 50 V40"/>
+  <!-- check -->
+  <rect class="sk-soft" x="80" y="40" width="28" height="32" rx="2"/>
+  <path class="sk-thin" d="M85 48 h18 M85 56 h18 M85 64 h12"/>
+  <path class="sk-green" d="M92 78 l5 5 l9 -10" stroke-width="3" fill="none"/>
+  <!-- rulebook -->
+  <path class="sk-soft" d="M140 52 Q148 46 156 52 V76 Q148 82 140 76 Z"/>
+  <path class="sk-soft" d="M156 52 Q164 46 172 52 V76 Q164 82 156 76 Z"/>
+  <path class="sk-thin" d="M156 52 V76"/>
+  <!-- hand-over -->
+  <rect class="sk-tint" x="190" y="42" width="18" height="10" rx="1"/>
+  <rect class="sk-tint" x="214" y="64" width="18" height="10" rx="1"/>
+  <path class="sk-thin" d="M206 54 L220 62 M214 58 L222 63 L213 65"/>
+  <!-- desktop -->
+  <rect class="sk-soft" x="250" y="42" width="30" height="20" rx="1"/>
+  <path class="sk-thin" d="M256 50 h18 M256 56 h12 M265 62 v6 M258 68 h14"/>
+  <text class="sk-label" x="40" y="118" text-anchor="middle">press</text>
+  <text class="sk-label" x="96" y="118" text-anchor="middle">check</text>
+  <text class="sk-label" x="152" y="118" text-anchor="middle">rulebook</text>
+  <text class="sk-label" x="208" y="118" text-anchor="middle">load OS</text>
+  <text class="sk-label" x="264" y="118" text-anchor="middle">desktop</text>
+</svg>
