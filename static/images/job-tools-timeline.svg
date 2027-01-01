@@ -1,0 +1,31 @@
+<svg viewBox="0 0 320 180" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hand-drawn timeline with a calculator, a camera, and a spreadsheet as three stops.">
+  <style>
+    .sk-thin{fill:none;stroke:#0f1f3a;stroke-width:1.6;stroke-linecap:round;opacity:.65}
+    .sk-blue{fill:#2b6cb0;stroke:#0f1f3a;stroke-width:2}
+    .sk-green{fill:#358d68;stroke:#0f1f3a;stroke-width:2}
+    .sk-amber{fill:#e0a458;stroke:#0f1f3a;stroke-width:2}
+    .sk-soft{fill:#ffffff;stroke:#0f1f3a;stroke-width:2}
+    .sk-tint{fill:#edf2f7;stroke:#0f1f3a;stroke-width:2}
+    .sk-label{fill:#0f1f3a;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;font-weight:700;letter-spacing:.02em;paint-order:stroke fill;stroke:#fdf8f0;stroke-width:3.5px;stroke-linejoin:round}
+  </style>
+  <rect width="320" height="180" fill="#fdf8f0"/>
+  <rect class="sk-thin" x="14" y="14" width="292" height="152" rx="10"/>
+  <text class="sk-label" x="160" y="36" text-anchor="middle">tools changed jobs</text>
+  <rect class="sk-soft" x="70" y="70" width="24" height="30" rx="2"/>
+  <rect class="sk-tint" x="76" y="76" width="12" height="8"/>
+  <circle cx="80" cy="92" r="1.5" fill="#0f1f3a"/>
+  <circle cx="86" cy="92" r="1.5" fill="#0f1f3a"/>
+  <circle cx="92" cy="92" r="1.5" fill="#0f1f3a"/>
+  <rect class="sk-soft" x="140" y="76" width="30" height="20" rx="3"/>
+  <circle class="sk-tint" cx="155" cy="86" r="6"/>
+  <rect class="sk-soft" x="146" y="70" width="10" height="6" rx="1"/>
+  <rect class="sk-soft" x="210" y="68" width="30" height="32" rx="2"/>
+  <path class="sk-thin" d="M216 76 h18 M216 84 h18 M216 92 h18 M224 70 V98"/>
+  <path class="sk-thin" d="M40 100 H280"/>
+  <circle cx="82" cy="100" r="3" fill="#0f1f3a"/>
+  <circle cx="155" cy="100" r="3" fill="#0f1f3a"/>
+  <circle cx="225" cy="100" r="3" fill="#0f1f3a"/>
+  <text class="sk-label" x="82" y="122" text-anchor="middle">calculator</text>
+  <text class="sk-label" x="155" y="122" text-anchor="middle">camera</text>
+  <text class="sk-label" x="225" y="122" text-anchor="middle">spreadsheet</text>
+</svg>
