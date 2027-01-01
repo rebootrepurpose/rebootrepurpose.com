@@ -1,0 +1,37 @@
+<svg viewBox="0 0 320 180" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hand-drawn two shelves of recipe cards: one all amber, one mixed colors.">
+  <style>
+    .sk-thin{fill:none;stroke:#0f1f3a;stroke-width:1.6;stroke-linecap:round;opacity:.65}
+    .sk-blue{fill:#2b6cb0;stroke:#0f1f3a;stroke-width:2}
+    .sk-green{fill:#358d68;stroke:#0f1f3a;stroke-width:2}
+    .sk-amber{fill:#e0a458;stroke:#0f1f3a;stroke-width:2}
+    .sk-soft{fill:#ffffff;stroke:#0f1f3a;stroke-width:2}
+    .sk-tint{fill:#edf2f7;stroke:#0f1f3a;stroke-width:2}
+    .sk-label{fill:#0f1f3a;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;font-weight:700;letter-spacing:.02em;paint-order:stroke fill;stroke:#fdf8f0;stroke-width:3.5px;stroke-linejoin:round}
+  </style>
+  <rect width="320" height="180" fill="#fdf8f0"/>
+  <rect class="sk-thin" x="14" y="14" width="292" height="152" rx="10"/>
+  <text class="sk-label" x="160" y="36" text-anchor="middle">compare the shelves</text>
+  <rect class="sk-thin" x="40" y="50" width="110" height="80" rx="4"/>
+  <rect class="sk-thin" x="170" y="50" width="110" height="80" rx="4"/>
+  <path class="sk-thin" d="M40 90 H150 M170 90 H280"/>
+  <rect class="sk-amber" x="48" y="58" width="16" height="12" rx="1"/>
+  <rect class="sk-amber" x="68" y="58" width="16" height="12" rx="1"/>
+  <rect class="sk-amber" x="88" y="58" width="16" height="12" rx="1"/>
+  <rect class="sk-amber" x="108" y="58" width="16" height="12" rx="1"/>
+  <rect class="sk-amber" x="128" y="58" width="16" height="12" rx="1"/>
+  <rect class="sk-amber" x="48" y="98" width="16" height="12" rx="1"/>
+  <rect class="sk-amber" x="68" y="98" width="16" height="12" rx="1"/>
+  <rect class="sk-amber" x="88" y="98" width="16" height="12" rx="1"/>
+  <rect class="sk-amber" x="178" y="58" width="16" height="12" rx="1"/>
+  <rect class="sk-blue" x="198" y="58" width="16" height="12" rx="1"/>
+  <rect class="sk-green" x="218" y="58" width="16" height="12" rx="1"/>
+  <rect class="sk-amber" x="238" y="58" width="16" height="12" rx="1"/>
+  <rect class="sk-blue" x="258" y="58" width="16" height="12" rx="1"/>
+  <rect class="sk-green" x="178" y="98" width="16" height="12" rx="1"/>
+  <rect class="sk-amber" x="198" y="98" width="16" height="12" rx="1"/>
+  <rect class="sk-blue" x="218" y="98" width="16" height="12" rx="1"/>
+  <rect class="sk-green" x="238" y="98" width="16" height="12" rx="1"/>
+  <rect class="sk-amber" x="258" y="98" width="16" height="12" rx="1"/>
+  <text class="sk-label" x="95" y="146" text-anchor="middle">one place only</text>
+  <text class="sk-label" x="225" y="146" text-anchor="middle">many places</text>
+</svg>
