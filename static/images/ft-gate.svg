@@ -1,0 +1,30 @@
+<svg viewBox="0 0 320 180" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hand-drawn sign rack with six labeled signs for the gate check.">
+  <style>
+    .sk-thin{fill:none;stroke:#0f1f3a;stroke-width:1.6;stroke-linecap:round;opacity:.65}
+    .sk-blue{fill:#2b6cb0;stroke:#0f1f3a;stroke-width:2}
+    .sk-green{fill:#358d68;stroke:#0f1f3a;stroke-width:2}
+    .sk-amber{fill:#e0a458;stroke:#0f1f3a;stroke-width:2}
+    .sk-soft{fill:#ffffff;stroke:#0f1f3a;stroke-width:2}
+    .sk-tint{fill:#edf2f7;stroke:#0f1f3a;stroke-width:2}
+    .sk-label{fill:#0f1f3a;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;font-weight:700;letter-spacing:.02em;paint-order:stroke fill;stroke:#fdf8f0;stroke-width:3.5px;stroke-linejoin:round}
+  </style>
+  <rect width="320" height="180" fill="#fdf8f0"/>
+<rect class="sk-thin" x="14" y="14" width="292" height="152" rx="10"/>
+              <rect class="sk-soft" x="34" y="40" width="80" height="20" rx="3"/>
+              <rect class="sk-soft" x="120" y="40" width="80" height="20" rx="3"/>
+              <rect class="sk-soft" x="206" y="40" width="80" height="20" rx="3"/>
+              <path class="sk-thin" d="M74 60 v14 M160 60 v14 M246 60 v14"/>
+              <path class="sk-thin" d="M40 74 H280"/>
+              <rect class="sk-soft" x="34" y="88" width="80" height="20" rx="3"/>
+              <rect class="sk-soft" x="120" y="88" width="80" height="20" rx="3"/>
+              <rect class="sk-soft" x="206" y="88" width="80" height="20" rx="3"/>
+              <path class="sk-thin" d="M74 108 v16 M160 108 v16 M246 108 v16"/>
+              <path class="sk-thin" d="M40 124 H280"/>
+              <text class="sk-label" x="74" y="54" text-anchor="middle" style="font-size:8px">age + permission</text>
+              <text class="sk-label" x="160" y="54" text-anchor="middle" style="font-size:8px">privacy</text>
+              <text class="sk-label" x="246" y="54" text-anchor="middle" style="font-size:8px">account</text>
+              <text class="sk-label" x="74" y="102" text-anchor="middle" style="font-size:8px">purpose</text>
+              <text class="sk-label" x="160" y="102" text-anchor="middle" style="font-size:8px">accuracy</text>
+              <text class="sk-label" x="246" y="102" text-anchor="middle" style="font-size:8px">honesty</text>
+              <text class="sk-label" x="160" y="148" text-anchor="middle" style="font-size:9px">read the signs at the gate</text>
+</svg>

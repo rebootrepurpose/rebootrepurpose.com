@@ -1,0 +1,32 @@
+<svg viewBox="0 0 320 180" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hand-drawn playground, laboratory bench, and city street side by side.">
+  <style>
+    .sk-thin{fill:none;stroke:#0f1f3a;stroke-width:1.6;stroke-linecap:round;opacity:.65}
+    .sk-blue{fill:#2b6cb0;stroke:#0f1f3a;stroke-width:2}
+    .sk-green{fill:#358d68;stroke:#0f1f3a;stroke-width:2}
+    .sk-amber{fill:#e0a458;stroke:#0f1f3a;stroke-width:2}
+    .sk-soft{fill:#ffffff;stroke:#0f1f3a;stroke-width:2}
+    .sk-tint{fill:#edf2f7;stroke:#0f1f3a;stroke-width:2}
+    .sk-label{fill:#0f1f3a;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;font-weight:700;letter-spacing:.02em;paint-order:stroke fill;stroke:#fdf8f0;stroke-width:3.5px;stroke-linejoin:round}
+  </style>
+  <rect width="320" height="180" fill="#fdf8f0"/>
+<rect class="sk-thin" x="14" y="14" width="292" height="152" rx="10"/>
+              <path class="sk-thin" d="M106 44 V128" stroke-dasharray="4 4"/>
+              <path class="sk-thin" d="M213 44 V128" stroke-dasharray="4 4"/>
+              <path class="sk-thin" d="M40 100 L62 62 L84 100"/>
+              <path class="sk-thin" d="M52 74 H72 M62 74 V90"/>
+              <rect class="sk-tint" x="56" y="90" width="12" height="3" rx="1"/>
+              <path class="sk-thin" d="M120 100 H196"/>
+              <path class="sk-thin" d="M152 70 v10 l-9 14 h18 l-9 -14 v-10"/>
+              <circle cx="152" cy="66" r="1.5" fill="#0f1f3a"/>
+              <circle cx="158" cy="62" r="1" fill="#0f1f3a"/>
+              <rect class="sk-tint" x="224" y="64" width="16" height="36" rx="2"/>
+              <rect class="sk-soft" x="244" y="52" width="18" height="48" rx="2"/>
+              <rect class="sk-tint" x="266" y="70" width="14" height="30" rx="2"/>
+              <circle cx="232" cy="72" r="1" fill="#0f1f3a"/>
+              <circle cx="253" cy="60" r="1" fill="#0f1f3a"/>
+              <circle cx="273" cy="78" r="1" fill="#0f1f3a"/>
+              <path class="sk-thin" d="M220 100 H290"/>
+              <text class="sk-label" x="62" y="132" text-anchor="middle" style="font-size:9px">playground</text>
+              <text class="sk-label" x="158" y="132" text-anchor="middle" style="font-size:9px">lab</text>
+              <text class="sk-label" x="255" y="132" text-anchor="middle" style="font-size:9px">city street</text>
+</svg>

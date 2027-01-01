@@ -1,0 +1,29 @@
+<svg viewBox="0 0 320 180" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hand-drawn bins of apples and bananas with a model box guessing and one missed example.">
+  <style>
+    .sk-thin{fill:none;stroke:#0f1f3a;stroke-width:1.6;stroke-linecap:round;opacity:.65}
+    .sk-blue{fill:#2b6cb0;stroke:#0f1f3a;stroke-width:2}
+    .sk-green{fill:#358d68;stroke:#0f1f3a;stroke-width:2}
+    .sk-amber{fill:#e0a458;stroke:#0f1f3a;stroke-width:2}
+    .sk-soft{fill:#ffffff;stroke:#0f1f3a;stroke-width:2}
+    .sk-tint{fill:#edf2f7;stroke:#0f1f3a;stroke-width:2}
+    .sk-label{fill:#0f1f3a;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;font-weight:700;letter-spacing:.02em;paint-order:stroke fill;stroke:#fdf8f0;stroke-width:3.5px;stroke-linejoin:round}
+  </style>
+  <rect width="320" height="180" fill="#fdf8f0"/>
+<rect class="sk-thin" x="14" y="14" width="292" height="152" rx="10"/>
+              <text class="sk-label" x="160" y="30" text-anchor="middle" style="font-size:9px">test on new examples</text>
+              <rect class="sk-tint" x="140" y="40" width="40" height="26" rx="4"/>
+              <text class="sk-label" x="160" y="58" text-anchor="middle">?</text>
+              <path class="sk-thin" d="M148 66 l-40 10 M172 66 l40 10" stroke-dasharray="4 4"/>
+              <rect class="sk-soft" x="50" y="80" width="64" height="32" rx="4"/>
+              <rect class="sk-soft" x="206" y="80" width="64" height="32" rx="4"/>
+              <circle class="sk-green" cx="82" cy="94" r="7"/>
+              <path class="sk-thin" d="M82 87 v-3"/>
+              <path class="sk-amber" d="M94 98 q7 -9 12 -3 q-7 1 -12 3 z"/>
+              <path class="sk-thin" d="M104 88 l6 6 M110 88 l-6 6"/>
+              <path class="sk-amber" d="M222 98 q10 -10 18 -4 q-10 2 -18 4 z"/>
+              <path class="sk-amber" d="M232 104 q8 -8 14 -3 q-8 1 -14 3 z"/>
+              <path class="sk-thin" d="M40 112 H280"/>
+              <text class="sk-label" x="82" y="128" text-anchor="middle" style="font-size:9px">apples</text>
+              <text class="sk-label" x="238" y="128" text-anchor="middle" style="font-size:9px">bananas</text>
+              <text class="sk-label" x="160" y="148" text-anchor="middle" style="font-size:8px">one example it misses</text>
+</svg>

@@ -1,0 +1,37 @@
+<svg viewBox="0 0 320 180" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hand-drawn lab benches arranged in two rows with simple practice icons.">
+  <style>
+    .sk-thin{fill:none;stroke:#0f1f3a;stroke-width:1.6;stroke-linecap:round;opacity:.65}
+    .sk-blue{fill:#2b6cb0;stroke:#0f1f3a;stroke-width:2}
+    .sk-green{fill:#358d68;stroke:#0f1f3a;stroke-width:2}
+    .sk-amber{fill:#e0a458;stroke:#0f1f3a;stroke-width:2}
+    .sk-soft{fill:#ffffff;stroke:#0f1f3a;stroke-width:2}
+    .sk-tint{fill:#edf2f7;stroke:#0f1f3a;stroke-width:2}
+    .sk-label{fill:#0f1f3a;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;font-weight:700;letter-spacing:.02em;paint-order:stroke fill;stroke:#fdf8f0;stroke-width:3.5px;stroke-linejoin:round}
+  </style>
+  <rect width="320" height="180" fill="#fdf8f0"/>
+<rect class="sk-thin" x="14" y="14" width="292" height="152" rx="10"/>
+              <text class="sk-label" x="160" y="30" text-anchor="middle" style="font-size:9px">the learning benches</text>
+              <rect class="sk-soft" x="30" y="40" width="80" height="44" rx="4"/>
+              <rect class="sk-soft" x="120" y="40" width="80" height="44" rx="4"/>
+              <rect class="sk-soft" x="210" y="40" width="80" height="44" rx="4"/>
+              <rect class="sk-tint" x="44" y="48" width="10" height="8" rx="1"/>
+              <path class="sk-thin" d="M60 52 q3 -4 6 0 q3 4 6 0"/>
+              <rect class="sk-tint" x="134" y="48" width="12" height="9" rx="1"/>
+              <path class="sk-thin" d="M152 52 q3 -4 6 0 q3 4 6 0"/>
+              <rect class="sk-tint" x="224" y="48" width="12" height="10" rx="1"/>
+              <circle class="sk-thin" cx="230" cy="48" r="2"/>
+              <rect class="sk-soft" x="30" y="92" width="80" height="44" rx="4"/>
+              <rect class="sk-soft" x="120" y="92" width="80" height="44" rx="4"/>
+              <rect class="sk-soft" x="210" y="92" width="80" height="44" rx="4"/>
+              <rect class="sk-tint" x="64" y="100" width="10" height="16" rx="2"/>
+              <rect class="sk-tint" x="154" y="100" width="12" height="10" rx="1"/>
+              <circle class="sk-thin" cx="160" cy="100" r="2"/>
+              <path class="sk-thin" d="M244 114 l10 -10"/>
+              <circle cx="244" cy="114" r="1.5" fill="#0f1f3a"/>
+              <text class="sk-label" x="70" y="78" text-anchor="middle" style="font-size:8px">train models</text>
+              <text class="sk-label" x="160" y="78" text-anchor="middle" style="font-size:8px">ocean lessons</text>
+              <text class="sk-label" x="250" y="78" text-anchor="middle" style="font-size:8px">ml for kids</text>
+              <text class="sk-label" x="70" y="130" text-anchor="middle" style="font-size:8px">app blocks</text>
+              <text class="sk-label" x="160" y="130" text-anchor="middle" style="font-size:8px">coding basics</text>
+              <text class="sk-label" x="250" y="130" text-anchor="middle" style="font-size:8px">doodle guess</text>
+</svg>
