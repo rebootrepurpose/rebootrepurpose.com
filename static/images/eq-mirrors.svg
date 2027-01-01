@@ -1,0 +1,35 @@
+<svg viewBox="0 0 320 180" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hand-drawn six mirror frames with icons for honest, fair, private, true, credit, wellbeing.">
+  <style>
+    .sk-thin{fill:none;stroke:#0f1f3a;stroke-width:1.6;stroke-linecap:round;opacity:.65}
+    .sk-blue{fill:#2b6cb0;stroke:#0f1f3a;stroke-width:2}
+    .sk-green{fill:#358d68;stroke:#0f1f3a;stroke-width:2}
+    .sk-amber{fill:#e0a458;stroke:#0f1f3a;stroke-width:2}
+    .sk-soft{fill:#ffffff;stroke:#0f1f3a;stroke-width:2}
+    .sk-tint{fill:#edf2f7;stroke:#0f1f3a;stroke-width:2}
+    .sk-label{fill:#0f1f3a;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;font-weight:700;letter-spacing:.02em;paint-order:stroke fill;stroke:#fdf8f0;stroke-width:3.5px;stroke-linejoin:round}
+  </style>
+  <rect width="320" height="180" fill="#fdf8f0"/>
+  <rect class="sk-thin" x="14" y="14" width="292" height="152" rx="10"/>
+  <text class="sk-label" x="160" y="30" text-anchor="middle">the six mirrors</text>
+  <rect class="sk-tint" x="44" y="50" width="24" height="32" rx="12"/>
+  <rect class="sk-tint" x="88" y="50" width="24" height="32" rx="12"/>
+  <rect class="sk-tint" x="132" y="50" width="24" height="32" rx="12"/>
+  <rect class="sk-tint" x="176" y="50" width="24" height="32" rx="12"/>
+  <rect class="sk-tint" x="220" y="50" width="24" height="32" rx="12"/>
+  <rect class="sk-tint" x="264" y="50" width="24" height="32" rx="12"/>
+  <circle cx="56" cy="62" r="3" fill="#0f1f3a"/>
+  <path class="sk-thin" d="M94 66 l4 -6 l4 6 l4 -4"/>
+  <rect class="sk-amber" x="140" y="58" width="8" height="8" rx="1"/>
+  <circle class="sk-thin" cx="188" cy="62" r="5"/>
+  <rect class="sk-blue" x="227" y="58" width="10" height="8" rx="1"/>
+  <circle cx="272" cy="58" r="2" fill="#0f1f3a"/>
+  <circle cx="278" cy="66" r="2" fill="#0f1f3a"/>
+  <path class="sk-thin" d="M40 82 H280"/>
+  <text class="sk-label" x="56" y="96" text-anchor="middle" style="font-size:9px">honest</text>
+  <text class="sk-label" x="100" y="96" text-anchor="middle" style="font-size:9px">fair</text>
+  <text class="sk-label" x="144" y="96" text-anchor="middle" style="font-size:9px">private</text>
+  <text class="sk-label" x="188" y="96" text-anchor="middle" style="font-size:9px">true</text>
+  <text class="sk-label" x="232" y="96" text-anchor="middle" style="font-size:9px">credit</text>
+  <text class="sk-label" x="276" y="96" text-anchor="middle" style="font-size:8px">wellbeing</text>
+  <text class="sk-label" x="160" y="132" text-anchor="middle" style="font-size:9px">one mirror per question</text>
+</svg>
