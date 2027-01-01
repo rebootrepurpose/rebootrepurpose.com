@@ -1,0 +1,31 @@
+<svg viewBox="0 0 320 180" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hand-drawn confident bot at a pop quiz paper, bluffing with a speech bubble of question marks.">
+  <style>
+    .sk-thin{fill:none;stroke:#0f1f3a;stroke-width:1.6;stroke-linecap:round;opacity:.65}
+    .sk-blue{fill:#2b6cb0;stroke:#0f1f3a;stroke-width:2}
+    .sk-green{fill:#358d68;stroke:#0f1f3a;stroke-width:2}
+    .sk-amber{fill:#e0a458;stroke:#0f1f3a;stroke-width:2}
+    .sk-soft{fill:#ffffff;stroke:#0f1f3a;stroke-width:2}
+    .sk-tint{fill:#edf2f7;stroke:#0f1f3a;stroke-width:2}
+    .sk-label{fill:#0f1f3a;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;font-weight:700;letter-spacing:.02em;paint-order:stroke fill;stroke:#fdf8f0;stroke-width:3.5px;stroke-linejoin:round}
+  </style>
+  <rect width="320" height="180" fill="#fdf8f0"/>
+<rect class="sk-thin" x="14" y="14" width="292" height="152" rx="10"/>
+              <path class="sk-thin" d="M50 100 H190"/>
+              <rect class="sk-soft" x="70" y="84" width="36" height="14" rx="2"/>
+              <path class="sk-thin" d="M76 89 H100 M76 93 H96"/>
+              <rect class="sk-tint" x="120" y="64" width="36" height="36" rx="5"/>
+              <rect class="sk-tint" x="128" y="50" width="20" height="12" rx="3"/>
+              <path class="sk-thin" d="M138 50 v-8"/>
+              <circle cx="138" cy="40" r="2" fill="#0f1f3a"/>
+              <circle cx="132" cy="76" r="2" fill="#0f1f3a"/>
+              <circle cx="144" cy="76" r="2" fill="#0f1f3a"/>
+              <path class="sk-thin" d="M132 86 q6 4 12 0"/>
+              <rect class="sk-soft" x="176" y="40" width="64" height="30" rx="8"/>
+              <text class="sk-label" x="192" y="60" text-anchor="middle">?</text>
+              <text class="sk-label" x="208" y="60" text-anchor="middle">?</text>
+              <text class="sk-label" x="224" y="60" text-anchor="middle">?</text>
+              <path class="sk-thin" d="M40 124 H280"/>
+              <text class="sk-label" x="70" y="142" text-anchor="middle" style="font-size:9px">pop quiz</text>
+              <text class="sk-label" x="140" y="142" text-anchor="middle" style="font-size:9px">confident bot</text>
+              <text class="sk-label" x="222" y="142" text-anchor="middle" style="font-size:9px">bluff bubble</text>
+</svg>
