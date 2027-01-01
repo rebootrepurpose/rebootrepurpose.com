@@ -1,0 +1,23 @@
+<svg viewBox="0 0 320 180" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hand-drawn funnel of three bars shrinking from millions to top five.">
+  <style>
+    .sk-thin{fill:none;stroke:#0f1f3a;stroke-width:1.6;stroke-linecap:round;opacity:.65}
+    .sk-blue{fill:#2b6cb0;stroke:#0f1f3a;stroke-width:2}
+    .sk-green{fill:#358d68;stroke:#0f1f3a;stroke-width:2}
+    .sk-amber{fill:#e0a458;stroke:#0f1f3a;stroke-width:2}
+    .sk-soft{fill:#ffffff;stroke:#0f1f3a;stroke-width:2}
+    .sk-tint{fill:#edf2f7;stroke:#0f1f3a;stroke-width:2}
+    .sk-label{fill:#0f1f3a;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;font-weight:700;letter-spacing:.02em;paint-order:stroke fill;stroke:#fdf8f0;stroke-width:3.5px;stroke-linejoin:round}
+  </style>
+  <rect width="320" height="180" fill="#fdf8f0"/>
+  <rect class="sk-thin" x="14" y="14" width="292" height="152" rx="10"/>
+  <text class="sk-label" x="160" y="30" text-anchor="middle">from millions to your top 5</text>
+  <rect class="sk-tint" x="60" y="44" width="200" height="20" rx="4"/>
+  <text class="sk-label" x="160" y="58" text-anchor="middle" style="font-size:9px">millions</text>
+  <path class="sk-thin" d="M156 66 l4 4 l4 -4"/>
+  <rect class="sk-soft" x="100" y="72" width="120" height="20" rx="4"/>
+  <text class="sk-label" x="160" y="86" text-anchor="middle" style="font-size:9px">hundreds</text>
+  <path class="sk-thin" d="M156 94 l4 4 l4 -4"/>
+  <rect class="sk-soft" x="126" y="100" width="68" height="20" rx="4"/>
+  <text class="sk-label" x="160" y="114" text-anchor="middle" style="font-size:9px">your top 5</text>
+  <text class="sk-label" x="160" y="140" text-anchor="middle" style="font-size:9px">narrow, then rank</text>
+</svg>

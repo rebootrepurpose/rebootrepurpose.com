@@ -1,0 +1,25 @@
+<svg viewBox="0 0 320 180" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hand-drawn librarian holding a phone beside a tower of video cards.">
+  <style>
+    .sk-thin{fill:none;stroke:#0f1f3a;stroke-width:1.6;stroke-linecap:round;opacity:.65}
+    .sk-blue{fill:#2b6cb0;stroke:#0f1f3a;stroke-width:2}
+    .sk-green{fill:#358d68;stroke:#0f1f3a;stroke-width:2}
+    .sk-amber{fill:#e0a458;stroke:#0f1f3a;stroke-width:2}
+    .sk-soft{fill:#ffffff;stroke:#0f1f3a;stroke-width:2}
+    .sk-tint{fill:#edf2f7;stroke:#0f1f3a;stroke-width:2}
+    .sk-label{fill:#0f1f3a;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;font-weight:700;letter-spacing:.02em;paint-order:stroke fill;stroke:#fdf8f0;stroke-width:3.5px;stroke-linejoin:round}
+  </style>
+  <rect width="320" height="180" fill="#fdf8f0"/>
+  <rect class="sk-thin" x="14" y="14" width="292" height="152" rx="10"/>
+  <text class="sk-label" x="160" y="30" text-anchor="middle">who picks my feed?</text>
+  <circle class="sk-soft" cx="90" cy="70" r="10"/>
+  <path class="sk-thin" d="M82 62 q8 -6 16 0"/>
+  <rect class="sk-green" x="80" y="80" width="20" height="44" rx="3"/>
+  <rect class="sk-tint" x="102" y="88" width="10" height="16" rx="2"/>
+  <rect class="sk-tint" x="200" y="76" width="40" height="12" rx="2"/>
+  <rect class="sk-tint" x="204" y="88" width="40" height="12" rx="2"/>
+  <rect class="sk-tint" x="198" y="100" width="40" height="12" rx="2"/>
+  <rect class="sk-tint" x="202" y="112" width="40" height="12" rx="2"/>
+  <path class="sk-thin" d="M40 124 H280"/>
+  <text class="sk-label" x="90" y="144" text-anchor="middle">the librarian</text>
+  <text class="sk-label" x="220" y="144" text-anchor="middle">the shelf tower</text>
+</svg>
