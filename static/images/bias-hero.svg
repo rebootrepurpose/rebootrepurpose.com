@@ -1,0 +1,25 @@
+<svg viewBox="0 0 320 180" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hand-drawn cookbook from one place with identical recipe cards and a confused bot.">
+  <style>
+    .sk-thin{fill:none;stroke:#0f1f3a;stroke-width:1.6;stroke-linecap:round;opacity:.65}
+    .sk-blue{fill:#2b6cb0;stroke:#0f1f3a;stroke-width:2}
+    .sk-green{fill:#358d68;stroke:#0f1f3a;stroke-width:2}
+    .sk-amber{fill:#e0a458;stroke:#0f1f3a;stroke-width:2}
+    .sk-soft{fill:#ffffff;stroke:#0f1f3a;stroke-width:2}
+    .sk-tint{fill:#edf2f7;stroke:#0f1f3a;stroke-width:2}
+    .sk-label{fill:#0f1f3a;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;font-weight:700;letter-spacing:.02em;paint-order:stroke fill;stroke:#fdf8f0;stroke-width:3.5px;stroke-linejoin:round}
+  </style>
+  <rect width="320" height="180" fill="#fdf8f0"/>
+  <rect class="sk-thin" x="14" y="14" width="292" height="152" rx="10"/>
+  <rect class="sk-amber" x="148" y="26" width="36" height="12" rx="2"/>
+  <rect class="sk-amber" x="140" y="34" width="36" height="12" rx="2"/>
+  <rect class="sk-soft" x="100" y="44" width="70" height="80" rx="4"/>
+  <path class="sk-thin" d="M110 44 V124 M116 64 h48 M116 78 h48 M116 92 h48 M116 106 h48"/>
+  <text class="sk-label" x="223" y="78" text-anchor="middle">?</text>
+  <rect class="sk-tint" x="210" y="86" width="26" height="18" rx="3"/>
+  <circle cx="217" cy="94" r="1.5" fill="#0f1f3a"/>
+  <circle cx="227" cy="94" r="1.5" fill="#0f1f3a"/>
+  <rect class="sk-tint" x="213" y="104" width="20" height="20" rx="2"/>
+  <path class="sk-thin" d="M40 124 H280"/>
+  <text class="sk-label" x="135" y="144" text-anchor="middle">the cookbook</text>
+  <text class="sk-label" x="223" y="144" text-anchor="middle">the bot</text>
+</svg>

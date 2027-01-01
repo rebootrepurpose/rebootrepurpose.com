@@ -1,0 +1,27 @@
+<svg viewBox="0 0 320 180" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hand-drawn four doodle icons: uneven piles, a clock, a speech bubble, a ruler.">
+  <style>
+    .sk-thin{fill:none;stroke:#0f1f3a;stroke-width:1.6;stroke-linecap:round;opacity:.65}
+    .sk-blue{fill:#2b6cb0;stroke:#0f1f3a;stroke-width:2}
+    .sk-green{fill:#358d68;stroke:#0f1f3a;stroke-width:2}
+    .sk-amber{fill:#e0a458;stroke:#0f1f3a;stroke-width:2}
+    .sk-soft{fill:#ffffff;stroke:#0f1f3a;stroke-width:2}
+    .sk-tint{fill:#edf2f7;stroke:#0f1f3a;stroke-width:2}
+    .sk-label{fill:#0f1f3a;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;font-weight:700;letter-spacing:.02em;paint-order:stroke fill;stroke:#fdf8f0;stroke-width:3.5px;stroke-linejoin:round}
+  </style>
+  <rect width="320" height="180" fill="#fdf8f0"/>
+  <rect class="sk-thin" x="14" y="14" width="292" height="152" rx="10"/>
+  <text class="sk-label" x="160" y="30" text-anchor="middle">where bias sneaks in</text>
+  <circle class="sk-amber" cx="64" cy="56" r="6"/>
+  <circle class="sk-amber" cx="78" cy="56" r="6"/>
+  <circle class="sk-tint" cx="71" cy="68" r="6"/>
+  <circle class="sk-soft" cx="180" cy="56" r="10"/>
+  <path stroke="#0f1f3a" stroke-width="2.4" stroke-linecap="round" d="M180 56 v-6 M180 56 h5"/>
+  <text class="sk-label" x="70" y="88" text-anchor="middle" style="font-size:9px">uneven piles</text>
+  <text class="sk-label" x="180" y="88" text-anchor="middle" style="font-size:9px">old patterns</text>
+  <rect class="sk-soft" x="52" y="96" width="36" height="20" rx="4"/>
+  <circle cx="64" cy="106" r="2" fill="#0f1f3a"/>
+  <rect class="sk-tint" x="162" y="100" width="36" height="10"/>
+  <path class="sk-thin" d="M168 100 v-4 M176 100 v-4 M184 100 v-4 M192 100 v-4"/>
+  <text class="sk-label" x="70" y="134" text-anchor="middle" style="font-size:9px">opinion notes</text>
+  <text class="sk-label" x="180" y="134" text-anchor="middle" style="font-size:9px">what we measure</text>
+</svg>
