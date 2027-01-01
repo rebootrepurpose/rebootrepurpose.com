@@ -1,0 +1,27 @@
+<svg viewBox="0 0 320 180" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hand-drawn path with four signposts numbered try, hint, redo, and check.">
+  <style>
+    .sk-thin{fill:none;stroke:#0f1f3a;stroke-width:1.6;stroke-linecap:round;opacity:.65}
+    .sk-blue{fill:#2b6cb0;stroke:#0f1f3a;stroke-width:2}
+    .sk-green{fill:#358d68;stroke:#0f1f3a;stroke-width:2}
+    .sk-amber{fill:#e0a458;stroke:#0f1f3a;stroke-width:2}
+    .sk-soft{fill:#ffffff;stroke:#0f1f3a;stroke-width:2}
+    .sk-tint{fill:#edf2f7;stroke:#0f1f3a;stroke-width:2}
+    .sk-label{fill:#0f1f3a;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;font-weight:700;letter-spacing:.02em;paint-order:stroke fill;stroke:#fdf8f0;stroke-width:3.5px;stroke-linejoin:round}
+  </style>
+  <rect width="320" height="180" fill="#fdf8f0"/>
+  <rect class="sk-thin" x="14" y="14" width="292" height="152" rx="10"/>
+  <text class="sk-label" x="160" y="32" text-anchor="middle">the routine</text>
+  <path class="sk-thin" d="M40 120 H280"/>
+  <rect class="sk-tint" x="67" y="70" width="6" height="50"/>
+  <rect class="sk-tint" x="127" y="70" width="6" height="50"/>
+  <rect class="sk-tint" x="187" y="70" width="6" height="50"/>
+  <rect class="sk-tint" x="247" y="70" width="6" height="50"/>
+  <rect class="sk-amber" x="46" y="56" width="48" height="14" rx="2"/>
+  <rect class="sk-soft" x="106" y="56" width="48" height="14" rx="2"/>
+  <rect class="sk-amber" x="166" y="56" width="48" height="14" rx="2"/>
+  <rect class="sk-soft" x="226" y="56" width="48" height="14" rx="2"/>
+  <text class="sk-label" x="70" y="66" text-anchor="middle" style="font-size:9px">1 try</text>
+  <text class="sk-label" x="130" y="66" text-anchor="middle" style="font-size:9px">2 hint</text>
+  <text class="sk-label" x="190" y="66" text-anchor="middle" style="font-size:9px">3 redo</text>
+  <text class="sk-label" x="250" y="66" text-anchor="middle" style="font-size:9px">4 check</text>
+</svg>

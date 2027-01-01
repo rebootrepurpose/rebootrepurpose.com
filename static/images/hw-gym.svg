@@ -1,0 +1,28 @@
+<svg viewBox="0 0 320 180" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hand-drawn two gym panels: a tutor giving tips beside a stand-in lifting the bar.">
+  <style>
+    .sk-thin{fill:none;stroke:#0f1f3a;stroke-width:1.6;stroke-linecap:round;opacity:.65}
+    .sk-blue{fill:#2b6cb0;stroke:#0f1f3a;stroke-width:2}
+    .sk-green{fill:#358d68;stroke:#0f1f3a;stroke-width:2}
+    .sk-amber{fill:#e0a458;stroke:#0f1f3a;stroke-width:2}
+    .sk-soft{fill:#ffffff;stroke:#0f1f3a;stroke-width:2}
+    .sk-tint{fill:#edf2f7;stroke:#0f1f3a;stroke-width:2}
+    .sk-label{fill:#0f1f3a;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;font-weight:700;letter-spacing:.02em;paint-order:stroke fill;stroke:#fdf8f0;stroke-width:3.5px;stroke-linejoin:round}
+  </style>
+  <rect width="320" height="180" fill="#fdf8f0"/>
+  <rect class="sk-thin" x="14" y="14" width="292" height="152" rx="10"/>
+  <text class="sk-label" x="160" y="30" text-anchor="middle">gym time</text>
+  <rect class="sk-thin" x="30" y="40" width="124" height="84" rx="4"/>
+  <rect class="sk-thin" x="166" y="40" width="124" height="84" rx="4"/>
+  <circle class="sk-soft" cx="70" cy="76" r="10"/>
+  <rect class="sk-green" x="60" y="86" width="20" height="18" rx="3"/>
+  <rect class="sk-soft" x="88" y="56" width="48" height="22" rx="4"/>
+  <text class="sk-label" x="112" y="70" text-anchor="middle" style="font-size:9px">explain</text>
+  <circle class="sk-soft" cx="200" cy="84" r="10"/>
+  <circle cx="196" cy="81" r="1.5" fill="#0f1f3a"/>
+  <circle cx="204" cy="81" r="1.5" fill="#0f1f3a"/>
+  <rect class="sk-thin" x="240" y="56" width="8" height="52"/>
+  <circle class="sk-tint" cx="244" cy="62" r="7"/>
+  <circle class="sk-tint" cx="244" cy="100" r="7"/>
+  <text class="sk-label" x="92" y="140" text-anchor="middle">tutor</text>
+  <text class="sk-label" x="228" y="140" text-anchor="middle">stand-in</text>
+</svg>

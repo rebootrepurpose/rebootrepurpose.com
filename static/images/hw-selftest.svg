@@ -1,0 +1,28 @@
+<svg viewBox="0 0 320 180" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hand-drawn clipboard checklist with three checked rows and a question label.">
+  <style>
+    .sk-thin{fill:none;stroke:#0f1f3a;stroke-width:1.6;stroke-linecap:round;opacity:.65}
+    .sk-blue{fill:#2b6cb0;stroke:#0f1f3a;stroke-width:2}
+    .sk-green{fill:#358d68;stroke:#0f1f3a;stroke-width:2}
+    .sk-amber{fill:#e0a458;stroke:#0f1f3a;stroke-width:2}
+    .sk-soft{fill:#ffffff;stroke:#0f1f3a;stroke-width:2}
+    .sk-tint{fill:#edf2f7;stroke:#0f1f3a;stroke-width:2}
+    .sk-label{fill:#0f1f3a;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;font-weight:700;letter-spacing:.02em;paint-order:stroke fill;stroke:#fdf8f0;stroke-width:3.5px;stroke-linejoin:round}
+  </style>
+  <rect width="320" height="180" fill="#fdf8f0"/>
+  <rect class="sk-thin" x="14" y="14" width="292" height="152" rx="10"/>
+  <text class="sk-label" x="160" y="26" text-anchor="middle">one question</text>
+  <rect class="sk-soft" x="100" y="40" width="90" height="90" rx="6"/>
+  <rect class="sk-tint" x="125" y="32" width="40" height="10" rx="3"/>
+  <rect class="sk-thin" x="116" y="58" width="12" height="12"/>
+  <path stroke="#358d68" stroke-width="2.2" fill="none" stroke-linecap="round" d="M118 64 l3 3 l6 -7"/>
+  <path class="sk-thin" d="M134 64 h40"/>
+  <rect class="sk-thin" x="116" y="80" width="12" height="12"/>
+  <path stroke="#358d68" stroke-width="2.2" fill="none" stroke-linecap="round" d="M118 86 l3 3 l6 -7"/>
+  <path class="sk-thin" d="M134 86 h40"/>
+  <rect class="sk-thin" x="116" y="102" width="12" height="12"/>
+  <path stroke="#358d68" stroke-width="2.2" fill="none" stroke-linecap="round" d="M118 108 l3 3 l6 -7"/>
+  <path class="sk-thin" d="M134 108 h40"/>
+  <text class="sk-label" x="242" y="67" text-anchor="middle" style="font-size:9px">explain it alone</text>
+  <text class="sk-label" x="242" y="89" text-anchor="middle" style="font-size:9px">no AI open</text>
+  <text class="sk-label" x="242" y="111" text-anchor="middle" style="font-size:9px">credit where due</text>
+</svg>
