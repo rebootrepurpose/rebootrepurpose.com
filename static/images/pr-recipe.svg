@@ -1,0 +1,36 @@
+<svg viewBox="0 0 320 180" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hand-drawn recipe cards labeled Role, Task, Context, and Format with optional constraints and examples tags.">
+  <style>
+    .sk-thin{fill:none;stroke:#0f1f3a;stroke-width:1.6;stroke-linecap:round;opacity:.65}
+    .sk-blue{fill:#2b6cb0;stroke:#0f1f3a;stroke-width:2}
+    .sk-green{fill:#358d68;stroke:#0f1f3a;stroke-width:2}
+    .sk-amber{fill:#e0a458;stroke:#0f1f3a;stroke-width:2}
+    .sk-soft{fill:#ffffff;stroke:#0f1f3a;stroke-width:2}
+    .sk-tint{fill:#edf2f7;stroke:#0f1f3a;stroke-width:2}
+    .sk-label{fill:#0f1f3a;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;font-weight:700;letter-spacing:.02em;paint-order:stroke fill;stroke:#fdf8f0;stroke-width:3.5px;stroke-linejoin:round}
+  </style>
+  <rect width="320" height="180" fill="#fdf8f0"/>
+<rect class="sk-thin" x="14" y="14" width="292" height="152" rx="10"/>
+              <text class="sk-label" x="160" y="32" text-anchor="middle">the recipe</text>
+              <rect class="sk-soft" x="46" y="46" width="44" height="54" rx="4"/>
+              <rect class="sk-soft" x="106" y="46" width="44" height="54" rx="4"/>
+              <rect class="sk-soft" x="166" y="46" width="44" height="54" rx="4"/>
+              <rect class="sk-soft" x="226" y="46" width="44" height="54" rx="4"/>
+              <text class="sk-label" x="68" y="76" text-anchor="middle" style="font-size:15px">R</text>
+              <text class="sk-label" x="128" y="76" text-anchor="middle" style="font-size:15px">T</text>
+              <text class="sk-label" x="188" y="76" text-anchor="middle" style="font-size:15px">C</text>
+              <text class="sk-label" x="248" y="76" text-anchor="middle" style="font-size:15px">F</text>
+              <text class="sk-label" x="68" y="92" text-anchor="middle" style="font-size:8px">role</text>
+              <text class="sk-label" x="128" y="92" text-anchor="middle" style="font-size:8px">task</text>
+              <text class="sk-label" x="188" y="92" text-anchor="middle" style="font-size:8px">context</text>
+              <text class="sk-label" x="248" y="92" text-anchor="middle" style="font-size:8px">format</text>
+              <rect class="sk-blue" x="60" y="82" width="16" height="4" rx="2"/>
+              <rect class="sk-green" x="120" y="82" width="16" height="4" rx="2"/>
+              <rect class="sk-amber" x="180" y="82" width="16" height="4" rx="2"/>
+              <rect class="sk-tint" x="240" y="82" width="16" height="4" rx="2"/>
+              <path class="sk-thin" d="M36 100 H284"/>
+              <rect class="sk-tint" x="96" y="112" width="60" height="18" rx="3"/>
+              <rect class="sk-tint" x="166" y="112" width="56" height="18" rx="3"/>
+              <text class="sk-label" x="126" y="124" text-anchor="middle" style="font-size:8px">constraints</text>
+              <text class="sk-label" x="194" y="124" text-anchor="middle" style="font-size:8px">examples</text>
+              <text class="sk-label" x="160" y="150" text-anchor="middle" style="font-size:9px">optional extras</text>
+</svg>

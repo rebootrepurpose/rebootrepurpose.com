@@ -1,0 +1,25 @@
+<svg viewBox="0 0 320 180" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hand-drawn loop of four steps: try, taste, tweak, repeat.">
+  <style>
+    .sk-thin{fill:none;stroke:#0f1f3a;stroke-width:1.6;stroke-linecap:round;opacity:.65}
+    .sk-blue{fill:#2b6cb0;stroke:#0f1f3a;stroke-width:2}
+    .sk-green{fill:#358d68;stroke:#0f1f3a;stroke-width:2}
+    .sk-amber{fill:#e0a458;stroke:#0f1f3a;stroke-width:2}
+    .sk-soft{fill:#ffffff;stroke:#0f1f3a;stroke-width:2}
+    .sk-tint{fill:#edf2f7;stroke:#0f1f3a;stroke-width:2}
+    .sk-label{fill:#0f1f3a;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;font-weight:700;letter-spacing:.02em;paint-order:stroke fill;stroke:#fdf8f0;stroke-width:3.5px;stroke-linejoin:round}
+  </style>
+  <rect width="320" height="180" fill="#fdf8f0"/>
+<rect class="sk-thin" x="14" y="14" width="292" height="152" rx="10"/>
+              <circle class="sk-tint" cx="70" cy="70" r="16"/>
+              <circle class="sk-tint" cx="125" cy="70" r="16"/>
+              <circle class="sk-tint" cx="180" cy="70" r="16"/>
+              <circle class="sk-tint" cx="235" cy="70" r="16"/>
+              <path class="sk-thin" d="M86 70 H104 M100 66 l5 4 l-5 4"/>
+              <path class="sk-thin" d="M141 70 H159 M155 66 l5 4 l-5 4"/>
+              <path class="sk-thin" d="M196 70 H214 M210 66 l5 4 l-5 4"/>
+              <path class="sk-thin" d="M235 86 q0 24 -30 24 H105 q-30 0 -30 -24" stroke-dasharray="4 4"/>
+              <text class="sk-label" x="70" y="46" text-anchor="middle" style="font-size:9px">try</text>
+              <text class="sk-label" x="125" y="130" text-anchor="middle" style="font-size:9px">taste</text>
+              <text class="sk-label" x="180" y="46" text-anchor="middle" style="font-size:9px">tweak</text>
+              <text class="sk-label" x="235" y="130" text-anchor="middle" style="font-size:9px">repeat</text>
+</svg>
