@@ -1,0 +1,25 @@
+<svg viewBox="0 0 320 180" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hand-drawn photo frames with an amber tag reading maybe fake?">
+  <style>
+    .sk-thin{fill:none;stroke:#0f1f3a;stroke-width:1.6;stroke-linecap:round;opacity:.65}
+    .sk-blue{fill:#2b6cb0;stroke:#0f1f3a;stroke-width:2}
+    .sk-green{fill:#358d68;stroke:#0f1f3a;stroke-width:2}
+    .sk-amber{fill:#e0a458;stroke:#0f1f3a;stroke-width:2}
+    .sk-soft{fill:#ffffff;stroke:#0f1f3a;stroke-width:2}
+    .sk-tint{fill:#edf2f7;stroke:#0f1f3a;stroke-width:2}
+    .sk-label{fill:#0f1f3a;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;font-weight:700;letter-spacing:.02em;paint-order:stroke fill;stroke:#fdf8f0;stroke-width:3.5px;stroke-linejoin:round}
+  </style>
+  <rect width="320" height="180" fill="#fdf8f0"/>
+  <rect class="sk-thin" x="14" y="14" width="292" height="152" rx="10"/>
+  <text class="sk-label" x="160" y="30" text-anchor="middle">is this real?</text>
+  <rect class="sk-soft" x="70" y="56" width="52" height="40" rx="2"/>
+  <path class="sk-thin" d="M76 88 l10 -10 l6 6 l10 -12"/>
+  <circle cx="108" cy="66" r="3" fill="#0f1f3a"/>
+  <rect class="sk-soft" x="230" y="56" width="52" height="40" rx="2"/>
+  <circle class="sk-thin" cx="256" cy="76" r="8"/>
+  <circle cx="252" cy="73" r="1.5" fill="#0f1f3a"/>
+  <circle cx="260" cy="73" r="1.5" fill="#0f1f3a"/>
+  <rect fill="none" stroke="#e0a458" stroke-width="2" transform="rotate(-8 180 86)" x="150" y="74" width="64" height="22" rx="3"/>
+  <text class="sk-label" transform="rotate(-8 180 88)" x="182" y="89" text-anchor="middle" style="font-size:9px;fill:#e0a458">maybe fake?</text>
+  <path class="sk-thin" d="M40 96 H280"/>
+  <text class="sk-label" x="160" y="140" text-anchor="middle" style="font-size:9px">pause before sharing</text>
+</svg>
