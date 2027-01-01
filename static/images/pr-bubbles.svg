@@ -1,0 +1,21 @@
+<svg viewBox="0 0 320 180" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hand-drawn chat screen with a small vague bubble beside a fuller detailed bubble.">
+  <style>
+    .sk-thin{fill:none;stroke:#0f1f3a;stroke-width:1.6;stroke-linecap:round;opacity:.65}
+    .sk-blue{fill:#2b6cb0;stroke:#0f1f3a;stroke-width:2}
+    .sk-green{fill:#358d68;stroke:#0f1f3a;stroke-width:2}
+    .sk-amber{fill:#e0a458;stroke:#0f1f3a;stroke-width:2}
+    .sk-soft{fill:#ffffff;stroke:#0f1f3a;stroke-width:2}
+    .sk-tint{fill:#edf2f7;stroke:#0f1f3a;stroke-width:2}
+    .sk-label{fill:#0f1f3a;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;font-weight:700;letter-spacing:.02em;paint-order:stroke fill;stroke:#fdf8f0;stroke-width:3.5px;stroke-linejoin:round}
+  </style>
+  <rect width="320" height="180" fill="#fdf8f0"/>
+<rect class="sk-thin" x="14" y="14" width="292" height="152" rx="10"/>
+              <rect class="sk-tint" x="44" y="48" width="88" height="30" rx="8"/>
+              <path class="sk-thin" d="M56 60 H108 M56 68 H92"/>
+              <rect class="sk-blue" x="160" y="44" width="116" height="44" rx="8"/>
+              <path style="fill:none;stroke:#ffffff;stroke-width:1.6;stroke-linecap:round;opacity:.9" d="M172 58 H260 M172 68 H248 M172 78 H232"/>
+              <path class="sk-thin" d="M40 116 H280"/>
+              <text class="sk-label" x="88" y="100" text-anchor="middle" style="font-size:9px">weak</text>
+              <text class="sk-label" x="218" y="100" text-anchor="middle" style="font-size:9px">better</text>
+              <text class="sk-label" x="160" y="136" text-anchor="middle" style="font-size:9px">audience · format · length</text>
+</svg>

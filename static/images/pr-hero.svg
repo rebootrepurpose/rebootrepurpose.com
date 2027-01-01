@@ -1,0 +1,30 @@
+<svg viewBox="0 0 320 180" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hand-drawn teen handing a glowing note to a friendly boxy helper bot.">
+  <style>
+    .sk-thin{fill:none;stroke:#0f1f3a;stroke-width:1.6;stroke-linecap:round;opacity:.65}
+    .sk-blue{fill:#2b6cb0;stroke:#0f1f3a;stroke-width:2}
+    .sk-green{fill:#358d68;stroke:#0f1f3a;stroke-width:2}
+    .sk-amber{fill:#e0a458;stroke:#0f1f3a;stroke-width:2}
+    .sk-soft{fill:#ffffff;stroke:#0f1f3a;stroke-width:2}
+    .sk-tint{fill:#edf2f7;stroke:#0f1f3a;stroke-width:2}
+    .sk-label{fill:#0f1f3a;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;font-weight:700;letter-spacing:.02em;paint-order:stroke fill;stroke:#fdf8f0;stroke-width:3.5px;stroke-linejoin:round}
+  </style>
+  <rect width="320" height="180" fill="#fdf8f0"/>
+<rect class="sk-thin" x="14" y="14" width="292" height="152" rx="10"/>
+              <circle class="sk-soft" cx="88" cy="78" r="9"/>
+              <path class="sk-thin" d="M81 71 q7 -5 14 0"/>
+              <rect class="sk-green" x="79" y="87" width="18" height="37" rx="3"/>
+              <path class="sk-thin" d="M97 96 q11 -10 18 -16"/>
+              <rect class="sk-amber" x="116" y="70" width="18" height="13" rx="2"/>
+              <path class="sk-thin" d="M125 62 v-6 M110 66 l-5 -5 M140 66 l5 -5"/>
+              <rect class="sk-tint" x="160" y="72" width="36" height="52" rx="5"/>
+              <rect class="sk-tint" x="168" y="58" width="20" height="12" rx="3"/>
+              <path class="sk-thin" d="M178 58 v-8"/>
+              <circle cx="178" cy="47" r="2" fill="#0f1f3a"/>
+              <circle cx="170" cy="88" r="2" fill="#0f1f3a"/>
+              <circle cx="186" cy="88" r="2" fill="#0f1f3a"/>
+              <path class="sk-thin" d="M170 98 q8 6 16 0"/>
+              <path class="sk-thin" d="M40 124 H280"/>
+              <text class="sk-label" x="75" y="142" text-anchor="middle" style="font-size:9px">teen</text>
+              <text class="sk-label" x="135" y="142" text-anchor="middle" style="font-size:9px">glowing note</text>
+              <text class="sk-label" x="225" y="142" text-anchor="middle" style="font-size:9px">helper bot</text>
+</svg>

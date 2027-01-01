@@ -1,0 +1,27 @@
+<svg viewBox="0 0 320 180" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hand-drawn food counter comparing a vague order with a random plate against a clear ticket with the exact order.">
+  <style>
+    .sk-thin{fill:none;stroke:#0f1f3a;stroke-width:1.6;stroke-linecap:round;opacity:.65}
+    .sk-blue{fill:#2b6cb0;stroke:#0f1f3a;stroke-width:2}
+    .sk-green{fill:#358d68;stroke:#0f1f3a;stroke-width:2}
+    .sk-amber{fill:#e0a458;stroke:#0f1f3a;stroke-width:2}
+    .sk-soft{fill:#ffffff;stroke:#0f1f3a;stroke-width:2}
+    .sk-tint{fill:#edf2f7;stroke:#0f1f3a;stroke-width:2}
+    .sk-label{fill:#0f1f3a;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;font-weight:700;letter-spacing:.02em;paint-order:stroke fill;stroke:#fdf8f0;stroke-width:3.5px;stroke-linejoin:round}
+  </style>
+  <rect width="320" height="180" fill="#fdf8f0"/>
+<rect class="sk-thin" x="14" y="14" width="292" height="152" rx="10"/>
+              <path class="sk-thin" d="M160 40 V128" stroke-dasharray="4 4"/>
+              <rect class="sk-soft" x="42" y="46" width="66" height="24" rx="7"/>
+              <path class="sk-thin" d="M52 66 v-6 M60 66 v-6"/>
+              <text class="sk-label" x="82" y="63" text-anchor="middle">?</text>
+              <rect class="sk-soft" x="196" y="44" width="76" height="28" rx="3"/>
+              <path class="sk-thin" d="M204 52 H262 M204 60 H252 M204 68 H240"/>
+              <circle class="sk-thin" cx="75" cy="96" r="11"/>
+              <path class="sk-thin" d="M68 96 q4 -6 8 0 q4 6 7 -2"/>
+              <circle class="sk-soft" cx="228" cy="96" r="11"/>
+              <rect class="sk-green" x="223" y="91" width="10" height="10" rx="2"/>
+              <path class="sk-thin" d="M40 108 H280"/>
+              <text class="sk-label" x="75" y="132" text-anchor="middle" style="font-size:9px">vague order</text>
+              <text class="sk-label" x="228" y="132" text-anchor="middle" style="font-size:9px">clear order</text>
+              <text class="sk-label" x="160" y="150" text-anchor="middle" style="font-size:9px">specificity does the heavy lifting</text>
+</svg>
