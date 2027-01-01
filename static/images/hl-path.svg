@@ -1,0 +1,33 @@
+<svg viewBox="0 0 320 180" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hand-drawn five-step path of numbered circles connected by arrows.">
+  <style>
+    .sk-thin{fill:none;stroke:#0f1f3a;stroke-width:1.6;stroke-linecap:round;opacity:.65}
+    .sk-blue{fill:#2b6cb0;stroke:#0f1f3a;stroke-width:2}
+    .sk-green{fill:#358d68;stroke:#0f1f3a;stroke-width:2}
+    .sk-amber{fill:#e0a458;stroke:#0f1f3a;stroke-width:2}
+    .sk-soft{fill:#ffffff;stroke:#0f1f3a;stroke-width:2}
+    .sk-tint{fill:#edf2f7;stroke:#0f1f3a;stroke-width:2}
+    .sk-label{fill:#0f1f3a;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;font-weight:700;letter-spacing:.02em;paint-order:stroke fill;stroke:#fdf8f0;stroke-width:3.5px;stroke-linejoin:round}
+  </style>
+  <rect width="320" height="180" fill="#fdf8f0"/>
+<rect class="sk-thin" x="14" y="14" width="292" height="152" rx="10"/>
+              <circle class="sk-tint" cx="44" cy="76" r="14"/>
+              <circle class="sk-tint" cx="102" cy="76" r="14"/>
+              <circle class="sk-tint" cx="160" cy="76" r="14"/>
+              <circle class="sk-tint" cx="218" cy="76" r="14"/>
+              <circle class="sk-tint" cx="276" cy="76" r="14"/>
+              <text class="sk-label" x="44" y="80" text-anchor="middle">1</text>
+              <text class="sk-label" x="102" y="80" text-anchor="middle">2</text>
+              <text class="sk-label" x="160" y="80" text-anchor="middle">3</text>
+              <text class="sk-label" x="218" y="80" text-anchor="middle">4</text>
+              <text class="sk-label" x="276" y="80" text-anchor="middle">5</text>
+              <path class="sk-thin" d="M58 76 H84 M80 72 l5 4 l-5 4"/>
+              <path class="sk-thin" d="M116 76 H142 M138 72 l5 4 l-5 4"/>
+              <path class="sk-thin" d="M174 76 H200 M196 72 l5 4 l-5 4"/>
+              <path class="sk-thin" d="M232 76 H258 M254 72 l5 4 l-5 4"/>
+              <text class="sk-label" x="44" y="104" text-anchor="middle" style="font-size:7.5px">sources</text>
+              <text class="sk-label" x="102" y="104" text-anchor="middle" style="font-size:7.5px">check facts</text>
+              <text class="sk-label" x="160" y="104" text-anchor="middle" style="font-size:7.5px">lateral tabs</text>
+              <text class="sk-label" x="218" y="104" text-anchor="middle" style="font-size:7.5px">uncertainty</text>
+              <text class="sk-label" x="276" y="104" text-anchor="middle" style="font-size:7.5px">fresh chat</text>
+              <text class="sk-label" x="160" y="132" text-anchor="middle" style="font-size:9px">five steps, one clue each</text>
+</svg>

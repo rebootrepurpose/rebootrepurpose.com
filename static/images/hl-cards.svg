@@ -1,0 +1,28 @@
+<svg viewBox="0 0 320 180" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hand-drawn cards on a shelf: a made-up book, a wrong date, and a broken chain link.">
+  <style>
+    .sk-thin{fill:none;stroke:#0f1f3a;stroke-width:1.6;stroke-linecap:round;opacity:.65}
+    .sk-blue{fill:#2b6cb0;stroke:#0f1f3a;stroke-width:2}
+    .sk-green{fill:#358d68;stroke:#0f1f3a;stroke-width:2}
+    .sk-amber{fill:#e0a458;stroke:#0f1f3a;stroke-width:2}
+    .sk-soft{fill:#ffffff;stroke:#0f1f3a;stroke-width:2}
+    .sk-tint{fill:#edf2f7;stroke:#0f1f3a;stroke-width:2}
+    .sk-label{fill:#0f1f3a;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;font-weight:700;letter-spacing:.02em;paint-order:stroke fill;stroke:#fdf8f0;stroke-width:3.5px;stroke-linejoin:round}
+  </style>
+  <rect width="320" height="180" fill="#fdf8f0"/>
+<rect class="sk-thin" x="14" y="14" width="292" height="152" rx="10"/>
+              <text class="sk-label" x="160" y="32" text-anchor="middle" style="font-size:9px">too good to be true</text>
+              <rect class="sk-soft" x="40" y="48" width="70" height="56" rx="4"/>
+              <rect class="sk-soft" x="125" y="48" width="70" height="56" rx="4"/>
+              <rect class="sk-soft" x="210" y="48" width="70" height="56" rx="4"/>
+              <rect class="sk-tint" x="52" y="60" width="20" height="26" rx="2"/>
+              <path class="sk-thin" d="M56 60 V86"/>
+              <rect class="sk-tint" x="137" y="60" width="26" height="22" rx="2"/>
+              <path class="sk-thin" d="M143 60 v-4 M157 60 v-4 M141 74 q4 -4 8 0 q4 4 8 -2"/>
+              <circle class="sk-thin" cx="230" cy="72" r="7"/>
+              <circle class="sk-thin" cx="250" cy="72" r="7"/>
+              <path class="sk-thin" d="M238 70 l4 4"/>
+              <path class="sk-thin" d="M30 104 H290"/>
+              <text class="sk-label" x="75" y="98" text-anchor="middle" style="font-size:8px">fake book</text>
+              <text class="sk-label" x="160" y="98" text-anchor="middle" style="font-size:8px">wrong date</text>
+              <text class="sk-label" x="245" y="98" text-anchor="middle" style="font-size:8px">dead link</text>
+</svg>
