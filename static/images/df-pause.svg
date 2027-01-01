@@ -1,0 +1,21 @@
+<svg viewBox="0 0 320 180" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hand-drawn phone with a big amber stop sign and a raised hand.">
+  <style>
+    .sk-thin{fill:none;stroke:#0f1f3a;stroke-width:1.6;stroke-linecap:round;opacity:.65}
+    .sk-blue{fill:#2b6cb0;stroke:#0f1f3a;stroke-width:2}
+    .sk-green{fill:#358d68;stroke:#0f1f3a;stroke-width:2}
+    .sk-amber{fill:#e0a458;stroke:#0f1f3a;stroke-width:2}
+    .sk-soft{fill:#ffffff;stroke:#0f1f3a;stroke-width:2}
+    .sk-tint{fill:#edf2f7;stroke:#0f1f3a;stroke-width:2}
+    .sk-label{fill:#0f1f3a;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;font-weight:700;letter-spacing:.02em;paint-order:stroke fill;stroke:#fdf8f0;stroke-width:3.5px;stroke-linejoin:round}
+  </style>
+  <rect width="320" height="180" fill="#fdf8f0"/>
+  <rect class="sk-thin" x="14" y="14" width="292" height="152" rx="10"/>
+  <text class="sk-label" x="160" y="30" text-anchor="middle">before you share</text>
+  <rect class="sk-tint" x="120" y="40" width="60" height="96" rx="8"/>
+  <rect class="sk-soft" x="128" y="52" width="44" height="64" rx="2"/>
+  <circle class="sk-amber" cx="150" cy="84" r="14"/>
+  <text class="sk-label" x="150" y="88" text-anchor="middle" style="font-size:9px">stop</text>
+  <circle class="sk-soft" cx="216" cy="58" r="9"/>
+  <path class="sk-thin" d="M208 50 l-4 -6 M214 48 l-2 -7 M220 49 l2 -7 M225 52 l5 -5"/>
+  <text class="sk-label" x="160" y="152" text-anchor="middle" style="font-size:9px">pause before you share</text>
+</svg>
