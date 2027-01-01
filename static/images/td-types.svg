@@ -1,0 +1,28 @@
+<svg viewBox="0 0 320 180" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hand-drawn four icons: image frame, text lines, speaker, number card.">
+  <style>
+    .sk-thin{fill:none;stroke:#0f1f3a;stroke-width:1.6;stroke-linecap:round;opacity:.65}
+    .sk-blue{fill:#2b6cb0;stroke:#0f1f3a;stroke-width:2}
+    .sk-green{fill:#358d68;stroke:#0f1f3a;stroke-width:2}
+    .sk-amber{fill:#e0a458;stroke:#0f1f3a;stroke-width:2}
+    .sk-soft{fill:#ffffff;stroke:#0f1f3a;stroke-width:2}
+    .sk-tint{fill:#edf2f7;stroke:#0f1f3a;stroke-width:2}
+    .sk-label{fill:#0f1f3a;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;font-weight:700;letter-spacing:.02em;paint-order:stroke fill;stroke:#fdf8f0;stroke-width:3.5px;stroke-linejoin:round}
+  </style>
+  <rect width="320" height="180" fill="#fdf8f0"/>
+  <rect class="sk-thin" x="14" y="14" width="292" height="152" rx="10"/>
+  <text class="sk-label" x="160" y="30" text-anchor="middle">four kinds of examples</text>
+  <rect class="sk-soft" x="50" y="60" width="28" height="20" rx="2"/>
+  <path class="sk-thin" d="M54 76 l6 -6 l4 4 l6 -8"/>
+  <circle cx="68" cy="66" r="1.5" fill="#0f1f3a"/>
+  <rect class="sk-soft" x="110" y="60" width="28" height="20" rx="2"/>
+  <path class="sk-thin" d="M114 66 h20 M114 72 h20 M114 78 h14"/>
+  <path class="sk-soft" d="M176 66 h6 l8 -6 v20 l-8 -6 h-6 Z"/>
+  <path class="sk-thin" d="M196 62 q4 6 0 12"/>
+  <rect class="sk-soft" x="236" y="60" width="28" height="20" rx="2"/>
+  <text class="sk-label" x="250" y="74" text-anchor="middle" style="font-size:9px">123</text>
+  <path class="sk-thin" d="M40 80 H280"/>
+  <text class="sk-label" x="64" y="98" text-anchor="middle" style="font-size:9px">images</text>
+  <text class="sk-label" x="124" y="98" text-anchor="middle" style="font-size:9px">text</text>
+  <text class="sk-label" x="186" y="98" text-anchor="middle" style="font-size:9px">audio</text>
+  <text class="sk-label" x="250" y="98" text-anchor="middle" style="font-size:9px">numbers</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg viewBox="0 0 320 180" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hand-drawn book, quiz card, and exam sheet as three piles.">
+  <style>
+    .sk-thin{fill:none;stroke:#0f1f3a;stroke-width:1.6;stroke-linecap:round;opacity:.65}
+    .sk-blue{fill:#2b6cb0;stroke:#0f1f3a;stroke-width:2}
+    .sk-green{fill:#358d68;stroke:#0f1f3a;stroke-width:2}
+    .sk-amber{fill:#e0a458;stroke:#0f1f3a;stroke-width:2}
+    .sk-soft{fill:#ffffff;stroke:#0f1f3a;stroke-width:2}
+    .sk-tint{fill:#edf2f7;stroke:#0f1f3a;stroke-width:2}
+    .sk-label{fill:#0f1f3a;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;font-weight:700;letter-spacing:.02em;paint-order:stroke fill;stroke:#fdf8f0;stroke-width:3.5px;stroke-linejoin:round}
+  </style>
+  <rect width="320" height="180" fill="#fdf8f0"/>
+  <rect class="sk-thin" x="14" y="14" width="292" height="152" rx="10"/>
+  <text class="sk-label" x="160" y="30" text-anchor="middle">the three piles</text>
+  <rect class="sk-blue" x="50" y="90" width="36" height="24" rx="2"/>
+  <path class="sk-thin" d="M58 90 v24"/>
+  <rect class="sk-green" x="142" y="96" width="32" height="18" rx="2"/>
+  <path stroke="#ffffff" stroke-width="2.2" fill="none" stroke-linecap="round" d="M150 105 l3 3 l6 -7"/>
+  <rect class="sk-amber" x="234" y="86" width="36" height="28" rx="2"/>
+  <path class="sk-thin" d="M240 94 h24 M240 102 h24"/>
+  <path class="sk-thin" d="M40 114 H280"/>
+  <text class="sk-label" x="68" y="132" text-anchor="middle" style="font-size:9px">textbook</text>
+  <text class="sk-label" x="158" y="132" text-anchor="middle" style="font-size:9px">quizzes</text>
+  <text class="sk-label" x="252" y="132" text-anchor="middle" style="font-size:9px">final exam</text>
+</svg>
