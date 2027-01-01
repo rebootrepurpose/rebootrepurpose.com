@@ -1,0 +1,27 @@
+<svg viewBox="0 0 320 180" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hand-drawn three example cards with small tags reading cat, dog, bird.">
+  <style>
+    .sk-thin{fill:none;stroke:#0f1f3a;stroke-width:1.6;stroke-linecap:round;opacity:.65}
+    .sk-blue{fill:#2b6cb0;stroke:#0f1f3a;stroke-width:2}
+    .sk-green{fill:#358d68;stroke:#0f1f3a;stroke-width:2}
+    .sk-amber{fill:#e0a458;stroke:#0f1f3a;stroke-width:2}
+    .sk-soft{fill:#ffffff;stroke:#0f1f3a;stroke-width:2}
+    .sk-tint{fill:#edf2f7;stroke:#0f1f3a;stroke-width:2}
+    .sk-label{fill:#0f1f3a;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;font-weight:700;letter-spacing:.02em;paint-order:stroke fill;stroke:#fdf8f0;stroke-width:3.5px;stroke-linejoin:round}
+  </style>
+  <rect width="320" height="180" fill="#fdf8f0"/>
+  <rect class="sk-thin" x="14" y="14" width="292" height="152" rx="10"/>
+  <text class="sk-label" x="160" y="30" text-anchor="middle">answer key tags</text>
+  <rect class="sk-soft" x="50" y="50" width="60" height="44" rx="3"/>
+  <rect class="sk-soft" x="130" y="50" width="60" height="44" rx="3"/>
+  <rect class="sk-soft" x="210" y="50" width="60" height="44" rx="3"/>
+  <circle class="sk-amber" cx="80" cy="68" r="6"/>
+  <rect class="sk-blue" x="150" y="60" width="16" height="12" rx="1"/>
+  <circle class="sk-green" cx="240" cy="68" r="6"/>
+  <rect class="sk-tint" x="66" y="96" width="28" height="12" rx="2"/>
+  <rect class="sk-tint" x="146" y="96" width="28" height="12" rx="2"/>
+  <rect class="sk-tint" x="226" y="96" width="28" height="12" rx="2"/>
+  <text class="sk-label" x="80" y="105" text-anchor="middle" style="font-size:9px">cat</text>
+  <text class="sk-label" x="160" y="105" text-anchor="middle" style="font-size:9px">dog</text>
+  <text class="sk-label" x="240" y="105" text-anchor="middle" style="font-size:9px">bird</text>
+  <text class="sk-label" x="160" y="140" text-anchor="middle" style="font-size:9px">labels name each example</text>
+</svg>
